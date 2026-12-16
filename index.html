@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wraeclast Codex — Path of Exile 2 (1.0.0) Build &amp; Crafting Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Noto+Sans+Thai:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/hub.css">
+</head>
+<body>
+
+<canvas id="emberCanvas" aria-hidden="true"></canvas>
+
+<!-- TOPBAR -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">
+      <div class="brand-mark">II</div>
+      <div>
+        <span class="brand-title">WRAECLAST CODEX</span>
+        <span class="brand-sub">Path of Exile 2 · Personal Build &amp; System Archive</span>
+      </div>
+    </a>
+    <div class="topbar-meta">
+      <span class="patch-badge">Version 1.0.0 · Full Release</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrapper">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <div class="hero-eyebrow">⚔️ Path of Exile 2 · Build &amp; Guide Collection</div>
+        <h1>WRAECLAST CODEX</h1>
+        <p>
+          ศูนย์รวมไกด์บิลด์สายประชิด-เคออส-เลือดไหล ฐานข้อมูลคลาส และคู่มือการคราฟฉบับสมบูรณ์สำหรับ <strong>Path of Exile 2 (Patch 1.0.0)</strong>
+          เลือกเปิดอ่านแต่ละบิลด์ได้ทันที พร้อมตารางสกิล, ม็อดไอเทม และแนวทาง Passive Tree ครบทุกช่วงเลเวล
+        </p>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="stat-num">4</div>
+          <div class="stat-label">Custom Builds</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Class &amp; Crafting</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">1.0</div>
+          <div class="stat-label">Patch Ready</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEARCH & FILTER CONTROLS -->
+  <div class="controls">
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="guideSearch" class="search-input" placeholder="ค้นหาบิลด์, อาชีพ หรือสกิล (กด / เพื่อค้นหา)...">
+    </div>
+    <div class="filter-pills" id="filterPills">
+      <button class="pill-btn active" data-filter="all">ทั้งหมด (6)</button>
+      <button class="pill-btn" data-filter="build">⚔️ Build Guides (4)</button>
+      <button class="pill-btn" data-filter="system">📚 Class &amp; Crafting (2)</button>
+      <button class="pill-btn" data-filter="chaos">🌑 สาย Chaos</button>
+      <button class="pill-btn" data-filter="bleed">🩸 สาย Bleed / Phys</button>
+      <button class="pill-btn" data-filter="sword">🗡️ สายดาบ</button>
+    </div>
+  </div>
+
+  <!-- GROUP 1: BUILD GUIDES -->
+  <section id="section-builds">
+    <div class="group-header">
+      <h2>⚔️ Custom Build Guides</h2>
+      <span class="group-count" id="buildCount">4 Guides</span>
+    </div>
+
+    <div class="cards-grid">
+
+      <!-- 1. TENNO HEIKA BANZAI -->
+      <a class="guide-card theme-crimson" href="guides/tenno-heika-banzai-duelist-guide.html" data-group="build" data-tags="build duelist knight sword 2h stun freeze oneshot worldcutter bleed phys">
+        <div class="card-top">
+          <div class="card-badges">
+            <span class="badge b-crimson">Duelist → The Knight</span>
+            <span class="badge b-frost">Heavy Stun + Freeze</span>
+            <span class="badge b-gold">2H Sword</span>
+          </div>
+          <div class="card-icon">💥</div>
+        </div>
+        <h3 class="card-title">TENNO HEIKA BANZAI</h3>
+        <div class="card-subtitle">Worldcutter One-Shot Finisher · ล็อกบอส 2 ชั้นผ่าทีเดียวจบ</div>
+        <p class="card-desc">
+          บิลด์ดาบสองมือสายประจัญบาน ใช้รถศึก <strong>Liberator's Chariot</strong> สตันบอส 800% สลับการแช่แข็ง Freeze ล็อกตาย 2 ชั้น แล้วซ้อนตัวคูณ Squire (+60% more) + Intimidate + Echoing Strikes ผ่าปิดฉากด้วย Worldcutter
+        </p>
+        <div class="skill-chips">
+          <span class="chip">Worldcutter</span>
+          <span class="chip">Liberator's Chariot</span>
+          <span class="chip">Summon Squire</span>
+          <span class="chip">Echoing Strikes</span>
+        </div>
+        <div class="card-footer">
+          <span class="card-meta">Act 1–6 &amp; Endgame · 6 หัวข้อครบ</span>
+          <span class="card-cta">เปิดอ่านไกด์ →</span>
+        </div>
+      </a>
+
+      <!-- 2. KOKUTO YORU -->
+      <a class="guide-card theme-chaos" href="guides/kokuto-yoru-monk-chayula-guide.html" data-group="build" data-tags="build monk chayula chaos sword 2h cyclone worldcutter es hp">
+        <div class="card-top">
+          <div class="card-badges">
+            <span class="badge b-chaos">Monk → Acolyte of Chayula</span>
+            <span class="badge b-gold">2H Chaos Sword</span>
+            <span class="badge b-frost">ES + HP Tank</span>
+          </div>
+          <div class="card-icon">🌑</div>
+        </div>
+        <h3 class="card-title">KOKUTO YORU</h3>
+        <div class="card-subtitle">ดาบดำผ่ามิติ · Cyclone ดูดไฟ Chayula + Worldcutter Extra Chaos</div>
+        <p class="card-desc">
+          ผสานพลังความมืดแห่ง Chayula เข้ากับดาบสองมือ หมุน <strong>Cyclone</strong> ดูดเปลวไฟม่วงพร้อม Instant Mana Leech ฟื้นฟู Energy Shield ทันที ปั้นฐานป้องกัน <strong>Energy Shield + HP</strong> แล้วปิดบอสด้วย Worldcutter อัด Extra Chaos
+        </p>
+        <div class="skill-chips">
+          <span class="chip">Cyclone</span>
+          <span class="chip">Worldcutter</span>
+          <span class="chip">Reality Rending</span>
+          <span class="chip">Grim Feast</span>
+        </div>
+        <div class="card-footer">
+          <span class="card-meta">Act 1–6 &amp; Endgame · ES + HP Tree</span>
+          <span class="card-cta">เปิดอ่านไกด์ →</span>
+        </div>
+      </a>
+
+      <!-- 3. SOULREAVER LICH -->
+      <a class="guide-card theme-soul" href="guides/soulreaver-lich-1h-sword-guide.html" data-group="build" data-tags="build witch lich chaos sword 1h focus midrange slicing winds earthrend">
+        <div class="card-top">
+          <div class="card-badges">
+            <span class="badge b-soul">Witch → Lich</span>
+            <span class="badge b-chaos">1H Sword + Focus</span>
+            <span class="badge b-muted">No Cyclone</span>
+          </div>
+          <div class="card-icon">💀</div>
+        </div>
+        <h3 class="card-title">SOULREAVER LICH</h3>
+        <div class="card-subtitle">ดาบมือเดียวระยะกลาง–ไกล · Unholy Might + ระเบิดศพ Rupture the Soul</div>
+        <p class="card-desc">
+          ปั้น Lich ถือ <strong>1H Sword + Pure ES Focus</strong> โดยไม่ต้องเสี่ยงยืนปั่นประชิด เลือกเล่นได้ 2 สไตล์ (คมลม <em>Slicing Winds</em> หรือปักดาบช็อตสายฟ้า <em>Earthrend + Charged Slash</em>) พ่วง +30% Extra Chaos ระเบิดศพหายทั้งจอ
+        </p>
+        <div class="skill-chips">
+          <span class="chip">Slicing Winds</span>
+          <span class="chip">Earthrend</span>
+          <span class="chip">Unholy Might</span>
+          <span class="chip">Rupture the Soul</span>
+        </div>
+        <div class="card-footer">
+          <span class="card-meta">สลับดู Gem สไตล์ A / B ได้ในหน้า</span>
+          <span class="card-cta">เปิดอ่านไกด์ →</span>
+        </div>
+      </a>
+
+      <!-- 4. CRIMSON VALKYRIE (AMAZON) -->
+      <a class="guide-card theme-blood" href="guides/amazon-crit-bleed-sword-guide.html" data-group="build" data-tags="build huntress amazon bleed phys crit sword 2h 1h buckler rupture">
+        <div class="card-top">
+          <div class="card-badges">
+            <span class="badge b-blood">Huntress → Amazon</span>
+            <span class="badge b-gold">Crit Bleed &amp; Rupture</span>
+            <span class="badge b-muted">S-Tier Bossing</span>
+          </div>
+          <div class="card-icon">🩸</div>
+        </div>
+        <h3 class="card-title">CRIMSON VALKYRIE</h3>
+        <div class="card-subtitle">Amazon Crit Bleed Sword · แปลง Accuracy เป็น Crit ละลายบอส</div>
+        <p class="card-desc">
+          สายเลือดไหลตีบอสสุดโหดที่แปลง Accuracy ส่วนเกินเป็น Crit Chance คู่กับจุดอ่อน +50% more Damage แปะ Bleed ก้อนยักษ์แล้วเร่งด้วย <strong>Haemorrhage (Rupture)</strong> พร้อมตาราง <strong>ม็อดไอเทม Prefix / Suffix ครบทุกช่อง</strong>
+        </p>
+        <div class="skill-chips">
+          <span class="chip">Worldcutter / Perforate</span>
+          <span class="chip">Haemorrhage</span>
+          <span class="chip">Herald of Blood</span>
+          <span class="chip">Prefix/Suffix Mods</span>
+        </div>
+        <div class="card-footer">
+          <span class="card-meta">League Starter · ตารางม็อดครบ 10 ช่อง</span>
+          <span class="card-cta">เปิดอ่านไกด์ →</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- GROUP 2: CLASS ENCYCLOPEDIA & CRAFTING -->
+  <section id="section-systems">
+    <div class="group-header">
+      <h2>📚 Class Encyclopedia &amp; Crafting Reference</h2>
+      <span class="group-count" id="systemCount">2 Guides</span>
+    </div>
+
+    <div class="cards-grid">
+
+      <!-- 5. THE DUELIST ENCYCLOPEDIA -->
+      <a class="guide-card theme-gold" href="guides/poe2-duelist-1.0-guide.html" data-group="system" data-tags="system duelist knight master at arms sword skills patch 1.0 wiki">
+        <div class="card-top">
+          <div class="card-badges">
+            <span class="badge b-gold">Class Encyclopedia</span>
+            <span class="badge b-crimson">Patch 1.0.0</span>
+            <span class="badge b-muted">24 Sword Skills</span>
+          </div>
+          <div class="card-icon">🛡️</div>
+        </div>
+        <h3 class="card-title">THE DUELIST 1.0 GUIDE</h3>
+        <div class="card-subtitle">สารานุกรม Duelist ฉบับเต็ม · สกิลดาบ, Stances, Knight &amp; 5 ธงจักรวรรดิ</div>
+        <p class="card-desc">
+          รวมข้อมูลคลาสใหม่ The Duelist ใน 1.0.0 ครบทุกมิติ: ระบบ Ready / Blood / Sand Stance, ตารางค้นหาสกิลดาบครบ 24 สกิล, โหนด Knight Ascendancy ทั้งหมด, เปรียบเทียบ 5 ธงจักรวรรดิ และ 4 แนวทางบิลด์ยอดนิยม
+        </p>
+        <div class="skill-chips">
+          <span class="chip">Dynamic Stances</span>
+          <span class="chip">24 Sword Skills</span>
+          <span class="chip">5 Empire Standards</span>
+          <span class="chip">Knight Tree</span>
+        </div>
+        <div class="card-footer">
+          <span class="card-meta">มีระบบค้นหา &amp; กรองสกิลในตัว</span>
+          <span class="card-cta">เปิดอ่านฐานข้อมูล →</span>
+        </div>
+      </a>
+
+      <!-- 6. POE2 CRAFTING CHEAT SHEET -->
+      <a class="guide-card theme-amber" href="guides/poe2-crafting-basics-ezmode-guide.html" data-group="system" data-tags="system crafting currency prefix suffix vaal omen essence market">
+        <div class="card-top">
+          <div class="card-badges">
+            <span class="badge b-gold">Crafting Cheat Sheet</span>
+            <span class="badge b-muted">สรุปจาก EZ MODE</span>
+          </div>
+          <div class="card-icon">⚒️</div>
+        </div>
+        <h3 class="card-title">POE2 CRAFTING GUIDE</h3>
+        <div class="card-subtitle">คู่มือการคราฟฉบับครบเข้าใจง่าย · Rarity, Currency, โต๊ะช่าง &amp; คีย์ลัดตลาด</div>
+        <p class="card-desc">
+          สรุปพื้นฐานการคราฟแบบกระชับอ่านจบไว ตั้งแต่ระดับสีไอเทม, Implicit/Explicit, Item Level, คู่มือ Currency ครบทุกเม็ด (รวม Omens, Essences, Abyssal, Aldur), การปิดงานด้วย Vaal Orb และคีย์ลัดเช็กราคาตลาด
+        </p>
+        <div class="skill-chips">
+          <span class="chip">Prefix / Suffix</span>
+          <span class="chip">Currency Tabs</span>
+          <span class="chip">Vaal &amp; Anoint</span>
+          <span class="chip">Alt+Shift Market</span>
+        </div>
+        <div class="card-footer">
+          <span class="card-meta">พร้อมปุ่ม Timestamp ข้ามไปดูคลิป</span>
+          <span class="card-cta">เปิดอ่านคู่มือคราฟ →</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- EMPTY SEARCH STATE -->
+  <div id="emptyState" class="empty-state">
+    ไม่พบไกด์ที่ตรงกับคำค้นหา ลองลบคำค้นหรือกดเลือกตัวกรอง <strong>"ทั้งหมด"</strong> ครับ
+  </div>
+
+  <!-- EXTERNAL QUICK REFERENCES -->
+  <section class="ref-section">
+    <h3>🔗 แหล่งอ้างอิง &amp; เครื่องมือ Path of Exile 2</h3>
+    <div class="ref-grid">
+      <a class="ref-link" href="https://poe2db.tw/us/Version_1.0.0" target="_blank" rel="noopener">
+        <span class="ref-name">PoE2DB — Patch 1.0.0</span>
+        <span class="ref-sub">Patch Notes &amp; ฐานข้อมูลไอเทม</span>
+      </a>
+      <a class="ref-link" href="https://poe2db.tw/us/Modifiers" target="_blank" rel="noopener">
+        <span class="ref-name">PoE2DB — Modifiers</span>
+        <span class="ref-sub">เช็ก Prefix / Suffix &amp; โอกาสออกม็อด</span>
+      </a>
+      <a class="ref-link" href="https://mobalytics.gg/poe-2/planner/builds" target="_blank" rel="noopener">
+        <span class="ref-name">Mobalytics Build Planner</span>
+        <span class="ref-sub">วางแผน Passive Tree &amp; Skill</span>
+      </a>
+      <a class="ref-link" href="https://madcatgxg.github.io/poe2-patch1.0/" target="_blank" rel="noopener">
+        <span class="ref-name">PoE 2 Patch 1.0 Reference</span>
+        <span class="ref-sub">ลิงก์อ้างอิงแพตช์ 1.0.0</span>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    WRAECLAST CODEX · Path of Exile 2 (Version 1.0.0) Build &amp; Crafting Hub · Built for GitHub Pages
+  </footer>
+</main>
+
+<script src="assets/js/hub.js"></script>
+</body>
+</html>

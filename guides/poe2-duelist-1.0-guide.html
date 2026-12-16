@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Duelist — Path of Exile 2 (Version 1.0.0) Complete Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Sans+Thai:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-main: #0a0c10;
+    --bg-sidebar: #0e1118;
+    --bg-card: #131722;
+    --bg-card-hover: #181e2c;
+    --bg-elevated: #1a2030;
+    --border: #252d3f;
+    --border-gold: rgba(212, 168, 83, 0.35);
+
+    --text-primary: #eceef4;
+    --text-secondary: #a7b1c6;
+    --text-muted: #707b94;
+
+    --gold: #d4a853;
+    --gold-bright: #f0ca75;
+    --blood: #d94141;
+    --blood-soft: rgba(217, 65, 65, 0.14);
+    --sand: #e5a94c;
+    --sand-soft: rgba(229, 169, 76, 0.14);
+    --ready: #60a5fa;
+    --ready-soft: rgba(96, 165, 250, 0.14);
+    --lightning: #38bdf8;
+    --lightning-soft: rgba(56, 189, 248, 0.14);
+    --emerald: #34d399;
+    --emerald-soft: rgba(52, 211, 153, 0.14);
+    --purple: #a78bfa;
+    --purple-soft: rgba(167, 139, 250, 0.14);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Noto Sans Thai', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    line-height: 1.7;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 70% -10%, rgba(217, 65, 65, 0.12), transparent),
+      radial-gradient(ellipse 60% 40% at 15% 15%, rgba(212, 168, 83, 0.08), transparent);
+    min-height: 100vh;
+  }
+
+  /* Layout */
+  .layout {
+    display: grid;
+    grid-template-columns: 270px 1fr;
+    min-height: 100vh;
+  }
+
+  /* Sidebar */
+  .sidebar {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    background: var(--bg-sidebar);
+    border-right: 1px solid var(--border);
+    padding: 24px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .brand {
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand-eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+  }
+  .brand-title {
+    font-family: 'Cinzel', serif;
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--text-primary);
+    letter-spacing: 1px;
+    margin-top: 2px;
+  }
+  .brand-sub {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  .nav-group-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--text-muted);
+    margin: 4px 0 8px 10px;
+    font-weight: 600;
+  }
+
+  .nav-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 12px;
+    border-radius: 8px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.18s ease;
+    border: 1px solid transparent;
+  }
+  .nav-link:hover {
+    background: var(--bg-card);
+    color: var(--text-primary);
+  }
+  .nav-link.active {
+    background: rgba(212, 168, 83, 0.12);
+    color: var(--gold-bright);
+    border-color: var(--border-gold);
+  }
+  .nav-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--text-muted);
+    flex-shrink: 0;
+  }
+  .nav-link.active .nav-dot {
+    background: var(--gold-bright);
+    box-shadow: 0 0 8px var(--gold);
+  }
+
+  .sidebar-stats {
+    margin-top: auto;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px;
+  }
+  .sidebar-stats h4 {
+    font-size: 12px;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+  }
+  .attr-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    padding: 4px 0;
+    border-bottom: 1px dashed rgba(255,255,255,0.06);
+  }
+  .attr-row:last-child { border-bottom: none; }
+  .attr-str { color: #f87171; font-weight: 600; }
+  .attr-dex { color: #4ade80; font-weight: 600; }
+  .attr-int { color: #60a5fa; font-weight: 600; }
+
+  /* Main Content */
+  .main {
+    padding: 36px 48px 80px;
+    max-width: 1240px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    background: linear-gradient(135deg, #161925 0%, #1d141a 55%, #121722 100%);
+    border: 1px solid var(--border-gold);
+    border-radius: 16px;
+    padding: 36px 40px;
+    overflow: hidden;
+    margin-bottom: 36px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: -60px;
+    right: -60px;
+    width: 280px;
+    height: 280px;
+    background: radial-gradient(circle, rgba(217, 65, 65, 0.22) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    border: 1px solid transparent;
+  }
+  .badge-gold { background: rgba(212, 168, 83, 0.15); color: var(--gold-bright); border-color: rgba(212, 168, 83, 0.35); }
+  .badge-blood { background: var(--blood-soft); color: #fca5a5; border-color: rgba(217, 65, 65, 0.35); }
+  .badge-sand { background: var(--sand-soft); color: #fcd34d; border-color: rgba(229, 169, 76, 0.35); }
+  .badge-ready { background: var(--ready-soft); color: #93c5fd; border-color: rgba(96, 165, 250, 0.35); }
+  .badge-lightning { background: var(--lightning-soft); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.35); }
+  .badge-emerald { background: var(--emerald-soft); color: #6ee7b7; border-color: rgba(52, 211, 153, 0.35); }
+  .badge-purple { background: var(--purple-soft); color: #c4b5fd; border-color: rgba(167, 139, 250, 0.35); }
+  .badge-muted { background: rgba(255,255,255,0.06); color: var(--text-secondary); border-color: var(--border); }
+
+  .hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    line-height: 1.15;
+    background: linear-gradient(90deg, #fff5dc 0%, #d4a853 60%, #e0635b 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+  }
+  .hero-desc {
+    max-width: 740px;
+    color: var(--text-secondary);
+    font-size: 15.5px;
+  }
+  .hero-emblem {
+    width: 110px;
+    height: 110px;
+    flex-shrink: 0;
+    opacity: 0.92;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-top: 24px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+  .hero-stat {
+    background: rgba(10, 12, 16, 0.55);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+  }
+  .hero-stat-label {
+    font-size: 11.5px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+  }
+  .hero-stat-value {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-top: 2px;
+  }
+
+  /* Section Styling */
+  section {
+    margin-bottom: 48px;
+    scroll-margin-top: 24px;
+  }
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+  .section-num {
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--gold);
+    background: rgba(212, 168, 83, 0.12);
+    border: 1px solid var(--border-gold);
+    padding: 3px 9px;
+    border-radius: 6px;
+  }
+  .section-header h2 {
+    font-size: 23px;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  /* Cards & Grids */
+  .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 22px;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+  }
+  .card:hover {
+    border-color: rgba(212, 168, 83, 0.35);
+  }
+  .card h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .card p, .card li {
+    font-size: 14.5px;
+    color: var(--text-secondary);
+  }
+  .card ul {
+    padding-left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .card strong { color: var(--text-primary); }
+
+  /* Stance Cards */
+  .stance-ready { border-top: 3px solid var(--ready); }
+  .stance-blood { border-top: 3px solid var(--blood); }
+  .stance-sand  { border-top: 3px solid var(--sand); }
+
+  .callout {
+    background: rgba(212, 168, 83, 0.08);
+    border: 1px solid var(--border-gold);
+    border-left: 4px solid var(--gold);
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin: 16px 0;
+  }
+  .callout strong { color: var(--gold-bright); }
+  .callout-warn {
+    background: rgba(217, 65, 65, 0.08);
+    border-color: rgba(217, 65, 65, 0.35);
+    border-left-color: var(--blood);
+  }
+  .callout-warn strong { color: #fca5a5; }
+
+  /* Pros & Cons */
+  .pro-card { border-left: 3px solid var(--emerald); }
+  .con-card { border-left: 3px solid var(--blood); }
+
+  /* Skill Filter Bar */
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    padding: 12px 14px;
+    border-radius: 10px;
+  }
+  .search-input {
+    background: var(--bg-main);
+    border: 1px solid var(--border);
+    color: var(--text-primary);
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    min-width: 240px;
+    outline: none;
+  }
+  .search-input:focus { border-color: var(--gold); }
+
+  .filter-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .pill {
+    background: var(--bg-elevated);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.15s ease;
+  }
+  .pill:hover { color: var(--text-primary); border-color: var(--gold); }
+  .pill.active {
+    background: var(--gold);
+    color: #0b0d12;
+    border-color: var(--gold);
+  }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--bg-card);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  thead {
+    background: var(--bg-elevated);
+  }
+  th {
+    text-align: left;
+    padding: 12px 14px;
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--gold-bright);
+    border-bottom: 1px solid var(--border);
+    white-space: nowrap;
+  }
+  td {
+    padding: 12px 14px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    vertical-align: top;
+    color: var(--text-secondary);
+  }
+  tbody tr:hover { background: rgba(255,255,255,0.025); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  .skill-name {
+    font-weight: 700;
+    color: var(--text-primary);
+    font-size: 14.5px;
+    display: block;
+  }
+  .skill-meta {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .tier-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    padding: 2px 7px;
+    border-radius: 5px;
+    background: rgba(255,255,255,0.07);
+    color: var(--gold-bright);
+    white-space: nowrap;
+    display: inline-block;
+  }
+
+  /* Ascendancy Tabs */
+  .tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  .tab-btn {
+    flex: 1;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    padding: 14px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: left;
+    font-family: inherit;
+    transition: all 0.2s ease;
+  }
+  .tab-btn:hover { border-color: var(--gold); }
+  .tab-btn.active {
+    background: linear-gradient(135deg, rgba(212, 168, 83, 0.16), rgba(217, 65, 65, 0.1));
+    border-color: var(--gold);
+    color: var(--text-primary);
+  }
+  .tab-btn-title {
+    font-family: 'Cinzel', serif;
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .tab-btn-sub {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  /* Node Pills for Supports */
+  .chip-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .chip {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    color: var(--text-primary);
+    font-weight: 500;
+  }
+
+  /* Links */
+  .source-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .source-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+    text-decoration: none;
+    transition: border-color 0.18s ease, background 0.18s ease;
+  }
+  .source-item:hover {
+    border-color: var(--gold);
+    background: var(--bg-card-hover);
+  }
+  .source-title {
+    font-weight: 700;
+    color: var(--gold-bright);
+    font-size: 14.5px;
+  }
+  .source-desc {
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .layout { grid-template-columns: 1fr; }
+    .sidebar {
+      position: relative;
+      height: auto;
+      border-right: none;
+      border-bottom: 1px solid var(--border);
+    }
+    .main { padding: 24px 20px 60px; }
+    .hero-grid { grid-template-columns: repeat(2, 1fr); }
+    .grid-3 { grid-template-columns: 1fr; }
+    .grid-2, .source-list { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="layout">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-eyebrow">Path of Exile 2 · Patch 1.0.0</div>
+      <div class="brand-title">THE DUELIST</div>
+      <div class="brand-sub">คู่มือฉบับสมบูรณ์: ทักษะ, สายอาชีพ &amp; Passive</div>
+    </div>
+
+    <nav>
+      <div class="nav-group-label">สารบัญหัวข้อ</div>
+      <ul class="nav-list">
+        <li><a class="nav-link active" href="#overview"><span class="nav-dot"></span>1. ภาพรวมคลาส &amp; จุดเด่น</a></li>
+        <li><a class="nav-link" href="#mechanics"><span class="nav-dot"></span>2. ระบบ Stance, Parry &amp; Blades</a></li>
+        <li><a class="nav-link" href="#skills"><span class="nav-dot"></span>3. สกิลดาบทั้งหมด (23+ สกิล)</a></li>
+        <li><a class="nav-link" href="#ascendancy"><span class="nav-dot"></span>4. สายอาชีพ (Knight &amp; Master)</a></li>
+        <li><a class="nav-link" href="#passives"><span class="nav-dot"></span>5. Passive Tree &amp; 4 บิลด์หลัก</a></li>
+        <li><a class="nav-link" href="#sources"><span class="nav-dot"></span>6. แหล่งข้อมูล &amp; YouTube</a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-stats">
+      <h4>ค่าสถานะเริ่มต้น (Base Stats)</h4>
+      <div class="attr-row"><span>Strength (STR)</span><span class="attr-str">11</span></div>
+      <div class="attr-row"><span>Dexterity (DEX)</span><span class="attr-dex">11</span></div>
+      <div class="attr-row"><span>Intelligence (INT)</span><span class="attr-int">7</span></div>
+      <div class="attr-row"><span>จุดเกิด Tree</span><span>ล่างกลาง (ร่วมกับ Mercenary)</span></div>
+      <div class="attr-row"><span>อาวุธประจำตัว</span><span>1H / 2H Swords</span></div>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+
+    <!-- HERO -->
+    <header class="hero" id="overview">
+      <div class="hero-top">
+        <div>
+          <div class="hero-badges">
+            <span class="badge badge-gold">⚔️ Full Release 1.0.0</span>
+            <span class="badge badge-blood">STR / DEX Hybrid</span>
+            <span class="badge badge-sand">Stance-Swapping</span>
+            <span class="badge badge-ready">Swords &amp; Parrying</span>
+          </div>
+          <h1>THE DUELIST</h1>
+          <p class="hero-desc">
+            นักดาบจากสังเวียนเดือดแห่ง Oriath ผู้เชี่ยวชาญการต่อสู้ระยะประชิดด้วย <strong>ดาบมือเดียว (1H), ดาบคู่ (Dual-Wield) และดาบสองมือ (2H)</strong>
+            จุดเด่นของ Duelist ใน Path of Exile 2 คือระบบ <strong>เปลี่ยนท่วงท่าแบบไดนามิกกลางการต่อสู้ (Dynamic Stances)</strong>
+            การปัดป้องสวนกลับ (Parry &amp; Counter) และการปักดาบลงพื้น (Buried Blades) เพื่อระเบิดคอมโบต่อเนื่อง
+          </p>
+        </div>
+
+        <!-- Custom SVG Emblem -->
+        <svg class="hero-emblem" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="60" cy="60" r="54" stroke="#d4a853" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <circle cx="60" cy="60" r="44" stroke="#d94141" stroke-opacity="0.45" stroke-width="1.5"/>
+          <path d="M32 88L88 32M88 32L76 34M88 32L86 44" stroke="#f0ca75" stroke-width="3" stroke-linecap="round"/>
+          <path d="M88 88L32 32M32 32L44 34M32 32L34 44" stroke="#e0635b" stroke-width="3" stroke-linecap="round"/>
+          <path d="M40 72L48 80M80 72L72 80" stroke="#d4a853" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="60" cy="60" r="7" fill="#d4a853" fill-opacity="0.9"/>
+        </svg>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-stat">
+          <div class="hero-stat-label">เปิดตัวในแพตช์</div>
+          <div class="hero-stat-value">Version 1.0 (11 ธ.ค. 2026)</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-label">อาวุธใหม่ประจำคลาส</div>
+          <div class="hero-stat-value">20+ 1H &amp; 20+ 2H Swords</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-label">Ascendancy (วันเปิดตัว)</div>
+          <div class="hero-stat-value">The Knight (พร้อมเล่นทันที)</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-label">Ascendancy สายที่ 2</div>
+          <div class="hero-stat-value">Master-at-Arms (อัปเดตตามมา)</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- PROS & CONS -->
+    <section>
+      <div class="grid-2">
+        <div class="card pro-card">
+          <h3><span style="color:var(--emerald)">▲</span> จุดแข็ง (Pros)</h3>
+          <ul>
+            <li><strong>ยืดหยุ่นสูงด้วยระบบ Stance:</strong> สกิลชุดเดียวกันสามารถเปลี่ยนรูปแบบจากเคลียร์มอนวงกว้าง (Sand) เป็นเบิร์สต์บอสเลือดไหล (Blood) ได้กลางไฟต์</li>
+            <li><strong>Parry ได้ทั้งโล่และดาบคู่:</strong> ถือโล่หรือถือดาบมือเดียว 2 ข้างก็กดปัดป้องเพื่อเปิดคอมโบระเบิดเลือดและปั่น Frenzy Charge ได้</li>
+            <li><strong>คอมโบหลากหลายมาก:</strong> เล่นได้ทั้งสาย Physical Bleed/Rupture, สาย Lightning Buried Blades, สายปั่น Cyclone และสายผู้นำทัพพร้อมคู่หู Squire</li>
+          </ul>
+        </div>
+        <div class="card con-card">
+          <h3><span style="color:var(--blood)">▼</span> ข้อควรระวัง (Cons)</h3>
+          <ul>
+            <li><strong>พึ่งพาจังหวะและลำดับปุ่ม (Combo Dependent):</strong> หากต้องการรีดดาเมจสูงสุดต้องคอยคุม Stance, Frenzy Charge, จังหวะ Parry และ Buried Blades</li>
+            <li><strong>ยืนระยะประชิดตลอดเวลา:</strong> ต้องรับมือกับท่ากวาดของบอสโดยตรง จึงต้องปั้นค่า Armour, Evasion และ Block ให้แน่น</li>
+            <li><strong>สาย Knight ต้องหาของให้คู่หูด้วย:</strong> หากเล่นสาย Summon Squire ต้องจัดหาชุดเกราะ อาวุธ และ Gem เพิ่มอีก 1 ชุดให้ลูกน้อง</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: CORE MECHANICS -->
+    <section id="mechanics">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2>ระบบการต่อสู้เฉพาะตัว (Core Mechanics)</h2>
+      </div>
+
+      <p style="color:var(--text-secondary); margin-bottom:16px;">
+        ใน PoE 2 ระบบท่วงท่า (Stances) ของ Duelist <strong>ไม่ใช่สกิลกดสลับค้างไว้แบบ PoE 1</strong> แต่เป็นการ <strong>กดค้าง (Hold)</strong> สกิลตั้งต้นเพื่อเข้าสู่ท่วงท่ากลางคอมโบ แล้วปล่อยสกิลถัดไปเพื่อรับเอฟเฟกต์เสริมทันที
+      </p>
+
+      <div class="grid-3" style="margin-bottom: 18px;">
+        <div class="card stance-ready">
+          <h3><span class="badge badge-ready">Ready Stance</span></h3>
+          <p><strong>วิธีเข้า:</strong> กดค้างสกิลตั้งต้น เช่น <strong>Bloodied Blade</strong> หรือ <strong>Sand Scour</strong></p>
+          <ul style="margin-top:8px;">
+            <li><strong>Perforate / Haemorrhage:</strong> ข้ามจังหวะฟันแรก ๆ พุ่งเข้า <em>Final Strike</em> ที่แรงและไกลกว่าทันที</li>
+            <li><strong>Earthrend:</strong> ปัก Buried Blades เรียงเป็นแถวยาวทั้งแนวแทนที่จะปักแค่ปลายรอยแยก</li>
+            <li><strong>Charged Slash:</strong> หมุนตัวยิงกระสุนสายฟ้าชิ่ง (Chaining Lightning)</li>
+            <li><strong>Rending Dash:</strong> พุ่งผ่านศัตรูได้โดย <em>ไม่หลุด</em> จาก Ready Stance</li>
+          </ul>
+        </div>
+
+        <div class="card stance-blood">
+          <h3><span class="badge badge-blood">Blood Stance</span></h3>
+          <p><strong>วิธีเข้า:</strong> กดค้าง <strong>Bloodied Blade</strong> ในจังหวะที่การฟันนั้น <em>ทำให้ศัตรูติดเลือดไหล (Bleeding)</em> (เช่น ฟันใส่เป้าที่โดน Parry หรือกิน Frenzy Charge)</p>
+          <ul style="margin-top:8px;">
+            <li><strong>เน้นดาเมจเดี่ยว &amp; เลือดไหล:</strong> เปลี่ยนสกิลถัดไปให้ปล่อยเอฟเฟกต์เลือดที่รุนแรง</li>
+            <li><strong>Perforate:</strong> ระเบิด <em>Blood Nova</em> รอบตัว</li>
+            <li><strong>Cyclone / Sword Slash:</strong> ปล่อยคลื่นเลือด (<em>Blood Waves</em>) ที่ทำดาเมจหนักขึ้น</li>
+            <li><strong>Blade Plunge:</strong> สร้างบ่อเลือด (<em>Blood Pools</em>) ทำดาเมจต่อเนื่อง</li>
+          </ul>
+        </div>
+
+        <div class="card stance-sand">
+          <h3><span class="badge badge-sand">Sand Stance</span></h3>
+          <p><strong>วิธีเข้า:</strong> กดค้าง <strong>Sand Scour</strong> หลังจากทำศัตรูติด <em>Heavy Stun</em> หรือ <em>กิน Frenzy Charge</em></p>
+          <ul style="margin-top:8px;">
+            <li><strong>เน้นเคลียร์มอนวงกว้าง &amp; คุมโซน:</strong> เพิ่มระยะโจมตีและยิงกงจักรทราย (<em>Sand Disks</em>)</li>
+            <li><strong>Perforate / Blade Plunge:</strong> ยิง <em>Sand Disks</em> กระจายเพิ่มระยะ AoE</li>
+            <li><strong>Cyclone:</strong> หมุนพร้อมยิงกงจักรทรายรอบทิศทาง เคลียร์แมปไวมาก</li>
+            <li><strong>Blind &amp; Stun:</strong> ทำงานร่วมกับการทำให้ศัตรูตาบอดและสตั๊นหนัก</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>🛡️ Dual-Wield &amp; Shield Parrying</h3>
+          <ul>
+            <li>สามารถกด <strong>Parry</strong> ได้ทั้งตอนถือ <strong>โล่ (Shield/Buckler)</strong> และตอน <strong>ถือดาบมือเดียว 2 ข้าง (Dual-Wield)</strong></li>
+            <li>เมื่อศัตรูติดสถานะ <strong>Parried</strong> ให้กด <strong>Engage</strong> เพื่อล้างดีบัฟสร้างแรงระเบิดและรับ <strong>Frenzy Charge</strong> ฟรีทันที</li>
+            <li>หรือใช้ <strong>Bloodied Blade</strong> ฟันซ้ำเป้าที่โดน Parry เพื่อระเบิดเลือด (Gore Explosion) และเข้าสู่ <strong>Blood Stance</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>⚡ Buried Blades (ดาบปักพื้น)</h3>
+          <ul>
+            <li>สกิลอย่าง <strong>Earthrend</strong> และ <strong>Rain of Steel</strong> จะปักดาบลงพื้น (คงอยู่นาน 8 วิ, สูงสุด 10 เล่ม)</li>
+            <li>ใช้สกิลสายฟ้าอย่าง <strong>Charged Slash</strong> หรือ <strong>Blade Conduit</strong> ยิงชาร์จใส่ดาบที่ปักอยู่ เพื่อปล่อยสายฟ้าชิ่ง (Chain Lightning)</li>
+            <li>ปิดคอมโบด้วย <strong>Blade Plunge</strong> (ดาบ 2 มือ) เพื่อจุดระเบิดดาบทั้งหมดบนพื้นพร้อมกันเป็นวงกว้าง</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: ALL SWORD SKILLS -->
+    <section id="skills">
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <h2>ฐานข้อมูลสกิลดาบของ The Duelist (Patch 1.0.0)</h2>
+      </div>
+
+      <div class="toolbar">
+        <input type="text" id="skillSearch" class="search-input" placeholder="🔍 ค้นหาชื่อสกิล เช่น Cyclone, Blood, Stance...">
+        <div class="filter-pills" id="skillFilters">
+          <button class="pill active" data-cat="all">ทั้งหมด (24)</button>
+          <button class="pill" data-cat="stance">Stance &amp; Setup</button>
+          <button class="pill" data-cat="bleed">Bleed &amp; Strike</button>
+          <button class="pill" data-cat="blades">Buried Blades / Lightning</button>
+          <button class="pill" data-cat="finisher">Channel &amp; Finisher</button>
+          <button class="pill" data-cat="buff">Warcry / Buff</button>
+          <button class="pill" data-cat="new10">ใหม่ใน Patch Notes 1.0</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table id="skillsTable">
+          <thead>
+            <tr>
+              <th style="width:190px;">ชื่อสกิล (Skill Gem)</th>
+              <th style="width:90px;">Tier</th>
+              <th style="width:140px;">อาวุธที่รองรับ</th>
+              <th>กลไกการทำงาน &amp; คอมโบ Stance</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-cat="stance">
+              <td><span class="skill-name">Sword Slash</span><span class="skill-meta">Basic Attack</span></td>
+              <td><span class="tier-tag">Default</span></td>
+              <td>1H / 2H Sword</td>
+              <td>โจมตีพื้นฐานด้วยดาบ — ใน <strong>Ready Stance</strong> ยิงคลื่นกระแทก, ใน <strong>Blood Stance</strong> ยิงคลื่นเลือด, ใน <strong>Sand Stance</strong> ยิงกงจักรทราย</td>
+            </tr>
+            <tr data-cat="stance bleed">
+              <td><span class="skill-name">Bloodied Blade</span><span class="skill-meta">Blood Stance Starter</span></td>
+              <td><span class="tier-tag">Tier 1</span></td>
+              <td>1H / 2H Sword</td>
+              <td>หมุนตัวพุ่งฟัน 2 ครั้ง สร้างระเบิดเลือด (Bleeding Gore Explosion) เมื่อฟันโดนเป้าที่ติด <em>Parried</em> (หรือโดนทุกตัวถ้ากิน Frenzy Charge) <strong>กดค้าง</strong> เพื่อเข้า <strong>Ready Stance</strong> หรือ <strong>Blood Stance</strong> (ถ้าทำให้ติดเลือดไหลได้)</td>
+            </tr>
+            <tr data-cat="stance">
+              <td><span class="skill-name">Sand Scour</span><span class="skill-meta">Sand Stance Starter</span></td>
+              <td><span class="tier-tag">Tier 1</span></td>
+              <td>1H / 2H Sword</td>
+              <td>ก้าวถอยหลังฟันทำให้ศัตรูติด <em>Blind</em> และทำ <em>Heavy Stun</em> เป้าหมายที่ Primed for Stun; กิน Frenzy Charge เพื่อยิงกงจักรทราย สามารถ <strong>ขัดแอนิเมชันสกิลอื่นได้ทันที</strong> <strong>กดค้าง</strong> เพื่อเข้า <strong>Ready</strong> หรือ <strong>Sand Stance</strong></td>
+            </tr>
+            <tr data-cat="stance">
+              <td><span class="skill-name">Engage</span><span class="skill-meta">Parry Payoff / Mobility</span></td>
+              <td><span class="tier-tag">Tier 1</span></td>
+              <td>1H / 2H Sword</td>
+              <td>พุ่งแทงไปข้างหน้าพร้อมผลัก (Knockback) และสะสมค่า Stun สามารถขัดแอนิเมชันสกิลอื่นได้ หากแทงโดนศัตรูที่ติด <em>Parried</em> จะล้างดีบัฟสร้างแรงระเบิดและได้ <strong>Frenzy Charge</strong></td>
+            </tr>
+            <tr data-cat="blades">
+              <td><span class="skill-name">Charged Slash</span><span class="skill-meta">Lightning / Blade Charge</span></td>
+              <td><span class="tier-tag">Tier 1</span></td>
+              <td>1H / 2H Sword</td>
+              <td>ฟันอาบสายฟ้าทำให้ติด <em>Shock</em> และชาร์จไฟให้ <strong>Buried Blades</strong> — หากใช้จาก <strong>Ready Stance</strong> จะหมุนตัวยิงกระสุนสายฟ้าชิ่ง (Chaining Electricity)</td>
+            </tr>
+            <tr data-cat="blades">
+              <td><span class="skill-name">Earthrend</span><span class="skill-meta">Buried Blade Spawner</span></td>
+              <td><span class="tier-tag">Tier 3</span></td>
+              <td>1H / 2H Sword</td>
+              <td>กรีดพื้นเป็นรอยแยกและปัก <strong>Buried Blade</strong> ที่ปลายทาง (หรือปักเป็นแถวยาวเต็มแนวเมื่อใช้จาก <strong>Ready Stance</strong>) ดาบอยู่ได้ 8 วิ สูงสุด 10 เล่ม และยิงสายฟ้าชิ่งเมื่อถูกชาร์จ</td>
+            </tr>
+            <tr data-cat="bleed">
+              <td><span class="skill-name">Haemorrhage</span><span class="skill-meta">Bleed / Rupture</span></td>
+              <td><span class="tier-tag">Tier 3</span></td>
+              <td>1H / 2H Sword</td>
+              <td>ฟันกวาดระยะไกล 3 จังหวะ ทำให้สถานะเลือดไหลติด <strong>Rupture</strong> (เลือดไหลลดไวขึ้นมาก) หากใช้จาก <strong>Ready Stance</strong> จะข้ามไปฟันจังหวะสุดท้ายที่ระยะไกลกว่าทันที</td>
+            </tr>
+            <tr data-cat="buff">
+              <td><span class="skill-name">Intimidate</span><span class="skill-meta">Warcry / Exert</span></td>
+              <td><span class="tier-tag">Tier 3</span></td>
+              <td>Warcry</td>
+              <td>คำรามข่มขวัญศัตรูรอบข้าง (Intimidate) และเสริมพลังให้การโจมตีประชิดถัดไปปล่อยคลื่นกระแทก (Shockwave) สามารถข้ามคูลดาวน์ได้ด้วยการใช้ Endurance Charge</td>
+            </tr>
+            <tr data-cat="blades finisher">
+              <td><span class="skill-name">Blade Plunge</span><span class="skill-meta">Detonator / Channel</span></td>
+              <td><span class="tier-tag">Tier 5</span></td>
+              <td><strong>Two-Handed Sword</strong></td>
+              <td>ชาร์จได้สูงสุด 4 วินาที ส่งรอยแยก 3 เส้นปัก Buried Blades ก่อน <strong>จุดระเบิด Buried Blades ทั้งหมดบนพื้น</strong> เมื่อปล่อยปุ่ม — สร้าง <em>Blood Pools</em> (Blood Stance) หรือ <em>Sand Disks</em> (Sand Stance)</td>
+            </tr>
+            <tr data-cat="stance bleed">
+              <td><span class="skill-name">Rending Dash</span><span class="skill-meta">Dash / Blood Loss</span></td>
+              <td><span class="tier-tag">Tier 5</span></td>
+              <td>1H / 2H Sword</td>
+              <td>พุ่งทะลุผ่านศัตรู กระตุ้น <em>Wind Blades</em> ทันทีและเร่งให้ศัตรูที่ติด Blood Loss เสียเลือดเพิ่ม <strong>ใช้งานใน Ready Stance ได้โดยไม่หลุด Stance</strong></td>
+            </tr>
+            <tr data-cat="bleed">
+              <td><span class="skill-name">Perforate</span><span class="skill-meta">Multi-Stab / Bleed</span></td>
+              <td><span class="tier-tag">Tier 5</span></td>
+              <td>1H / 2H Sword</td>
+              <td>แทงรัว 3 ครั้งปิดท้ายด้วยการควงสว่านทำให้ติดเลือดไหล — ใน <strong>Ready Stance</strong> แทงท่าปิดทันที, ใน <strong>Blood Stance</strong> ปล่อย <em>Blood Nova</em>, ใน <strong>Sand Stance</strong> ปล่อย <em>Sand Disks</em></td>
+            </tr>
+            <tr data-cat="finisher">
+              <td><span class="skill-name">Cyclone</span><span class="skill-meta">Spin-to-Win / Channel</span></td>
+              <td><span class="tier-tag">Tier 7</span></td>
+              <td><strong>Dual-Wield / 2H Sword</strong></td>
+              <td>กดค้างหมุนตัวโจมตีขณะเคลื่อนที่ ดูดซับพื้นธาตุ (Elemental Ground) ที่เดินผ่านเพื่อเสริมพลัง — ปล่อยคลื่นเลือด (<strong>Blood Stance</strong>) หรือกงจักรทราย (<strong>Sand Stance</strong>) เป็นสกิลฟาร์ม Starter ที่ลื่นที่สุด</td>
+            </tr>
+            <tr data-cat="buff">
+              <td><span class="skill-name">Echoing Strikes</span><span class="skill-meta">Frenzy Payoff / Afterimage</span></td>
+              <td><span class="tier-tag">Tier 9</span></td>
+              <td>Buff / Strike</td>
+              <td>กิน <strong>Frenzy Charges</strong> เพื่อเสริมพลังให้ Strike ถัดไป สร้างร่างเงา (Afterimages) ออกมาฟันซ้ำในตำแหน่งเพิ่มเติม — คอมโบโหดมากคู่กับ <em>Worldcutter</em></td>
+            </tr>
+            <tr data-cat="blades">
+              <td><span class="skill-name">Blade Conduit</span><span class="skill-meta">100% Lightning Nova</span></td>
+              <td><span class="tier-tag">Tier 9</span></td>
+              <td>1H / 2H Sword</td>
+              <td>แปลงดาเมจกายภาพ 100% เป็นสายฟ้า ระเบิดคลื่น Nova รอบตัว ทิ้งพื้น <em>Shocked Ground</em> และชาร์จพลังให้ <strong>Buried Blades</strong> ทั้งหมดในระยะ</td>
+            </tr>
+            <tr data-cat="buff">
+              <td><span class="skill-name">Blood Rage</span><span class="skill-meta">Rage → Frenzy</span></td>
+              <td><span class="tier-tag">Tier 9</span></td>
+              <td>Utility / Spear-Sword</td>
+              <td>กินค่า <strong>Rage</strong> ทั้งหมดที่มีเพื่อแปลงเป็น <strong>Frenzy Charges</strong> ช่วยเลี้ยงลูป Stance และ Echoing Strikes ตอนสู้บอส</td>
+            </tr>
+            <tr data-cat="finisher">
+              <td><span class="skill-name">Worldcutter</span><span class="skill-meta">Ultimate Cleave / Channel</span></td>
+              <td><span class="tier-tag">Tier 11</span></td>
+              <td><strong>Two-Handed Sword</strong></td>
+              <td>กดค้างชาร์จพลังหุ้มดาบสองมือแล้วปลดปล่อยคลื่นฟันผ่าโลกขนาดมหึมา ขยายทั้งพื้นที่ (AoE) และดาเมจตามจำนวนสเตจที่ชาร์จ</td>
+            </tr>
+            <tr data-cat="blades finisher">
+              <td><span class="skill-name">Rain of Steel</span><span class="skill-meta">Glory Skill</span></td>
+              <td><span class="tier-tag">Tier 13</span></td>
+              <td>1H / 2H Sword</td>
+              <td>สะสมค่า <strong>Glory</strong> จากการทำ Heavy Stun เมื่อเต็มจะเรียกฝนดาบถล่มพื้นที่ สร้างความเสียหายหนักและทิ้ง <strong>Buried Blades</strong> ไว้เต็มพื้น</td>
+            </tr>
+            <tr data-cat="new10 bleed">
+              <td><span class="skill-name">Slicing Winds</span><span class="skill-meta">Wind / Physical Strike</span></td>
+              <td><span class="tier-tag">Tier 5</span></td>
+              <td>1H / 2H Sword</td>
+              <td>ฟันต่อเนื่องไปข้างหน้าปลดปล่อยคมลมระยะ 5 เมตร แปะสถานะ <strong>Wind Blades</strong> (ใช้คู่กับ Rending Dash) เมื่อถือดาบคู่ อาวุธทั้งสองข้างจะคำนวณฮิตแยกกัน</td>
+            </tr>
+            <tr data-cat="new10">
+              <td><span class="skill-name">Arcane Parry</span><span class="skill-meta">Patch 1.0.0 New</span></td>
+              <td><span class="tier-tag">1.0.0</span></td>
+              <td>Parry / Sword</td>
+              <td>สกิลใหม่ที่ประกาศใน Patch Notes 1.0.0 (คาดว่าเกี่ยวข้องกับการปัดป้องสกิลเวท/ธาตุ — รอตัวเลขเต็มวันเปิดเซิร์ฟเวอร์)</td>
+            </tr>
+            <tr data-cat="new10">
+              <td><span class="skill-name">Eviscerate</span><span class="skill-meta">Patch 1.0.0 New</span></td>
+              <td><span class="tier-tag">1.0.0</span></td>
+              <td>Sword / Counter</td>
+              <td>สกิลใหม่ใน Patch Notes 1.0.0 แนวโจมตีสวนกลับหรือฉีกกระชากเป้าหมาย (รอรายละเอียดตัวเลขเต็มในเกม)</td>
+            </tr>
+            <tr data-cat="new10">
+              <td><span class="skill-name">Gladiator's Prowess</span><span class="skill-meta">Patch 1.0.0 New</span></td>
+              <td><span class="tier-tag">1.0.0</span></td>
+              <td>Buff / Persistent</td>
+              <td>สกิลใหม่ใน Patch Notes 1.0.0 (รอรายละเอียดเอฟเฟกต์เต็มในเกม)</td>
+            </tr>
+            <tr data-cat="new10">
+              <td><span class="skill-name">Sandblast</span><span class="skill-meta">Patch 1.0.0 New</span></td>
+              <td><span class="tier-tag">1.0.0</span></td>
+              <td>Sword / Sand</td>
+              <td>สกิลสายทรายตัวใหม่ใน Patch Notes 1.0.0 เสริมคอมโบ Sand Stance / Blind (รอรายละเอียดเต็มในเกม)</td>
+            </tr>
+            <tr data-cat="new10">
+              <td><span class="skill-name">Seething Metal</span><span class="skill-meta">Patch 1.0.0 New</span></td>
+              <td><span class="tier-tag">1.0.0</span></td>
+              <td>Sword</td>
+              <td>สกิลใหม่ใน Patch Notes 1.0.0 (รอรายละเอียดเต็มในเกม)</td>
+            </tr>
+            <tr data-cat="new10">
+              <td><span class="skill-name">Shock and Awe / Skewer</span><span class="skill-meta">Patch 1.0.0 New (2 สกิล)</span></td>
+              <td><span class="tier-tag">1.0.0</span></td>
+              <td>Sword</td>
+              <td>2 สกิลใหม่เพิ่มเติมในรายชื่อ Duelist Patch 1.0.0 (คาดว่าเสริมด้าน Stun/Shock และ Impale/Piercing — รอตัวเลขเต็มวันเปิด)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card" style="margin-top: 16px;">
+        <h3>💎 Support Gems ประจำสายดาบ (Associated Sword Supports)</h3>
+        <p>Support Gem ที่ออกแบบมารองรับเมคานิค Parry, Stance, Wind Blades และ Buried Blades ของ Duelist โดยเฉพาะ:</p>
+        <div class="chip-grid">
+          <span class="chip">Heavy Swing</span>
+          <span class="chip">Eroding Sands</span>
+          <span class="chip">Surprise Attack</span>
+          <span class="chip">Gouge</span>
+          <span class="chip">Amplification</span>
+          <span class="chip">Galvanising Blades</span>
+          <span class="chip">Shattering Parry</span>
+          <span class="chip">Wind Blades</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: ASCENDANCY CLASSES -->
+    <section id="ascendancy">
+      <div class="section-header">
+        <span class="section-num">04</span>
+        <h2>สายอาชีพขั้นสูง (Ascendancy Classes)</h2>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="knight">
+          <div class="tab-btn-title">
+            <span>🛡️ THE KNIGHT</span>
+            <span class="badge badge-emerald">พร้อมเล่น 1.0</span>
+          </div>
+          <div class="tab-btn-sub">ผู้นำทัพแนวหน้า · คู่หู Squire · ธงรบ 5 จักรวรรดิ · รถศึก Chariot</div>
+        </button>
+        <button class="tab-btn" data-tab="master">
+          <div class="tab-btn-title">
+            <span>⚔️ THE MASTER-AT-ARMS</span>
+            <span class="badge badge-purple">อัปเดตตามมา (Post-1.0)</span>
+          </div>
+          <div class="tab-btn-sub">ปรมาจารย์ศาสตราวุธพันกระบวนท่า · โหนด Passive ยังไม่เปิดเผยอย่างเป็นทางการ</div>
+        </button>
+      </div>
+
+      <!-- KNIGHT TAB -->
+      <div class="tab-panel active" id="tab-knight">
+        <div class="callout">
+          <strong>ภาพรวม The Knight:</strong> ออกแบบมาให้เป็นผู้บัญชาการแนวหน้าที่สู้เคียงบ่าเคียงไหล่กับคู่หู <strong>Squire</strong> (แต่งตัวและใส่สกิลให้ได้เองเหมือนมีผู้เล่นคนที่ 2) ปักธงรบ <strong>War Banners</strong> ของจักรวรรดิ Wraeclast, ขี่รถศึก <strong>Liberator's Chariot</strong> พุ่งชนสตั๊นแม้กระทั่งบอส และใช้ทรัพยากร <strong>Glory &amp; Valour</strong> เพื่อปลดปล่อยคลื่นแห่งความยุติธรรม
+        </div>
+
+        <h3 style="margin: 20px 0 12px; color: var(--gold-bright);">ตาราง Ascendancy Passive Tree ของ The Knight (ครบทุกโหนด)</h3>
+        <div class="table-wrap" style="margin-bottom: 22px;">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:190px;">ชื่อโหนด (Node)</th>
+                <th style="width:110px;">ประเภท</th>
+                <th>ความสามารถ &amp; เอฟเฟกต์ (ข้อมูลจาก ExileCon / PoE2DB)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="skill-name">Esteemed Mentor</span></td>
+                <td><span class="badge badge-gold">Notable</span></td>
+                <td>ได้รับสกิล <strong>Summon Squire</strong>: เรียกคู่หู (เลเวลต่ำกว่าเรา 1 เวล, ฟื้นคืนชีพได้) ที่ใส่เกราะ, อาวุธประชิด (ยกเว้น Talisman) และ Gem สาย Melee Attack / Warcry / Mark ได้เอง <strong>ตัวเราทำดาเมจแรงขึ้น 20% more Damage ต่อสกิลที่แตกต่างกันแต่ละอย่างที่ Squire กดใช้ในช่วง 8 วินาทีที่ผ่านมา</strong></td>
+              </tr>
+              <tr>
+                <td><span class="skill-name">Bannerlord</span></td>
+                <td><span class="badge badge-gold">Notable (เลือก 1)</span></td>
+                <td>เลือกธงจักรวรรดิได้ 1 จาก 5 แบบ: <strong>Maraketh</strong>, <strong>Karui</strong>, <strong>Vaal</strong>, <strong>Ezomyte</strong> หรือ <strong>Kalguuran Standard</strong> (ดูรายละเอียดทั้ง 5 ธงในตารางด้านล่าง)</td>
+              </tr>
+              <tr>
+                <td><span class="skill-name">Glorious Entrance</span></td>
+                <td><span class="badge badge-gold">Notable</span></td>
+                <td>ได้รับสกิล <strong>Liberator's Chariot</strong>: สกิล Channel ใช้ 100 Glory ขี่รถศึกพุ่งชนศัตรูด้วยความเร็วเคลื่อนที่ +30% (สเกลตาม Move Speed) พร้อม <strong>800% more Stun Buildup</strong> (สตั๊นได้แม้กระทั่งมอน Rare และ Unique) และจะแบก <strong>War Banner</strong> ไปด้วยขณะชาร์จแล้วปักทิ้งไว้บนพื้นหลังจบ</td>
+              </tr>
+              <tr>
+                <td><span class="skill-name">Honourbound</span></td>
+                <td><span class="badge badge-gold">Notable</span></td>
+                <td>ได้รับสกิล <strong>Honourbound Blade</strong>: ได้รับ 5 Valour ทุก 2 วิเมื่อมี Rare/Unique อยู่ในระยะ Presence และได้ 5 Valour ต่อทุก 10 Glory ที่ใช้ไป — เมื่อ Valour เต็มจะเข้าสถานะ <em>Honourbound</em> ทำให้ทุกการฟัน Strike กิน 5 Valour เพื่อปล่อย <strong>Waves of Justice</strong> พุ่งไปข้างหน้า</td>
+              </tr>
+              <tr>
+                <td><span class="skill-name">Oathsworn</span></td>
+                <td><span class="badge badge-gold">Notable</span></td>
+                <td>เมื่อเข้าสู่สถานะ <strong>Honourbound</strong> (Valour เต็ม) จะสุ่มได้รับบัฟ <strong>Shrine (สายไม่ใช่ดาเมจ)</strong> นาน 20 วินาที (เชื่อมต่อจากโหนด Honourbound)</td>
+              </tr>
+              <tr>
+                <td><span class="skill-name">Lead the Crusade</span></td>
+                <td><span class="badge badge-gold">Notable (เลือก 1)</span></td>
+                <td>เลือก 1 ใน 2 รูปแบบ:<br>• <strong>สายตีบอส:</strong> 15% more Damage เมื่อมี Rare/Unique 1 ตัวใน Presence และ 15% less Damage Taken เมื่อถูกรุม (Surrounded)<br>• <strong>สายลุยฝูง:</strong> 15% more Damage เมื่อถูกรุม และ 15% less Damage Taken เมื่อมี Rare/Unique ใน Presence</td>
+              </tr>
+              <tr>
+                <td><span class="skill-name">Righteous Bastion</span></td>
+                <td><span class="badge badge-gold">Notable</span></td>
+                <td>ได้รับเกราะป้องกัน <strong>Guard นาน 4 วินาที เท่ากับ 25% ของความเสียหายที่ Block ได้</strong> (เหมาะมากกับสายถือโล่/ปัดป้อง)</td>
+              </tr>
+              <tr>
+                <td><span class="skill-name">Minor Passives (7 โหนด)</span></td>
+                <td><span class="badge badge-muted">Minor</span></td>
+                <td>
+                  • <strong>Companion Damage:</strong> Companions deal 15% increased Damage <em>(นำไป Esteemed Mentor)</em><br>
+                  • <strong>Banner Duration:</strong> Banner Skills have 25% increased Duration <em>(นำไป Bannerlord)</em><br>
+                  • <strong>Glory Generation (x2):</strong> Skills which require Glory generate 1 Glory every 2 seconds <em>(นำไป Glorious Entrance &amp; Lead the Crusade)</em><br>
+                  • <strong>Armour and Evasion:</strong> 15% increased Armour and Evasion Rating <em>(นำไป Honourbound)</em><br>
+                  • <strong>Empowered Attack Damage:</strong> Empowered Attacks deal 20% increased Damage <em>(เชื่อม Honourbound → Oathsworn)</em><br>
+                  • <strong>Block:</strong> 8% increased Block chance <em>(นำไป Righteous Bastion)</em>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 style="margin: 20px 0 12px; color: var(--gold-bright);">🚩 เปรียบเทียบ 5 ธงจักรวรรดิ (Bannerlord Empire Standards)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:170px;">ชื่อธง (Standard)</th>
+                <th style="width:180px;">จุดเด่น / แนวทาง</th>
+                <th>เอฟเฟกต์เมื่อปักธง (หรือแบกบนรถศึก Chariot)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="skill-name">Maraketh Standard</span></td>
+                <td><span class="badge badge-sand">Whirlwind &amp; CC</span></td>
+                <td>สร้างพายุหมุน (Whirlwinds) 3 ลูกทันทีที่ปัก และเพิ่ม 1 ลูกทุก 2.3 วิ ช่วยสโลว์และทำให้ศัตรู Blind เมื่อเราเดินเข้า/ออกพายุจะยุบตัวระเบิดดาเมจ ผลักศัตรู และให้บัฟกับพันธมิตร</td>
+              </tr>
+              <tr>
+                <td><span class="skill-name">Karui Standard</span></td>
+                <td><span class="badge badge-blood">Warcry &amp; Slam</span></td>
+                <td>สร้างแท่งหินผุด (Earthen Protrusions) 3 แท่งทันทีที่ปัก และเพิ่ม 1 แท่งทุก 1.4 วิ เมื่อกด <strong>Warcry</strong> ใกล้ ๆ จะทำให้หินแตกออกเป็นคลื่น Slam รอบทิศและบัฟพันธมิตร</td>
+              </tr>
+              <tr>
+                <td><span class="skill-name">Vaal Standard</span></td>
+                <td><span class="badge badge-blood">Blood Ground &amp; DoT</span></td>
+                <td>สร้างพื้นเลือด (Blood Fields) 2 จุดทันที และเพิ่มทุก 8 วิ ทำดาเมจ Physical DoT, แปะ <strong>Corrupted Blood</strong> ใส่ศัตรู, บัฟพันธมิตรที่ยืนในวง และคอมโบให้ <em>Cyclone</em> ดูดซับพื้นเลือดได้</td>
+              </tr>
+              <tr>
+                <td><span class="skill-name">Ezomyte Standard</span></td>
+                <td><span class="badge badge-purple">Curse Aura</span></td>
+                <td>ธงที่ปักและออร่าของธงจะ <strong>แปะคำสาป (Curse Skills) ที่เสียบไว้ใส่มอนสเตอร์ในพื้นที่อัตโนมัติ</strong> (ลด Curse Magnitude เล็กน้อยที่ ~21% เพื่อแลกกับความสะดวก)</td>
+              </tr>
+              <tr>
+                <td><span class="skill-name">Kalguuran Standard</span></td>
+                <td><span class="badge badge-muted">TBA</span></td>
+                <td>ยืนยันเป็นตัวเลือกที่ 5 บนโหนด Bannerlord แต่ยังไม่เปิดเผยเอฟเฟกต์รายละเอียดเต็ม (รอเปิดเผยในแพตช์ 1.0)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- MASTER-AT-ARMS TAB -->
+      <div class="tab-panel" id="tab-master">
+        <div class="callout callout-warn">
+          <strong>สถานะการเปิดตัว:</strong> แม้หน้า Patch Notes 1.0.0 จะมีรายชื่อ <strong>The Master-at-Arms</strong> เป็น Ascendancy สายที่ 2 ของ Duelist แต่เอกสารจาก GGG และ Wiki ระบุตรงกันว่า <strong>ยังไม่เปิดเผยโหนด Passive อย่างเป็นทางการ และอาจเปิดให้เล่นในอัปเดตถัดไปหลังวันเปิดตัว 1.0 (Post-1.0)</strong> แนะนำให้วางแผนเริ่มเล่นเป็น <strong>The Knight</strong> ก่อนในวันแรก
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>📜 ธีมและตัวตน (Official Lore)</h3>
+            <p>
+              <em>"The Master-at-Arms has dedicated his life to his craft, becoming an expert in a thousand forms of combat. Whatever the fight, he has the skills and the weaponry to prevail."</em>
+            </p>
+            <p style="margin-top:10px;">
+              เน้นความเป็นปรมาจารย์ด้านอาวุธและการพลิกแพลงสไตล์การต่อสู้ทุกรูปแบบ แตกต่างจาก Knight ที่เน้นการบัญชาการและคู่หู
+            </p>
+          </div>
+          <div class="card">
+            <h3>🔎 ข้อมูลวิเคราะห์ &amp; ข่าวลือ (ยังไม่ยืนยัน 100%)</h3>
+            <ul>
+              <li>ชื่อเรียกภายในช่วงพัฒนา (Internal Name) คือ <strong>"Weapon Master"</strong></li>
+              <li><strong>ข้อมูลที่หลุดบน PoE2DB (ระบุว่า not official):</strong> มีการพูดถึงโหนดที่อาจให้ <em>Third Weapon Slot (ช่องอาวุธที่ 3)</em> และ <em>Weapon Quality grants an additional effect</em></li>
+              <li><strong>การคาดการณ์จากคอมมูนิตี้:</strong> อาจมีโบนัสสำหรับการถืออาวุธต่างชนิดพร้อมกัน, ปลดล็อกการใช้ Skill Gem ข้ามประเภทอาวุธ หรือเพิ่มแต้ม Weapon Set Points พิเศษ</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: PASSIVE TREE & BUILDS -->
+    <section id="passives">
+      <div class="section-header">
+        <span class="section-num">05</span>
+        <h2>Passive Skill Tree &amp; 4 แนวทางบิลด์ยอดนิยม</h2>
+      </div>
+
+      <div class="callout callout-warn">
+        <strong>⚠️ ข้อควรระวังสำคัญสำหรับ Patch 1.0:</strong> GGG ได้ทำการ <strong>Rework Passive Skill Tree ครั้งใหญ่ใน 1.0</strong> โดยเพิ่มค่าสเตตัสใหม่หลายร้อยจุด และย้าย <strong>Jewel Socket ทั้งหมดเข้าไปอยู่ใน Cluster</strong> ดังนั้นแผนผัง Passive จากแพตช์ 0.5 ไม่สามารถนำมาใช้ตรง ๆ ได้ ต้องวางเส้นทางใหม่ตามผัง 1.0
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 20px;">
+        <div class="card">
+          <h3>🌳 โซน Passive เริ่มต้น (Bottom-Middle STR/DEX)</h3>
+          <p>Duelist เกิดจุดเดียวกับ Mercenary ทำให้เข้าถึงกลุ่มโหนดสำคัญเหล่านี้ได้ง่ายตั้งแต่ Act 1:</p>
+          <ul style="margin-top:8px;">
+            <li><strong>การป้องกัน:</strong> Hybrid <strong>Armour &amp; Evasion</strong>, Block Chance, Stun Threshold และ Movement Speed</li>
+            <li><strong>ดาเมจอาวุธ:</strong> 1H/2H Sword Damage, Attack Speed, Accuracy, Physical Damage และ Bleeding / Rupture</li>
+            <li><strong>เมคานิคเสริม:</strong> Stun Buildup (เข้ากับ Sand Stance &amp; Chariot), Frenzy Charge, Warcry Buffs และ Companion Damage (สำหรับ Knight Squire)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>🗡️ แนวทางอุปกรณ์ &amp; Unique เด่น</h3>
+          <ul>
+            <li><strong>ช่วงเก็บเลเวล:</strong> สกิลสายโจมตีสเกลตามดาเมจอาวุธโดยตรง <strong>ต้องหมั่นเปลี่ยนดาบใหม่บ่อย ๆ</strong> (ดาบ 2 มือเล่นง่ายตอนเก็บเวล ส่วนถือโล่เหมาะตอนสู้บอสยาก)</li>
+            <li><strong>ชุดเกราะ:</strong> เน้นฐานผสม <strong>Armour + Evasion</strong> พร้อมเลี้ยงค่า STR และ DEX ให้พอดีกับ Gem</li>
+            <li><strong>Unique เด่นที่ยืนยันแล้ว:</strong> <strong>Oro's Sacrifice</strong> (ดาบ 2 มือ Unique ที่ให้สกิลเทเลพอร์ตฟันไฟ <em>Infernal Step</em>) และ <strong>Abyssus</strong> (หมวกเพิ่มดาเมจประชิดมหาศาล)</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 style="margin: 22px 0 12px; color: var(--gold-bright);">🔥 4 แนวทางบิลด์ Duelist เด่นจาก Playtest 1.0</h3>
+      <div class="grid-2">
+        <div class="card">
+          <h3>1. Cyclone Starter (Blood / Sand Stance) <span class="badge badge-emerald">แนะนำมือใหม่</span></h3>
+          <p><strong>สกิลหลัก:</strong> <code>Cyclone</code> (ปลด Tier 7) + <code>Bloodied Blade</code> / <code>Sand Scour</code> + <code>Vaal Standard</code></p>
+          <p style="margin-top:6px;">
+            เล่นลื่นและปลอดภัยที่สุดในการเริ่มต้นลีก ไม่ต้องพึ่ง Unique เฉพาะทาง แค่ปักธงสร้างพื้นธาตุ/พื้นเลือดแล้วปั่น <strong>Cyclone</strong> เคลียร์แมปยาว ๆ (สลับเป็น Sand Stance เพื่อยิงกงจักรทรายกว้าง ๆ หรือ Blood Stance เพื่อฟันบอส)
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>2. Buried Blades + Squire (Boss Deleter)</h3>
+          <p><strong>สกิลหลัก:</strong> <code>Blade Plunge</code> + <code>Blade Conduit</code> + <strong>Knight Squire</strong> (ใส่ <code>Earthrend</code>)</p>
+          <p style="margin-top:6px;">
+            ปกติคอมโบ Buried Blades ต้องกดถึง 4–5 ปุ่ม แต่เมื่อเลือก <strong>Knight</strong> แล้วจับ <strong>Squire</strong> ใส่ <code>Earthrend</code> ลูกน้องจะช่วยปักดาบลงพื้นให้ตลอดเวลา เราแค่ชาร์จสายฟ้าแล้วกด <code>Blade Plunge</code> ระเบิดบอสหายทั้งหลอด
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>3. Bleed &amp; Rupture Duelist (Blood Stance)</h3>
+          <p><strong>สกิลหลัก:</strong> <code>Bloodied Blade</code> + <code>Perforate</code> + <code>Haemorrhage</code> + <code>Rending Dash</code></p>
+          <p style="margin-top:6px;">
+            เน้นปัดป้อง (Parry) หรือกิน Frenzy Charge เพื่อเข้า <strong>Blood Stance</strong> แล้วใช้ <code>Haemorrhage</code> แปะสถานะ <strong>Rupture</strong> เร่งเลือดไหลให้ลดไวสุดขีด คู่กับ Squire ถือหอกช่วยแปะ Mark และ <code>Vaal Standard</code>
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>4. Worldcutter One-Shot Finisher</h3>
+          <p><strong>คอมโบเต็ม:</strong> <code>Blood Rage</code> → <code>Sand Scour</code> → <code>Intimidate</code> → <code>Echoing Strikes</code> → <code>Worldcutter</code></p>
+          <p style="margin-top:6px;">
+            สายดาบสองมือสุดอลังการ สะสม Frenzy Charge แล้วกด <code>Intimidate</code> + <code>Echoing Strikes</code> เพื่อสร้างร่างเงาฟันซ้ำ ก่อนชาร์จ <code>Worldcutter</code> ผ่าบอสทีเดียวจบ (ใช้จังหวะและปุ่มกดเยอะที่สุด แต่สะใจที่สุด)
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: SOURCES & YOUTUBE -->
+    <section id="sources">
+      <div class="section-header">
+        <span class="section-num">06</span>
+        <h2>แหล่งข้อมูลอ้างอิง &amp; คลิป YouTube แนะนำ</h2>
+      </div>
+
+      <div class="source-list">
+        <a class="source-item" href="https://poe2db.tw/us/Version_1.0.0" target="_blank" rel="noopener">
+          <span class="source-title">📄 PoE2DB — Version 1.0.0 Patch Notes</span>
+          <span class="source-desc">รายชื่อสกิลใหม่ทั้งหมดของ Duelist, อาวุธดาบ 40+ แบบ และระบบใหม่ใน Full Release</span>
+        </a>
+        <a class="source-item" href="https://poe2db.tw/Knight" target="_blank" rel="noopener">
+          <span class="source-title">🛡️ PoE2DB — Knight Ascendancy Database</span>
+          <span class="source-desc">ข้อมูลโหนด Notable และ Minor Passive ทั้งหมดของสาย The Knight</span>
+        </a>
+        <a class="source-item" href="https://pathofexile2.wiki.fextralife.com/Duelist" target="_blank" rel="noopener">
+          <span class="source-title">📚 Fextralife Wiki — Duelist &amp; Sword Skills</span>
+          <span class="source-desc">ตารางสกิลดาบแยกตาม Tier, กลไก Ready/Blood/Sand Stance และ Support Gems</span>
+        </a>
+        <a class="source-item" href="https://pathofexile2.wiki.fextralife.com/Knight" target="_blank" rel="noopener">
+          <span class="source-title">🚩 Fextralife Wiki — Knight &amp; 5 Empire Standards</span>
+          <span class="source-desc">เจาะลึก Summon Squire, Liberator's Chariot, Honourbound และธงทั้ง 5 จักรวรรดิ</span>
+        </a>
+        <a class="source-item" href="https://mobalytics.gg/poe-2/guides/duelist" target="_blank" rel="noopener">
+          <span class="source-title">🧭 Mobalytics — PoE 2 Duelist Overview</span>
+          <span class="source-desc">สรุป Base Attributes, ตำแหน่งบน Passive Tree และภาพรวมสายอาชีพ</span>
+        </a>
+        <a class="source-item" href="https://www.youtube.com/watch?v=XnF3Y7_APt4" target="_blank" rel="noopener">
+          <span class="source-title">▶️ YouTube (LumdouN) — What Can the 17 Skills Do? Duelist</span>
+          <span class="source-desc">รีวิวเจาะลึกสกิลดาบ Duelist ทั้ง 17 สกิลพร้อมภาพตัวอย่างเกมเพลย์</span>
+        </a>
+        <a class="source-item" href="https://www.youtube.com/watch?v=MPz9I7-4K9E" target="_blank" rel="noopener">
+          <span class="source-title">▶️ YouTube (P4wnyhof) — I Played Shadow &amp; Duelist for 8 Hours</span>
+          <span class="source-desc">รีวิวจากประสบการณ์ลองเล่นจริง 5 ชั่วโมงเต็มกับ Duelist และ Knight's Squire</span>
+        </a>
+        <a class="source-item" href="https://www.youtube.com/watch?v=z1XKekrL0aA" target="_blank" rel="noopener">
+          <span class="source-title">▶️ YouTube (Prozu) — In-Depth Overview of Swords &amp; Duelist 1.0</span>
+          <span class="source-desc">วิเคราะห์ตัวเลขสกิลดาบ, Support Gem ใหม่ และคอมโบ Bleed Cyclone ใน 1.0</span>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      Path of Exile 2 · Version 1.0.0 Full Release — The Duelist Encyclopedia Guide · ข้อมูลอัปเดต ณ ธันวาคม 2026 (ตัวเลขบางส่วนจาก ExileCon Showcase อาจมีการปรับเล็กน้อยในวันเปิดเซิร์ฟเวอร์จริง)
+    </footer>
+  </main>
+</div>
+
+<script>
+  // Skill Search & Category Filter
+  const searchInput = document.getElementById('skillSearch');
+  const filterBtns = document.querySelectorAll('#skillFilters .pill');
+  const skillRows = document.querySelectorAll('#skillsTable tbody tr');
+  let activeCat = 'all';
+
+  function filterSkills() {
+    const q = searchInput.value.trim().toLowerCase();
+    skillRows.forEach(row => {
+      const cats = row.dataset.cat || '';
+      const text = row.textContent.toLowerCase();
+      const matchCat = activeCat === 'all' || cats.includes(activeCat);
+      const matchSearch = !q || text.includes(q);
+      row.style.display = (matchCat && matchSearch) ? '' : 'none';
+    });
+  }
+
+  searchInput.addEventListener('input', filterSkills);
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeCat = btn.dataset.cat;
+      filterSkills();
+    });
+  });
+
+  // Ascendancy Tabs
+  const tabBtns = document.querySelectorAll('.tab-btn');
+  const tabPanels = document.querySelectorAll('.tab-panel');
+  tabBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.tab;
+      tabBtns.forEach(b => b.classList.remove('active'));
+      tabPanels.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-' + target).classList.add('active');
+    });
+  });
+
+  // Sidebar Scrollspy
+  const sections = document.querySelectorAll('header[id], section[id]');
+  const navLinks = document.querySelectorAll('.nav-link');
+  window.addEventListener('scroll', () => {
+    let current = 'overview';
+    sections.forEach(sec => {
+      const top = sec.offsetTop - 120;
+      if (window.scrollY >= top) current = sec.id;
+    });
+    navLinks.forEach(link => {
+      link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+    });
+  }, { passive: true });
+</script>
+
+<!-- Back to Hub Floating Button -->
+<style>
+  .hub-back-btn {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    z-index: 9999;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: rgba(12, 14, 20, 0.90);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(212, 168, 83, 0.45);
+    color: #f3cd7a;
+    font-family: 'Noto Sans Thai', sans-serif;
+    font-size: 13.5px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+    transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  }
+  .hub-back-btn:hover {
+    transform: translateY(-2px);
+    background: rgba(212, 168, 83, 0.18);
+    border-color: #f3cd7a;
+    color: #ffffff;
+    box-shadow: 0 12px 32px rgba(212, 168, 83, 0.25);
+  }
+</style>
+<a href="../index.html" class="hub-back-btn" title="กลับไปหน้ารวมไกด์ทั้งหมด">
+  <span>←</span>
+  <span>กลับหน้าแรก (All Guides)</span>
+</a>
+</body>
+</html>

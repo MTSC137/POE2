@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CRIMSON VALKYRIE — Huntress (Amazon) Crit Bleed Sword Guide | PoE 2 1.0.0</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Noto+Sans+Thai:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-main: #09080b;
+    --bg-nav: rgba(12, 10, 15, 0.92);
+    --bg-card: #141118;
+    --bg-elevated: #1c1723;
+    --border: #2d2436;
+    --border-blood: rgba(220, 38, 38, 0.45);
+    --border-gold: rgba(217, 160, 62, 0.42);
+    --border-emerald: rgba(16, 185, 129, 0.40);
+
+    --text-primary: #f4f1f6;
+    --text-secondary: #b9afc4;
+    --text-muted: #7f738c;
+
+    --blood: #dc2626;
+    --blood-bright: #f87171;
+    --blood-soft: rgba(220, 38, 38, 0.15);
+    --gold: #d9a03e;
+    --gold-bright: #f8d481;
+    --gold-soft: rgba(217, 160, 62, 0.14);
+    --emerald: #10b981;
+    --emerald-bright: #6ee7b7;
+    --emerald-soft: rgba(16, 185, 129, 0.14);
+    --amber: #f59e0b;
+
+    /* Prefix / Suffix Tags */
+    --pre-bg: rgba(96, 165, 250, 0.14);
+    --pre-tx: #93c5fd;
+    --suf-bg: rgba(250, 204, 21, 0.14);
+    --suf-tx: #fde047;
+
+    /* Gem Socket Colors */
+    --gem-str: #ef4444;
+    --gem-str-bg: rgba(239, 68, 68, 0.15);
+    --gem-dex: #22c55e;
+    --gem-dex-bg: rgba(34, 197, 94, 0.15);
+    --gem-int: #3b82f6;
+    --gem-int-bg: rgba(59, 130, 246, 0.15);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Noto Sans Thai', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    line-height: 1.72;
+    background-image:
+      radial-gradient(ellipse 75% 45% at 50% -10%, rgba(220, 38, 38, 0.20), transparent 65%),
+      radial-gradient(ellipse 55% 35% at 86% 22%, rgba(217, 160, 62, 0.10), transparent 60%),
+      radial-gradient(ellipse 50% 35% at 14% 68%, rgba(16, 185, 129, 0.07), transparent 60%);
+    min-height: 100vh;
+  }
+
+  /* Sticky Topbar */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--bg-nav);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 24px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+  }
+  .nav-brand-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--blood);
+    box-shadow: 0 0 12px var(--blood);
+  }
+  .nav-brand-text {
+    font-family: 'Cinzel', serif;
+    font-weight: 800;
+    font-size: 16px;
+    letter-spacing: 1.3px;
+    color: var(--gold-bright);
+    white-space: nowrap;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-link {
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-size: 13.5px;
+    font-weight: 500;
+    padding: 7px 11px;
+    border-radius: 8px;
+    white-space: nowrap;
+    transition: all 0.18s ease;
+    border: 1px solid transparent;
+  }
+  .nav-link:hover { color: var(--text-primary); background: rgba(255,255,255,0.05); }
+  .nav-link.active {
+    color: var(--blood-bright);
+    background: var(--blood-soft);
+    border-color: var(--border-blood);
+  }
+
+  /* Container */
+  .container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 32px 24px 80px;
+  }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    background: linear-gradient(135deg, #1b0e14 0%, #17121c 52%, #101917 100%);
+    border: 1px solid var(--border-blood);
+    border-radius: 18px;
+    padding: 40px 44px;
+    overflow: hidden;
+    margin-bottom: 42px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.58);
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 82% 30%, rgba(220, 38, 38, 0.18), transparent 45%),
+                radial-gradient(circle at 18% 82%, rgba(217, 160, 62, 0.10), transparent 45%);
+    pointer-events: none;
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+  .hero-text { flex: 1; min-width: 300px; }
+  .hero-eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    border: 1px solid transparent;
+  }
+  .pill-blood { background: var(--blood-soft); color: var(--blood-bright); border-color: var(--border-blood); }
+  .pill-gold { background: var(--gold-soft); color: var(--gold-bright); border-color: var(--border-gold); }
+  .pill-emerald { background: var(--emerald-soft); color: var(--emerald-bright); border-color: var(--border-emerald); }
+  .pill-muted { background: rgba(255,255,255,0.06); color: var(--text-secondary); border-color: var(--border); }
+
+  .hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(32px, 4.6vw, 52px);
+    font-weight: 900;
+    letter-spacing: 2px;
+    line-height: 1.08;
+    background: linear-gradient(95deg, #fff5f5 0%, #f87171 45%, #f8d481 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 8px;
+  }
+  .hero-sub {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--gold-bright);
+    margin-bottom: 12px;
+  }
+  .hero-desc { color: var(--text-secondary); font-size: 15px; max-width: 700px; }
+
+  /* Animated Crest SVG */
+  .hero-crest { width: 182px; height: 182px; flex-shrink: 0; }
+  @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  @keyframes spinReverse { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+  @keyframes pulseBlood { 0%, 100% { opacity: 0.7; transform: scale(1); } 50% { opacity: 1; transform: scale(1.06); } }
+  .ring-outer { transform-origin: 100px 100px; animation: spinSlow 28s linear infinite; }
+  .ring-inner { transform-origin: 100px 100px; animation: spinReverse 18s linear infinite; }
+  .target-core { transform-origin: 100px 100px; animation: pulseBlood 3s ease-in-out infinite; }
+
+  .hero-stats {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+  .stat-box {
+    background: rgba(9, 8, 11, 0.65);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 15px;
+  }
+  .stat-label { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--text-muted); }
+  .stat-value { font-size: 15px; font-weight: 700; color: var(--text-primary); margin-top: 2px; }
+
+  /* Sections */
+  section { margin-bottom: 52px; scroll-margin-top: 84px; }
+  .sec-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  .sec-num {
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--blood-bright);
+    background: var(--blood-soft);
+    border: 1px solid var(--border-blood);
+    padding: 4px 10px;
+    border-radius: 6px;
+  }
+  .sec-head h2 { font-size: 24px; font-weight: 700; }
+
+  /* Grids & Cards */
+  .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 24px;
+    transition: border-color 0.2s ease;
+  }
+  .card:hover { border-color: var(--border-gold); }
+  .card h3 {
+    font-size: 17.5px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .card p, .card li { font-size: 14.5px; color: var(--text-secondary); }
+  .card ul { padding-left: 20px; display: flex; flex-direction: column; gap: 7px; }
+  .card strong { color: var(--text-primary); }
+
+  .card-blood { border-top: 3px solid var(--blood); }
+  .card-gold { border-top: 3px solid var(--gold); }
+  .card-emerald { border-top: 3px solid var(--emerald); }
+
+  /* Callouts */
+  .callout {
+    background: var(--blood-soft);
+    border: 1px solid var(--border-blood);
+    border-left: 4px solid var(--blood);
+    border-radius: 10px;
+    padding: 15px 18px;
+    font-size: 14.5px;
+    color: var(--text-secondary);
+    margin: 16px 0;
+  }
+  .callout strong { color: var(--blood-bright); }
+  .callout-gold {
+    background: var(--gold-soft);
+    border-color: var(--border-gold);
+    border-left-color: var(--gold);
+  }
+  .callout-gold strong { color: var(--gold-bright); }
+  .callout-emerald {
+    background: var(--emerald-soft);
+    border-color: var(--border-emerald);
+    border-left-color: var(--emerald);
+  }
+  .callout-emerald strong { color: var(--emerald-bright); }
+
+  /* Tabs */
+  .tab-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+  .tab-btn {
+    flex: 1;
+    min-width: 170px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    padding: 12px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: inherit;
+    text-align: left;
+    transition: all 0.2s ease;
+  }
+  .tab-btn:hover { border-color: var(--blood); color: var(--text-primary); }
+  .tab-btn.active {
+    background: linear-gradient(135deg, rgba(220, 38, 38, 0.22), rgba(217, 160, 62, 0.14));
+    border-color: var(--blood);
+    color: var(--text-primary);
+  }
+  .tab-title { font-weight: 700; font-size: 15px; color: var(--gold-bright); }
+  .tab-sub { font-size: 12.5px; color: var(--text-muted); margin-top: 2px; }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  /* Filter Pills for Gear */
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .filter-btn {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.15s ease;
+  }
+  .filter-btn:hover { border-color: var(--gold); color: var(--text-primary); }
+  .filter-btn.active {
+    background: var(--gold);
+    color: #09080b;
+    border-color: var(--gold);
+  }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--bg-card);
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  thead { background: var(--bg-elevated); }
+  th {
+    text-align: left;
+    padding: 13px 15px;
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--gold-bright);
+    border-bottom: 1px solid var(--border);
+    white-space: nowrap;
+  }
+  td {
+    padding: 14px 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    vertical-align: top;
+    color: var(--text-secondary);
+  }
+  tbody tr:hover { background: rgba(255,255,255,0.025); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  /* Mod Tags */
+  .mod-group { display: flex; flex-direction: column; gap: 5px; }
+  .mod-line { display: flex; align-items: flex-start; gap: 6px; font-size: 13.5px; }
+  .tag-pre, .tag-suf {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 4px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .tag-pre { background: var(--pre-bg); color: var(--pre-tx); }
+  .tag-suf { background: var(--suf-bg); color: var(--suf-tx); }
+  .priority-star { color: var(--gold-bright); font-weight: 700; }
+
+  /* Gem Badges */
+  .gem-list { display: flex; flex-wrap: wrap; gap: 6px; }
+  .gem {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    border: 1px solid transparent;
+    white-space: nowrap;
+  }
+  .gem::before { content: ""; width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+  .gem-str { background: var(--gem-str-bg); color: #fca5a5; border-color: rgba(239, 68, 68, 0.38); }
+  .gem-str::before { background: var(--gem-str); box-shadow: 0 0 6px var(--gem-str); }
+  .gem-dex { background: var(--gem-dex-bg); color: #86efac; border-color: rgba(34, 197, 94, 0.38); }
+  .gem-dex::before { background: var(--gem-dex); box-shadow: 0 0 6px var(--gem-dex); }
+  .gem-int { background: var(--gem-int-bg); color: #93c5fd; border-color: rgba(59, 130, 246, 0.38); }
+  .gem-int::before { background: var(--gem-int); box-shadow: 0 0 6px var(--gem-int); }
+
+  .skill-title { font-weight: 700; font-size: 15px; color: var(--text-primary); display: block; }
+  .skill-role { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+  .alt-note { font-size: 13px; line-height: 1.6; }
+  .alt-note strong { color: var(--gold-bright); }
+
+  /* Rotation Steps */
+  .step-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .step-num { font-family: 'Cinzel', serif; font-size: 28px; font-weight: 900; color: var(--blood-bright); line-height: 1; }
+  .step-title { font-size: 16px; font-weight: 700; color: var(--gold-bright); }
+  .step-body { font-size: 14px; color: var(--text-secondary); }
+
+  /* Warnings */
+  .warn-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .warn-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--blood);
+    border-radius: 10px;
+    padding: 16px 18px;
+  }
+  .warn-item h4 { font-size: 15px; color: var(--blood-bright); margin-bottom: 6px; }
+  .warn-item p { font-size: 14px; color: var(--text-secondary); }
+
+  code {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12.5px;
+    background: rgba(255,255,255,0.07);
+    color: var(--gold-bright);
+    padding: 2px 6px;
+    border-radius: 5px;
+  }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  @media (max-width: 960px) {
+    .hero { padding: 28px 22px; }
+    .hero-stats, .grid-4 { grid-template-columns: repeat(2, 1fr); }
+    .grid-3, .grid-2, .warn-grid { grid-template-columns: 1fr; }
+    .hero-crest { width: 135px; height: 135px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- STICKY SCROLLSPY NAV -->
+<nav class="topbar">
+  <div class="topbar-inner">
+    <a class="nav-brand" href="#top">
+      <span class="nav-brand-dot"></span>
+      <span class="nav-brand-text">AMAZON CRIT BLEED</span>
+    </a>
+    <div class="nav-links">
+      <a class="nav-link active" href="#core">1. กลไกหลัก</a>
+      <a class="nav-link" href="#progression">2. เส้นทาง Act 1–6</a>
+      <a class="nav-link" href="#ascendancy">3. Ascendancy</a>
+      <a class="nav-link" href="#gems">4. Skill &amp; Supports</a>
+      <a class="nav-link" href="#gear">5. ไอเทม &amp; ม็อดครบทุกช่อง</a>
+      <a class="nav-link" href="#tree">6. Passive Tree</a>
+      <a class="nav-link" href="#rotation">7. ลูปตีบอส &amp; ข้อควรระวัง</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container" id="top">
+
+  <!-- HERO BANNER -->
+  <header class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-eyebrow">
+          <span class="pill pill-blood">🩸 Path of Exile 2 · Patch 1.0.0</span>
+          <span class="pill pill-gold">🏹 Huntress — Amazon</span>
+          <span class="pill pill-emerald">🎯 Accuracy → Crit Bleed</span>
+          <span class="pill pill-muted">⚔️ 2H Sword / 1H + Buckler</span>
+        </div>
+        <h1>CRIMSON VALKYRIE</h1>
+        <div class="hero-sub">Huntress (Amazon) — Crit Bleed &amp; Rupture Sword Boss Killer</div>
+        <p class="hero-desc">
+          บิลด์นักล่าถือดาบสายเลือดไหลระดับ <strong>S-Tier ตีบอส</strong> ที่ใช้จุดแข็งของ <strong>Amazon</strong> ในการเปลี่ยนค่า <strong>Accuracy ส่วนเกินให้กลายเป็น Critical Hit Chance</strong> คู่กับการเปิดจุดอ่อน <strong>Predatory Instinct (+50% more Damage)</strong>
+          ฟันติดคริแปะ <strong>Bleeding ก้อนยักษ์</strong> แล้วเร่งให้เลือดไหลหมดหลอดในพริบตาด้วย <strong>Haemorrhage (Rupture)</strong> และ <strong>Rending Dash</strong> เล่นลื่นตั้งแต่เริ่มลีกโดยไม่ต้องพึ่งของแพง!
+        </p>
+      </div>
+
+      <!-- Animated Amazon Target Reticle + Blood Sword SVG -->
+      <svg class="hero-crest" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <radialGradient id="bloodCore" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ef4444" stop-opacity="0.8"/>
+            <stop offset="60%" stop-color="#991b1b" stop-opacity="0.35"/>
+            <stop offset="100%" stop-color="#09080b" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <g class="ring-outer">
+          <circle cx="100" cy="100" r="88" stroke="#d9a03e" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="14 6"/>
+          <line x1="100" y1="6" x2="100" y2="24" stroke="#f8d481" stroke-width="2"/>
+          <line x1="100" y1="176" x2="100" y2="194" stroke="#f8d481" stroke-width="2"/>
+          <line x1="6" y1="100" x2="24" y2="100" stroke="#f87171" stroke-width="2"/>
+          <line x1="176" y1="100" x2="194" y2="100" stroke="#f87171" stroke-width="2"/>
+        </g>
+        <g class="ring-inner">
+          <circle cx="100" cy="100" r="62" stroke="#dc2626" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="20 10"/>
+          <circle cx="100" cy="100" r="46" stroke="#10b981" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="4 6"/>
+        </g>
+        <circle class="target-core" cx="100" cy="100" r="44" fill="url(#bloodCore)"/>
+        <!-- Sword Blade -->
+        <path d="M100 20 L108 124 L100 132 L92 124 Z" fill="#f8fafc" stroke="#f87171" stroke-width="1.5"/>
+        <path d="M100 26 L100 126" stroke="#dc2626" stroke-width="2.2"/>
+        <!-- Crossguard -->
+        <path d="M70 124 L130 124 L123 133 L77 133 Z" fill="#d9a03e" stroke="#fef3c7" stroke-width="1"/>
+        <circle cx="100" cy="128.5" r="4" fill="#dc2626" stroke="#fef3c7" stroke-width="1"/>
+        <!-- Hilt -->
+        <rect x="96" y="133" width="8" height="34" rx="2" fill="#23141b" stroke="#d9a03e" stroke-width="1.2"/>
+        <circle cx="100" cy="171" r="6" fill="#f8d481"/>
+      </svg>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-box">
+        <div class="stat-label">คลาส &amp; สายอาชีพ</div>
+        <div class="stat-value">Huntress → Amazon</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">ความถนัดหลัก</div>
+        <div class="stat-value">Boss Killer (S-Tier) · League Starter</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">สเตตัสหัวใจ</div>
+        <div class="stat-value">Phys DPS + Accuracy + Crit + Bleed</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">ฐานป้องกัน</div>
+        <div class="stat-value">Evasion + HP + Life Leech / Parry</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 1: CORE MECHANICS -->
+  <section id="core">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <h2>แกนหลักบิลด์ &amp; กลไก Crit Bleed ของ Amazon</h2>
+    </div>
+
+    <div class="callout">
+      <strong>ทำไม Amazon ถึงเป็นราชินีสายดาบเลือดไหลตีบอส?</strong>
+      ใน Path of Exile 2 ความแรงของสถานะ <strong>Bleeding</strong> คำนวณโดยตรงจาก <strong>ความเสียหายกายภาพของฮิตที่ฟันโดน (Hit Magnitude)</strong> เมื่อคุณฟันติด Critical Hit + ฟันโดนจุดอ่อน <em>Open Weakness</em> (+50% more Damage) ก้อนเลือดไหลที่ติดบนตัวบอสจะใหญ่กว่าปกติหลายเท่า จากนั้นใช้ <code>Haemorrhage</code> แปะ <strong>Rupture</strong> เร่งให้เลือดไหลหมดหลอดไวขึ้นอีก!
+    </div>
+
+    <div class="grid-3">
+      <div class="card card-blood">
+        <h3>🎯 1. Accuracy = Crit Chance ฟรี!</h3>
+        <ul>
+          <li>โหนด <strong><code>Critical Strike</code></strong> ของ Amazon แปลงค่า <strong>Accuracy ส่วนเกินที่เกิน 100% Hit Chance</strong> ให้กลายเป็น <strong>Critical Hit Chance</strong></li>
+          <li>ทำให้การปั้น <code>Accuracy Rating</code> บนดาบ ถุงมือ แหวน และ Passive ได้ประโยชน์ถึง <strong>2 เด้ง</strong> (ฟันไม่เคยพลาด + คริเกือบ 100%)</li>
+        </ul>
+      </div>
+
+      <div class="card card-gold">
+        <h3>👁️ 2. Open Weakness (+50% More)</h3>
+        <ul>
+          <li>โหนด <strong><code>Predatory Instinct</code></strong> จะสุ่มเปิดจุดอ่อนบนหลอดเลือดมอน Rare และ Boss</li>
+          <li>เมื่อฟันโดนจุดอ่อน ดาเมจฮิตนั้นจะแรงขึ้น <strong>50% more</strong> ซึ่งถูกนำไปคำนวณเป็นฐานของ <strong>Bleed ก้อนใหญ่ที่สุด</strong> ทันที</li>
+        </ul>
+      </div>
+
+      <div class="card card-emerald">
+        <h3>⚔️ 3. เลือกรูปแบบอาวุธ (2 แนวทาง)</h3>
+        <ul>
+          <li><strong>2H Sword (แนะนำสุดสำหรับสายตีบอส):</strong> ดาเมจพื้นฐานต่อฮิตสูงสุด ชาร์จ <code>Worldcutter</code> ฟันทีเดียวแปะ Crit Bleed ยักษ์</li>
+          <li><strong>1H Sword + Buckler (แนะนำสายเล่นปลอดภัย):</strong> กด <strong>Parry</strong> ง่าย สวนด้วย <code>Engage</code> ปั่น Frenzy เข้า <strong>Blood Stance</strong> ตลอดเวลา</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: PROGRESSION TABS -->
+  <section id="progression">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <h2>เส้นทางเก็บเลเวล (Act 1 – Act 6 &amp; Endgame)</h2>
+    </div>
+
+    <div class="tab-bar">
+      <button class="tab-btn active" data-tab="act12">
+        <div class="tab-title">Act 1 – Act 2</div>
+        <div class="tab-sub">Lv 1–28 · 1H+Buckler หรือ 2H + ปลด Amazon</div>
+      </button>
+      <button class="tab-btn" data-tab="act34">
+        <div class="tab-title">Act 3 – Act 4</div>
+        <div class="tab-sub">Lv 29–47 · Herald of Blood + Crit Bleed</div>
+      </button>
+      <button class="tab-btn" data-tab="act56">
+        <div class="tab-title">Act 5 – Act 6</div>
+        <div class="tab-sub">Lv 48–65 · Worldcutter + Life Leech</div>
+      </button>
+      <button class="tab-btn" data-tab="endgame">
+        <div class="tab-title">Endgame (Maps)</div>
+        <div class="tab-sub">Lv 66+ · Crit 90%+ &amp; Pinnacle Bossing</div>
+      </button>
+    </div>
+
+    <!-- ACT 1-2 -->
+    <div class="tab-panel active" id="panel-act12">
+      <div class="grid-2">
+        <div class="card">
+          <h3>🗡️ สกิลและจังหวะเก็บเลเวลต้นเกม</h3>
+          <ul>
+            <li>เริ่มด้วย <strong>1H Sword + Buckler</strong> (หรือ 2H Sword ถ้าดรอป Phys แรง ๆ) เน้นหมั่นเปลี่ยนดาบใหม่ทุก 5–7 เลเวล</li>
+            <li>ใช้ <strong><code>Bloodied Blade</code></strong> กดค้างเข้า <strong>Blood Stance</strong> → ตามด้วย <strong><code>Haemorrhage</code></strong> (Tier 3) และ <strong><code>Perforate</code></strong> (Tier 5) เพื่อแปะ Bleed + Rupture</li>
+            <li>ปรับ Travel Nodes บางส่วนเป็น <strong>+5 STR</strong> เพื่อให้ถือดาบและใส่ Support สีแดง (<code>Brutality</code>, <code>Heavy Swing</code>) ได้ไม่สะดุด</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>🏹 Ascendancy รอบที่ 1 (Act 2)</h3>
+          <ul>
+            <li>เลือก <strong>Amazon</strong> → อัป <strong><code>Predatory Instinct</code></strong> เป็นโหนดแรก เพื่อให้ฟันบอสเนื้อเรื่องแรงขึ้น 50% more ตั้งแต่ต้นเกม</li>
+            <li>ช่วงนี้ยังไม่ต้องรีบปั้น Crit ให้เน้น <strong>Physical DPS บนดาบ</strong> + <strong>Chance to Bleed</strong> + <strong>Maximum Life</strong> ก่อน</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ACT 3-4 -->
+    <div class="tab-panel" id="panel-act34">
+      <div class="grid-2">
+        <div class="card">
+          <h3>💥 เปิดโหมดเคลียร์แมป + เข้าสู่สาย Crit</h3>
+          <ul>
+            <li>เปิด Spirit Buff <strong><code>Herald of Blood</code></strong> (ระเบิดเลือดเมื่อศัตรูติด Bleed ตาย) คู่กับ <code>Bloodied Blade</code> → <code>Perforate</code> (Blood Nova) หรือ <code>Cyclone</code> (Tier 7) เคลียร์แมปไวขึ้นมาก</li>
+            <li>ปลด <strong><code>Rending Dash</code></strong> (Tier 5) ไว้พุ่งหลบและเร่ง Blood Loss บนตัวบอส</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>🎯 Ascendancy รอบที่ 2 (Act 3)</h3>
+          <ul>
+            <li><strong>Trial รอบที่ 2:</strong> อัป <strong><code>Critical Strike</code></strong> — จุดเปลี่ยนสำคัญของบิลด์! เริ่มสะสมออปชัน <strong><code>+Accuracy Rating</code></strong> บนดาบ, ถุงมือ, แหวน และ Passive เพื่อดัน Crit Chance ให้พุ่งทันที</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ACT 5-6 -->
+    <div class="tab-panel" id="panel-act56">
+      <div class="grid-2">
+        <div class="card">
+          <h3>⚔️ ปลด Worldcutter (Tier 11) + Blood Rage</h3>
+          <ul>
+            <li>ถ้าเล่นสาย <strong>2H Sword</strong> ให้คราฟต์ <strong><code>Worldcutter</code></strong> ใส่ <code>Brutality</code> + <code>Heavy Swing</code> + <code>Deep Cuts</code> + <code>Supercritical</code> ไว้ชาร์จฟันใส่จุดอ่อนบอสเพื่อแปะ Bleed ก้อนยักษ์</li>
+            <li>เพิ่ม <strong><code>Blood Rage</code></strong> (Tier 9) + <strong><code>Echoing Strikes</code></strong> หากต้องการปั่น Frenzy Charge โดยไม่ต้องรอ Parry</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>🩸 Ascendancy รอบที่ 3 — ยืนแลกสบายด้วย Life Leech</h3>
+          <ul>
+            <li><strong>Trial รอบที่ 3:</strong> อัป <strong><code>Mystic Harvest</code></strong> เพื่อให้การดูดเลือด (Life Leech) แรงและสม่ำเสมอขึ้นมาก ยืนฟันแลกบอส Act 5–6 ได้มั่นใจกว่าเดิม</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ENDGAME -->
+    <div class="tab-panel" id="panel-endgame">
+      <div class="grid-2">
+        <div class="card">
+          <h3>👑 Endgame Setup (8 แต้ม Ascendancy)</h3>
+          <ul>
+            <li><strong>Trial รอบที่ 4 (8 แต้ม):</strong> เลือก <strong><code>Penetrate</code></strong> (เปลี่ยน Accuracy บนดาบเป็น Physical Damage เพิ่มตรง ๆ — ดาเมจ Bleed พุ่งสุดขีด) <em>หรือ</em> <strong><code>Stalking Panther</code></strong> (เพิ่ม Evasion จากหมวก/ถุงมือ/รองเท้า x2 หากอยากถึกสุด ๆ ในแมป T15+)</li>
+            <li>ปั้น <strong>Aggravated Bleeding</strong> บน Passive Tree เพื่อให้บอสที่ยืนนิ่ง ๆ รับดาเมจเลือดไหลแรงเท่าตอนกำลังวิ่งตลอดเวลา</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>💎 Min-Max ท้ายเกม</h3>
+          <ul>
+            <li>อัป Quality 20% + เจาะรูใส่ <strong>Greater Iron Runes</strong> (% Physical Damage) บนดาบให้เต็ม</li>
+            <li>ปั้น <code>Critical Damage Bonus</code> และ <code>Magnitude of Bleeding</code> บน Jewels และสร้อย เพื่อละลาย Pinnacle Boss ในคอมโบเดียว</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: ASCENDANCY -->
+  <section id="ascendancy">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <h2>สายอาชีพ: Amazon (8 แต้ม Ascendancy)</h2>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:95px;">ลำดับ</th>
+            <th style="width:220px;">โหนด Notable (2 แต้ม/จุด)</th>
+            <th>ความสามารถ &amp; เหตุผลที่จำเป็นต่อสาย Crit Bleed</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="pill pill-blood">แต้ม 1–2</span></td>
+            <td><span class="skill-title">Predatory Instinct</span><span class="skill-role">Boss Weakspot Hunter</span></td>
+            <td>เผยจุดอ่อน (<em>Open Weakness</em>) บนหลอดเลือดมอน Rare และ Unique — โจมตีโดนจุดอ่อนสร้างดาเมจแรงขึ้น <strong>50% more Damage</strong> ทำให้แปะ Bleed ฐานยักษ์ได้ตั้งแต่ Act 2</td>
+          </tr>
+          <tr>
+            <td><span class="pill pill-gold">แต้ม 3–4</span></td>
+            <td><span class="skill-title">Critical Strike</span><span class="skill-role">Accuracy → Crit Chance</span></td>
+            <td><strong>หัวใจของบิลด์:</strong> ค่า Accuracy ที่เกินกว่า 100% Chance to Hit จะถูกแปลงเป็น <strong>Critical Hit Chance</strong> ให้โดยอัตโนมัติ (25% ของ Accuracy ส่วนเกิน) ยิ่งปั้นแม่น ยิ่งคริรัว ยิ่งเลือดไหลโหด</td>
+          </tr>
+          <tr>
+            <td><span class="pill pill-emerald">แต้ม 5–6</span></td>
+            <td><span class="skill-title">Mystic Harvest</span><span class="skill-role">Enhanced Life Leech</span></td>
+            <td>เสริมพลังการดูดเลือด (Life Leech) ให้ทำงานได้ครอบคลุมและแรงขึ้น ช่วยให้ Huntress สายประชิดที่เลือดไม่ได้เยอะเท่า Warrior ยืนแลกบอสได้มั่นคง</td>
+          </tr>
+          <tr>
+            <td><span class="pill pill-gold">แต้ม 7–8</span></td>
+            <td><span class="skill-title">Penetrate <span style="font-weight:400;color:var(--text-muted)">หรือ</span> Stalking Panther</span><span class="skill-role">เลือกตามสไตล์ Endgame</span></td>
+            <td>
+              • <strong><code>Penetrate</code> (แนะนำสายเน้นดาเมจสุด):</strong> เพิ่ม Flat Physical Damage เท่ากับ 25% ของค่า Accuracy บนอาวุธ (คอมโบโหดมากกับดาบที่มี <code>+Accuracy Rating</code> สูง)<br>
+              • <strong><code>Stalking Panther</code> (แนะนำสายเน้นถึก):</strong> เพิ่มค่า Evasion จากหมวก ถุงมือ และรองเท้าเป็น 2 เท่า (แลกกับเสื้อลดลงครึ่งหนึ่ง)
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION 4: SKILL & SUPPORT GEMS -->
+  <section id="gems">
+    <div class="sec-head">
+      <span class="sec-num">04</span>
+      <h2>Skill Gems &amp; Support Gems (Pure Physical Bleed)</h2>
+    </div>
+
+    <div class="callout callout-emerald">
+      <strong>✅ จุดเด่นเรื่อง Support Gem:</strong> บิลด์นี้ทำดาเมจ <strong>Physical ล้วน</strong> เพื่อปั้น Bleed จึงสามารถใส่ <strong><code>Brutality</code></strong> (+More Physical Damage) ได้เต็มที่ทุกสกิลโดยไม่มีข้อเสีย!
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:190px;">Skill Gem หลัก</th>
+            <th style="width:320px;">Support Gems แนะนำ (BiS)</th>
+            <th>หน้าที่ &amp; ทางเลือกทดแทน (Swaps)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <span class="skill-title">Worldcutter <span style="font-size:12px;color:var(--gold-bright)">(2H)</span></span>
+              <span class="skill-role">ท่าปิดแปะ Crit Bleed ยักษ์ใส่บอส</span>
+            </td>
+            <td>
+              <div class="gem-list">
+                <span class="gem gem-str">Brutality</span>
+                <span class="gem gem-str">Heavy Swing</span>
+                <span class="gem gem-str">Deep Cuts</span>
+                <span class="gem gem-int">Supercritical</span>
+                <span class="gem gem-int">Concentrated Effect</span>
+              </div>
+            </td>
+            <td class="alt-note">
+              • ใช้ชาร์จฟันใส่จุดอ่อนบอส (Open Weakness) เพื่อแปะ Bleed ที่แรงที่สุดในเกม<br>
+              • <strong>ถ้าถือ 1H + Buckler:</strong> ใช้ <strong><code>Perforate</code></strong> เป็นสกิลหลักแทนได้เลย
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <span class="skill-title">Perforate</span>
+              <span class="skill-role">แปะ Bleed หลัก / Blood Nova</span>
+            </td>
+            <td>
+              <div class="gem-list">
+                <span class="gem gem-str">Brutality</span>
+                <span class="gem gem-str">Deep Cuts</span>
+                <span class="gem gem-str">Heavy Swing</span>
+                <span class="gem gem-dex">Gouge</span>
+                <span class="gem gem-int">Supercritical</span>
+              </div>
+            </td>
+            <td class="alt-note">
+              • เมื่อกดต่อจาก <strong>Blood Stance</strong> จะพุ่งเข้า Final Strike พร้อมระเบิด <em>Blood Nova</em> แปะเลือดไหลรอบตัว
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <span class="skill-title">Bloodied Blade</span>
+              <span class="skill-role">ตัวเข้า Blood Stance / ระเบิดเลือด</span>
+            </td>
+            <td>
+              <div class="gem-list">
+                <span class="gem gem-str">Lacerate</span>
+                <span class="gem gem-str">Brutality</span>
+                <span class="gem gem-dex">Martial Tempo</span>
+                <span class="gem gem-dex">Close Combat</span>
+              </div>
+            </td>
+            <td class="alt-note">
+              • กดค้างหลังฟันติด Bleed (หรือกิน Frenzy Charge) เพื่อเข้า <strong>Blood Stance</strong> ก่อนปล่อย <code>Perforate</code> หรือ <code>Cyclone</code>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <span class="skill-title">Haemorrhage</span>
+              <span class="skill-role">แปะ Rupture เร่งเลือดไหล</span>
+            </td>
+            <td>
+              <div class="gem-list">
+                <span class="gem gem-dex">Martial Tempo</span>
+                <span class="gem gem-str">Brutality</span>
+                <span class="gem gem-dex">Swift Affliction</span>
+                <span class="gem gem-int">Magnified Area</span>
+              </div>
+            </td>
+            <td class="alt-note">
+              • <strong>สกิลบังคับตีบอส:</strong> ฟันซ้ำหลังแปะ Bleed ก้อนใหญ่แล้ว เพื่อติด <strong>Rupture</strong> เร่งให้เลือดไหลลดไวขึ้นมาก
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <span class="skill-title">Rending Dash</span>
+              <span class="skill-role">Mobility + กระชาก Blood Loss</span>
+            </td>
+            <td>
+              <div class="gem-list">
+                <span class="gem gem-dex">Momentum</span>
+                <span class="gem gem-int">Ingenuity</span>
+                <span class="gem gem-str">Brutality</span>
+              </div>
+            </td>
+            <td class="alt-note">
+              • พุ่งทะลุบอสที่ติด Blood Loss เพื่อเร่งให้เสียเลือดเพิ่มทันที และใช้งานใน Ready Stance ได้โดยไม่หลุด Stance
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <span class="skill-title">Engage</span>
+              <span class="skill-role">สวน Parry → รับ Frenzy Charge</span>
+            </td>
+            <td>
+              <div class="gem-list">
+                <span class="gem gem-dex">Shattering Parry</span>
+                <span class="gem gem-str">Overpower</span>
+                <span class="gem gem-str">Ruthless</span>
+              </div>
+            </td>
+            <td class="alt-note">
+              • สำหรับสาย 1H + Buckler (หรือ Dual-Wield): กดสวนทันทีที่ Parry ติดเพื่อระเบิดดาเมจและได้ Frenzy Charge ฟรี
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <span class="skill-title">Herald of Blood</span>
+              <span class="skill-role">Spirit Buff · ระเบิดเลือดเคลียร์แมป</span>
+            </td>
+            <td>
+              <div class="gem-list">
+                <span class="gem gem-int">Magnified Area</span>
+                <span class="gem gem-str">Brutality</span>
+                <span class="gem gem-str">Bloodlust</span>
+              </div>
+            </td>
+            <td class="alt-note">
+              • <strong>หัวใจการเคลียร์แมปของ Amazon:</strong> ศัตรูที่ติดเลือดไหลตายจะระเบิดเลือดลามใส่ตัวข้าง ๆ ช่วยปิดจุดอ่อนเรื่องเคลียร์แมปได้ครบ
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <span class="skill-title">Wind Dancer / Precision</span>
+              <span class="skill-role">Spirit Buff · Evasion &amp; Accuracy</span>
+            </td>
+            <td>
+              <div class="gem-list">
+                <span class="gem gem-dex">Precision</span>
+                <span class="gem gem-dex">Blind</span>
+                <span class="gem gem-int">Clarity</span>
+              </div>
+            </td>
+            <td class="alt-note">
+              • <code>Wind Dancer</code> เพิ่ม More Evasion มหาศาล ส่วน <strong><code>Precision</code></strong> ช่วยดัน Accuracy → แปลงเป็น Crit Chance ฟรีให้ Amazon!
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION 5: DETAILED GEAR & MODS (PREFIX / SUFFIX) -->
+  <section id="gear">
+    <div class="sec-head">
+      <span class="sec-num">05</span>
+      <h2>คู่มือไอเทม &amp; ม็อดที่ต้องหาครบทุกช่อง (Prefix / Suffix Priority)</h2>
+    </div>
+
+    <div class="callout callout-gold">
+      <strong>วิธีอ่านตารางม็อดสำหรับซื้อตลาด &amp; คราฟเอง:</strong>
+      <span class="tag-pre" style="margin:0 4px;">PRE</span> = <strong>Prefix</strong> (ได้สูงสุด 3 ช่องบนของ Rare) &nbsp;|&nbsp;
+      <span class="tag-suf" style="margin:0 4px;">SUF</span> = <strong>Suffix</strong> (ได้สูงสุด 3 ช่องล่างของ Rare) &nbsp;|&nbsp;
+      <span class="priority-star">★</span> = ม็อดบังคับที่ต้องมีก่อนเสมอ
+    </div>
+
+    <div class="filter-bar" id="gearFilters">
+      <button class="filter-btn active" data-group="all">ทั้งหมดทุกช่อง</button>
+      <button class="filter-btn" data-group="weapon">อาวุธ &amp; โล่</button>
+      <button class="filter-btn" data-group="armour">ชุดเกราะ (4 ชิ้น)</button>
+      <button class="filter-btn" data-group="jewellery">เครื่องประดับ &amp; Jewels</button>
+    </div>
+
+    <div class="table-wrap" style="margin-bottom: 18px;">
+      <table id="gearTable">
+        <thead>
+          <tr>
+            <th style="width:170px;">ช่องไอเทม &amp; Base</th>
+            <th style="width:310px;">Prefix ที่ต้องหา (3 ช่องบน)</th>
+            <th style="width:310px;">Suffix ที่ต้องหา (3 ช่องล่าง)</th>
+            <th>Runes / Unique / ทริคคราฟ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- WEAPON -->
+          <tr data-group="weapon">
+            <td>
+              <span class="skill-title">⚔️ ดาบ (2H หรือ 1H Sword)</span>
+              <span class="skill-role">Base: High Phys Base + Crit สูง</span>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><span class="priority-star">★</span> <strong>% increased Physical Damage</strong> (120%+)</span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><span class="priority-star">★</span> <strong>Adds X to Y Physical Damage</strong> (Flat Phys สูงสุด)</span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><span class="priority-star">★</span> <strong>Hybrid % Phys + Accuracy Rating</strong> <em>(โหดมากกับ Amazon!)</em></span></div>
+              </div>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><span class="priority-star">★</span> <strong>+Accuracy Rating</strong> (400+ → แปลงเป็น Crit + Phys ถ้าอัป Penetrate)</span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>+X% to Critical Hit Chance</strong> หรือ <strong>Critical Damage Bonus</strong></span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>% increased Attack Speed</strong> หรือ <strong>+Level of Melee Skills</strong></span></div>
+              </div>
+            </td>
+            <td class="alt-note">
+              • <strong>Socket Runes:</strong> ใส่ <code>Greater Iron Rune</code> (+20% Phys) 2–3 เม็ดเต็มรู<br>
+              • <strong>ข้อห้าม:</strong> ไม่ต้องหาม็อด Adds Fire/Cold/Lightning เพราะเราใส่ <code>Brutality</code>
+            </td>
+          </tr>
+
+          <!-- BUCKLER -->
+          <tr data-group="weapon">
+            <td>
+              <span class="skill-title">🛡️ Buckler (เฉพาะสาย 1H)</span>
+              <span class="skill-role">Base: High Evasion Buckler</span>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><span class="priority-star">★</span> <strong>+Maximum Life</strong></span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><strong>% increased Evasion Rating</strong> + Flat Evasion</span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><strong>% increased Block Chance</strong></span></div>
+              </div>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>Elemental / Chaos Resistances</strong></span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>+Strength</strong> (ช่วยแก้ค่า STR ถือดาบ)</span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>Stun Threshold</strong> หรือ <strong>Reduced Parry Stun</strong></span></div>
+              </div>
+            </td>
+            <td class="alt-note">
+              • ช่วยเปิดจังหวะ <strong>Parry → Engage</strong> ปั่น Frenzy Charge ได้ง่ายที่สุด
+            </td>
+          </tr>
+
+          <!-- HELMET -->
+          <tr data-group="armour">
+            <td>
+              <span class="skill-title">🪖 หมวก (Helmet)</span>
+              <span class="skill-role">Base: Pure Evasion หรือ Armour/Evasion</span>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><span class="priority-star">★</span> <strong>+Maximum Life</strong> (80–120+)</span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><strong>% increased Evasion / Armour</strong></span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><span class="priority-star">★</span> <strong>+Accuracy Rating</strong> (หาได้บนหมวก!)</span></div>
+              </div>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><span class="priority-star">★</span> <strong>Critical Hit Chance</strong> (ถ้ามี)</span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>Elemental / Chaos Resistances</strong></span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>+Strength / +Dexterity</strong></span></div>
+              </div>
+            </td>
+            <td class="alt-note">
+              • <strong>Unique Endgame:</strong> <strong><code>Abyssus</code></strong> (เพิ่ม Flat Phys &amp; Crit Damage มหาศาล — ใส่เมื่อกันกายภาพแน่นแล้วเท่านั้น)
+            </td>
+          </tr>
+
+          <!-- BODY ARMOUR -->
+          <tr data-group="armour">
+            <td>
+              <span class="skill-title">🦺 เสื้อเกราะ (Body Armour)</span>
+              <span class="skill-role">Base: High Evasion หรือ Armour/Evasion</span>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><span class="priority-star">★</span> <strong>+Maximum Life</strong> (120–160+)</span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><span class="priority-star">★</span> <strong>% increased Evasion / Armour</strong> + Flat สูงสุด</span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><strong>+Spirit</strong> (ช่วยให้เปิด <code>Herald of Blood + Wind Dancer + Precision</code> ครบ)</span></div>
+              </div>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><span class="priority-star">★</span> <strong>Elemental Resistances</strong> (Fire / Cold / Lightning)</span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>Chaos Resistance</strong></span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>+Strength</strong> หรือ <strong>Life Regeneration</strong></span></div>
+              </div>
+            </td>
+            <td class="alt-note">
+              • <strong>Socket Runes:</strong> ใส่ Rune กันธาตุที่ขาด หรือ <code>Soul Core of Azcapa / Zalatl</code><br>
+              • ถ้าอัป <code>Stalking Panther</code> ไม่ต้องเน้น Evasion บนเสื้อมาก ให้เน้น Life + Spirit แทน
+            </td>
+          </tr>
+
+          <!-- GLOVES -->
+          <tr data-group="armour">
+            <td>
+              <span class="skill-title">🧤 ถุงมือ (Gloves)</span>
+              <span class="skill-role">Base: Pure Evasion (สำคัญมากกับดาเมจ!)</span>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><span class="priority-star">★</span> <strong>Adds X to Y Physical Damage to Attacks</strong></span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><span class="priority-star">★</span> <strong>+Maximum Life</strong></span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><strong>% increased Evasion</strong></span></div>
+              </div>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><span class="priority-star">★</span> <strong>% increased Attack Speed</strong> (10–16%)</span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><span class="priority-star">★</span> <strong>+Accuracy Rating</strong> (หรือ <strong>Leech % Phys as Mana/Life</strong>)</span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>Resistances / +Strength</strong></span></div>
+              </div>
+            </td>
+            <td class="alt-note">
+              • ถุงมือคือ <strong>ช่องทำดาเมจหลักรองจากอาวุธ</strong> ห้ามละเลย <code>Adds Physical Damage</code> และ <code>Attack Speed</code>
+            </td>
+          </tr>
+
+          <!-- BOOTS -->
+          <tr data-group="armour">
+            <td>
+              <span class="skill-title">👢 รองเท้า (Boots)</span>
+              <span class="skill-role">Base: Pure Evasion</span>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><span class="priority-star">★</span> <strong>% increased Movement Speed</strong> (25–35% บังคับ!)</span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><span class="priority-star">★</span> <strong>+Maximum Life</strong></span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><strong>% increased Evasion</strong></span></div>
+              </div>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><span class="priority-star">★</span> <strong>Elemental / Chaos Resistances</strong> (2–3 แถว)</span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>+Strength / +Dexterity</strong></span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>Reduced Chill / Slow Duration</strong></span></div>
+              </div>
+            </td>
+            <td class="alt-note">
+              • รองเท้าไม่ต้องหาม็อดดาเมจ ให้ทำเป็นช่องแบก <strong>Movement Speed + Life + Resistances</strong> ล้วน ๆ
+            </td>
+          </tr>
+
+          <!-- AMULET -->
+          <tr data-group="jewellery">
+            <td>
+              <span class="skill-title">📿 สร้อยคอ (Amulet)</span>
+              <span class="skill-role">Base: Amber (+STR) หรือ Stellar (+All Attr)</span>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><span class="priority-star">★</span> <strong>+Maximum Life</strong></span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><strong>+Spirit</strong> (30–50 ช่วยเปิดบัฟครบง่ายขึ้น)</span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><strong>% increased Evasion / Armour</strong></span></div>
+              </div>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><span class="priority-star">★</span> <strong>+1 ถึง +3 to Level of All Melee Skills</strong></span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><span class="priority-star">★</span> <strong>Critical Damage Bonus / Critical Hit Chance</strong></span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>+Strength / +All Attributes / Resistances</strong></span></div>
+              </div>
+            </td>
+            <td class="alt-note">
+              • <strong>เคลือบสร้อย (Anoint):</strong> แนะนำเคลือบโหนดสาย <strong>Magnitude of Bleeding</strong>, <strong>Aggravated Bleeding</strong> หรือ <strong>Critical Damage Bonus</strong> ที่อยู่ไกลจากเส้นทางเดิน
+            </td>
+          </tr>
+
+          <!-- RINGS -->
+          <tr data-group="jewellery">
+            <td>
+              <span class="skill-title">💍 แหวน 2 วง (Rings)</span>
+              <span class="skill-role">Base: Iron (+Phys) หรือ Amethyst (+Chaos Res)</span>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><span class="priority-star">★</span> <strong>Adds X to Y Physical Damage to Attacks</strong></span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><span class="priority-star">★</span> <strong>+Maximum Life</strong></span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><strong>Leech % of Physical Attack Damage as Mana</strong> (อย่างน้อย 1 วง)</span></div>
+              </div>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><span class="priority-star">★</span> <strong>+Accuracy Rating</strong> (250–400+ เพื่อปั่น Crit!)</span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>Elemental / Chaos Resistances</strong></span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>+Strength / +Dexterity</strong></span></div>
+              </div>
+            </td>
+            <td class="alt-note">
+              • แหวนคือช่องที่หา <strong>Flat Physical + Accuracy + Mana Leech</strong> ได้คุ้มที่สุด
+            </td>
+          </tr>
+
+          <!-- BELT -->
+          <tr data-group="jewellery">
+            <td>
+              <span class="skill-title">🎗️ เข็มขัด (Belt)</span>
+              <span class="skill-role">Base: Heavy Belt (+STR) หรือ Plate/Fine Belt</span>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><span class="priority-star">★</span> <strong>+Maximum Life</strong> (100+)</span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><strong>% increased Flask Life Recovery</strong></span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><strong>+Armour / Stun Threshold</strong></span></div>
+              </div>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><span class="priority-star">★</span> <strong>+Strength</strong> (30–50 แก้ปัญหาถือดาบ 2H)</span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>Elemental / Chaos Resistances</strong></span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>Charm Slots (+1/+2)</strong> (ใส่กัน Freeze / Bleed)</span></div>
+              </div>
+            </td>
+            <td class="alt-note">
+              • <strong>Charm แนะนำ:</strong> ใส่ <strong>Thawing Charm</strong> (กัน Freeze) และ <strong>Staunching Charm</strong> (กัน Bleed)
+            </td>
+          </tr>
+
+          <!-- JEWELS -->
+          <tr data-group="jewellery">
+            <td>
+              <span class="skill-title">💎 Jewels (Emerald / Ruby)</span>
+              <span class="skill-role">เสียบใน Cluster Socket (1.0)</span>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><span class="priority-star">★</span> <strong>% increased Magnitude of Bleeding</strong></span></div>
+                <div class="mod-line"><span class="tag-pre">PRE</span><span><strong>% increased Physical / Sword / Attack Damage</strong></span></div>
+              </div>
+            </td>
+            <td>
+              <div class="mod-group">
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><span class="priority-star">★</span> <strong>% increased Critical Damage Bonus</strong></span></div>
+                <div class="mod-line"><span class="tag-suf">SUF</span><span><strong>% increased Attack Speed / Accuracy Rating</strong></span></div>
+              </div>
+            </td>
+            <td class="alt-note">
+              • แค่หา Jewel 2–3 แถวที่มี <code>Magnitude of Bleeding + Crit Damage Bonus</code> ดาเมจบอสก็พุ่งขึ้นชัดมาก
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION 6: PASSIVE SKILL TREE -->
+  <section id="tree">
+    <div class="sec-head">
+      <span class="sec-num">06</span>
+      <h2>แนวทาง Passive Skill Tree (โซน DEX ขวาล่าง → ซ้ายล่างโซนดาบ)</h2>
+    </div>
+
+    <div class="grid-2">
+      <div class="card card-blood">
+        <h3>🩸 1. โหนดดาเมจ เลือดไหล &amp; คริติคอล (Offense)</h3>
+        <ul>
+          <li><strong>กลุ่มเลือดไหล (สำคัญที่สุด):</strong> <code>Chance to Inflict Bleeding</code> (ให้ครบ 100%), <code>Magnitude of Bleeding</code>, <strong><code>Aggravated Bleeding</code></strong> (ทำให้บอสที่ยืนนิ่งรับดาเมจเลือดไหลแรงเท่าตอนเดิน) และ <code>Bleeding deals Damage Faster</code></li>
+          <li><strong>กลุ่ม Accuracy &amp; Crit (หัวใจ Amazon):</strong> <code>% increased Accuracy Rating</code>, <code>Critical Damage Bonus</code> และ <code>Critical Hit Chance with Swords</code></li>
+          <li><strong>กลุ่มดาบ (เดินซ้ายเข้าโซน Duelist):</strong> <code>Sword Damage</code>, <code>Two-Handed / One-Handed Damage</code>, <code>Physical Damage</code> และ <code>Attack Speed</code></li>
+        </ul>
+      </div>
+
+      <div class="card card-emerald">
+        <h3>🛡️ 2. โหนดป้องกัน &amp; สเตตัส (Defense &amp; Attributes)</h3>
+        <ul>
+          <li><strong>Evasion + Life:</strong> เก็บกลุ่ม <code>% increased Evasion Rating</code>, <code>Deflection / Acrobatics</code> (หากเล่นสายหลบเต็มตัว), <code>Movement Speed</code> และ <code>Maximum Life</code></li>
+          <li><strong>Block / Parry (สำหรับสาย 1H + Buckler):</strong> เก็บ <code>Block Chance</code> และ <code>Parry Damage / Stun Threshold</code></li>
+          <li><strong>แก้ค่า STR:</strong> ปรับ Travel Nodes เป็น <strong><code>+5 Strength</code></strong> ประมาณ 5–8 จุด (บวกกับ +STR บนเข็มขัด/สร้อย) เพื่อให้ถือดาบ 2H และใส่ Gem สีแดงเลเวล 20 ได้สบาย</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7: ROTATION & WARNINGS -->
+  <section id="rotation">
+    <div class="sec-head">
+      <span class="sec-num">07</span>
+      <h2>ลูปการเล่นจริง (Boss Rotation) &amp; 5 ข้อควรระวัง</h2>
+    </div>
+
+    <h3 style="color:var(--gold-bright); margin-bottom:14px;">⚡ ลำดับการกดสกิลละลายบอส (4-Step Boss Melt)</h3>
+    <div class="grid-4" style="margin-bottom: 28px;">
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <div class="step-title">เข้า Blood Stance</div>
+        <div class="step-body">กด <strong>Parry → <code>Engage</code></strong> (รับ Frenzy Charge) หรือใช้ <code>Blood Rage</code> จากนั้นกดค้าง <strong><code>Bloodied Blade</code></strong> เพื่อเข้าสู่ <strong>Blood Stance</strong></div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <div class="step-title">เล็งจุดอ่อน (Weakspot)</div>
+        <div class="step-body">สังเกตสัญลักษณ์จุดอ่อนจาก <strong><code>Predatory Instinct</code></strong> บนตัวบอส หากมี <code>Intimidate</code> ให้กดคำรามเสริมพลังก่อน</div>
+      </div>
+      <div class="step-card" style="border-color: var(--border-blood); background: linear-gradient(180deg, #211015, #141118);">
+        <div class="step-num">03</div>
+        <div class="step-title">แปะ Crit Bleed ยักษ์!</div>
+        <div class="step-body">ฟันปิดด้วย <strong><code>Worldcutter</code></strong> (สาย 2H) หรือ <strong><code>Perforate</code></strong> (สาย 1H) ให้ติด Crit + Open Weakness (+50% more) แปะก้อนเลือดไหลมหาศาล</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">04</div>
+        <div class="step-title">เร่ง Rupture &amp; กระชากเลือด</div>
+        <div class="step-body">ฟัน <strong><code>Haemorrhage</code></strong> ซ้ำทันทีเพื่อแปะ <strong>Rupture</strong> (เร่งเลือดไหล) แล้วพุ่ง <strong><code>Rending Dash</code></strong> ปิดท้าย บอสจะเลือดไหลหมดหลอดไวมาก!</div>
+      </div>
+    </div>
+
+    <h3 style="color:var(--blood-bright); margin-bottom:14px;">⚠️ 5 ข้อควรระวังสำคัญของสาย Amazon Crit Bleed</h3>
+    <div class="warn-grid">
+      <div class="warn-item">
+        <h4>1. อย่าสับสนระหว่าง "Physical Damage" กับ "Elemental Damage"</h4>
+        <p>ดาเมจ Bleed คำนวณจาก <strong>Physical Hit เท่านั้น</strong> และเราใส่ Support <code>Brutality</code> ดังนั้นม็อด <code>Adds Fire / Cold / Lightning Damage</code> บนดาบหรือแหวนจะ <strong>ไม่มีผลเลย</strong> ให้หาเฉพาะ <code>Physical Damage</code> ล้วน</p>
+      </div>
+      <div class="warn-item">
+        <h4>2. ปั้น "Accuracy Rating" ให้ทะลุ 100% Hit Chance เสมอ</h4>
+        <p>ความเก่งของ Amazon อยู่ที่การเปลี่ยน Accuracy ส่วนเกินเป็น Crit Chance หากคุณละเลยม็อด <code>+Accuracy</code> บนดาบ แหวน และถุงมือ โหนด <code>Critical Strike</code> จะไม่แสดงพลังเต็มที่</p>
+      </div>
+      <div class="warn-item">
+        <h4>3. เช็ก "Chance to Inflict Bleeding" ให้ครบ 100%</h4>
+        <p>ถ้าคุณชาร์จ <code>Worldcutter</code> ติดคริโดนจุดอ่อนบอส แต่ดันซวยไม่ติดเลือดไหลเพราะ Bleed Chance ไม่เต็ม 100% จะเสียดาเมจมหาศาล ต้องทำ Bleed Chance ให้เต็ม 100% เสมอ (จาก Passive + <code>Deep Cuts</code> / <code>Lacerate</code>)</p>
+      </div>
+      <div class="warn-item">
+        <h4>4. ต้องมี Mana Leech อย่างน้อย 1 จุด</h4>
+        <p>Huntress ไม่มีระบบรีเจนมานาฟรีเหมือน Lich ต้องหาม็อด <code>Leech % of Physical Attack Damage as Mana</code> บนแหวนหรือถุงมืออย่างน้อย 1 ชิ้น จะได้สแปมสกิลดาบได้ต่อเนื่องไม่สะดุด</p>
+      </div>
+      <div class="warn-item" style="grid-column: 1 / -1;">
+        <h4>5. ระวังการใส่หมวก Abyssus เร็วเกินไป</h4>
+        <p>หมวก <code>Abyssus</code> เพิ่มดาเมจ Crit Bleed ให้โหดมากจริง แต่ทำให้คุณรับดาเมจกายภาพแรงขึ้นมาก ซึ่งสาย Evasion ล้วนจะโดน One-Shot ง่ายถ้าหลบไม่พ้น แนะนำให้ใส่เฉพาะตอนสู้บอสที่จับจังหวะหลบได้แล้ว หรือเมื่อปั้น <code>Maximum Life</code> + <code>Evasion / Block</code> แน่นมากพอครับ</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    CRIMSON VALKYRIE — Path of Exile 2 (Version 1.0.0) Huntress / Amazon Crit Bleed Sword Guide · Complete Item Mods Edition
+  </footer>
+</div>
+
+<script>
+  // Progression Tabs
+  const tabBtns = document.querySelectorAll('.tab-btn');
+  const tabPanels = document.querySelectorAll('.tab-panel');
+  tabBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.tab;
+      tabBtns.forEach(b => b.classList.remove('active'));
+      tabPanels.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('panel-' + target).classList.add('active');
+    });
+  });
+
+  // Gear Table Filter
+  const gearBtns = document.querySelectorAll('#gearFilters .filter-btn');
+  const gearRows = document.querySelectorAll('#gearTable tbody tr');
+  gearBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      gearBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const group = btn.dataset.group;
+      gearRows.forEach(row => {
+        row.style.display = (group === 'all' || row.dataset.group === group) ? '' : 'none';
+      });
+    });
+  });
+
+  // Scrollspy Navigation
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-link');
+  window.addEventListener('scroll', () => {
+    let current = 'core';
+    sections.forEach(sec => {
+      if (window.scrollY >= sec.offsetTop - 130) current = sec.id;
+    });
+    navLinks.forEach(link => {
+      link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+    });
+  }, { passive: true });
+</script>
+
+<!-- Back to Hub Floating Button -->
+<style>
+  .hub-back-btn {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    z-index: 9999;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: rgba(12, 14, 20, 0.90);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(212, 168, 83, 0.45);
+    color: #f3cd7a;
+    font-family: 'Noto Sans Thai', sans-serif;
+    font-size: 13.5px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+    transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  }
+  .hub-back-btn:hover {
+    transform: translateY(-2px);
+    background: rgba(212, 168, 83, 0.18);
+    border-color: #f3cd7a;
+    color: #ffffff;
+    box-shadow: 0 12px 32px rgba(212, 168, 83, 0.25);
+  }
+</style>
+<a href="../index.html" class="hub-back-btn" title="กลับไปหน้ารวมไกด์ทั้งหมด">
+  <span>←</span>
+  <span>กลับหน้าแรก (All Guides)</span>
+</a>
+</body>
+</html>

@@ -1,0 +1,1331 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOULREAVER LICH — Witch (Lich) 1H Sword + Focus Chaos Blade Guide | PoE 2 1.0.0</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Noto+Sans+Thai:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-main: #06090c;
+    --bg-nav: rgba(8, 12, 16, 0.92);
+    --bg-card: #0f141c;
+    --bg-elevated: #161d29;
+    --border: #232d3d;
+    --border-soul: rgba(45, 212, 191, 0.40);
+    --border-chaos: rgba(168, 85, 247, 0.42);
+    --border-gold: rgba(234, 179, 8, 0.35);
+
+    --text-primary: #eef4f8;
+    --text-secondary: #a8b7c9;
+    --text-muted: #6f7f94;
+
+    --soul: #2dd4bf;
+    --soul-bright: #5eead4;
+    --soul-soft: rgba(45, 212, 191, 0.14);
+    --chaos: #a855f7;
+    --chaos-bright: #d8b4fe;
+    --chaos-soft: rgba(168, 85, 247, 0.15);
+    --gold: #eab308;
+    --gold-bright: #fde047;
+    --gold-soft: rgba(234, 179, 8, 0.14);
+    --lightning: #38bdf8;
+    --lightning-soft: rgba(56, 189, 248, 0.14);
+    --crimson: #ef4444;
+    --crimson-soft: rgba(239, 68, 68, 0.14);
+
+    /* Gem Socket Colors */
+    --gem-str: #ef4444;
+    --gem-str-bg: rgba(239, 68, 68, 0.15);
+    --gem-dex: #22c55e;
+    --gem-dex-bg: rgba(34, 197, 94, 0.15);
+    --gem-int: #3b82f6;
+    --gem-int-bg: rgba(59, 130, 246, 0.15);
+    --gem-meta: #eab308;
+    --gem-meta-bg: rgba(234, 179, 8, 0.15);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Noto Sans Thai', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    line-height: 1.72;
+    background-image:
+      radial-gradient(ellipse 75% 45% at 50% -10%, rgba(45, 212, 191, 0.16), transparent 65%),
+      radial-gradient(ellipse 55% 35% at 85% 22%, rgba(168, 85, 247, 0.14), transparent 60%),
+      radial-gradient(ellipse 50% 35% at 15% 70%, rgba(56, 189, 248, 0.06), transparent 60%);
+    min-height: 100vh;
+  }
+
+  /* Sticky Scrollspy Topbar */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--bg-nav);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 0 24px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+  }
+  .nav-brand-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--soul);
+    box-shadow: 0 0 12px var(--soul);
+  }
+  .nav-brand-text {
+    font-family: 'Cinzel', serif;
+    font-weight: 800;
+    font-size: 16px;
+    letter-spacing: 1.4px;
+    color: var(--soul-bright);
+    white-space: nowrap;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-link {
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-size: 13.5px;
+    font-weight: 500;
+    padding: 7px 12px;
+    border-radius: 8px;
+    white-space: nowrap;
+    transition: all 0.18s ease;
+    border: 1px solid transparent;
+  }
+  .nav-link:hover {
+    color: var(--text-primary);
+    background: rgba(255, 255, 255, 0.05);
+  }
+  .nav-link.active {
+    color: var(--soul-bright);
+    background: var(--soul-soft);
+    border-color: var(--border-soul);
+  }
+
+  /* Container */
+  .container {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 32px 24px 80px;
+  }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    background: linear-gradient(135deg, #0c171c 0%, #161126 52%, #0d161b 100%);
+    border: 1px solid var(--border-soul);
+    border-radius: 18px;
+    padding: 40px 44px;
+    overflow: hidden;
+    margin-bottom: 42px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 82% 30%, rgba(45, 212, 191, 0.18), transparent 45%),
+                radial-gradient(circle at 18% 82%, rgba(168, 85, 247, 0.14), transparent 45%);
+    pointer-events: none;
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+  .hero-text { flex: 1; min-width: 300px; }
+  .hero-eyebrow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    border: 1px solid transparent;
+  }
+  .pill-soul { background: var(--soul-soft); color: var(--soul-bright); border-color: var(--border-soul); }
+  .pill-chaos { background: var(--chaos-soft); color: var(--chaos-bright); border-color: var(--border-chaos); }
+  .pill-gold { background: var(--gold-soft); color: var(--gold-bright); border-color: var(--border-gold); }
+  .pill-lightning { background: var(--lightning-soft); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.38); }
+  .pill-crimson { background: var(--crimson-soft); color: #fca5a5; border-color: rgba(239, 68, 68, 0.38); }
+
+  .hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(32px, 4.6vw, 52px);
+    font-weight: 900;
+    letter-spacing: 2px;
+    line-height: 1.08;
+    background: linear-gradient(95deg, #f0fdfa 0%, #5eead4 45%, #d8b4fe 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 8px;
+  }
+  .hero-sub {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--chaos-bright);
+    margin-bottom: 12px;
+  }
+  .hero-desc {
+    color: var(--text-secondary);
+    font-size: 15px;
+    max-width: 690px;
+  }
+
+  /* Animated Lich 1H Sword + Runic Focus SVG */
+  .hero-crest {
+    width: 185px;
+    height: 185px;
+    flex-shrink: 0;
+  }
+  @keyframes spinSlow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  @keyframes spinReverse {
+    from { transform: rotate(360deg); }
+    to { transform: rotate(0deg); }
+  }
+  @keyframes pulseSoul {
+    0%, 100% { opacity: 0.65; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.06); }
+  }
+  .ring-outer { transform-origin: 100px 100px; animation: spinSlow 30s linear infinite; }
+  .ring-inner { transform-origin: 100px 100px; animation: spinReverse 20s linear infinite; }
+  .soul-orb { transform-origin: 136px 104px; animation: pulseSoul 3.2s ease-in-out infinite; }
+
+  .hero-stats {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .stat-box {
+    background: rgba(6, 9, 12, 0.65);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 15px;
+  }
+  .stat-label {
+    font-size: 11.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: var(--text-muted);
+  }
+  .stat-value {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-top: 2px;
+  }
+
+  /* Section Headings */
+  section {
+    margin-bottom: 52px;
+    scroll-margin-top: 84px;
+  }
+  .sec-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  .sec-num {
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--soul-bright);
+    background: var(--soul-soft);
+    border: 1px solid var(--border-soul);
+    padding: 4px 10px;
+    border-radius: 6px;
+  }
+  .sec-head h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  /* Grids & Cards */
+  .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 24px;
+    transition: border-color 0.2s ease;
+  }
+  .card:hover { border-color: var(--border-soul); }
+  .card h3 {
+    font-size: 17.5px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-primary);
+  }
+  .card p, .card li {
+    font-size: 14.5px;
+    color: var(--text-secondary);
+  }
+  .card ul, .card ol {
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .card strong { color: var(--text-primary); }
+
+  .card-soul { border-top: 3px solid var(--soul); }
+  .card-chaos { border-top: 3px solid var(--chaos); }
+  .card-lightning { border-top: 3px solid var(--lightning); }
+  .card-gold { border-top: 3px solid var(--gold); }
+
+  /* Callout Boxes */
+  .callout {
+    background: var(--soul-soft);
+    border: 1px solid var(--border-soul);
+    border-left: 4px solid var(--soul);
+    border-radius: 10px;
+    padding: 15px 18px;
+    font-size: 14.5px;
+    color: var(--text-secondary);
+    margin: 16px 0;
+  }
+  .callout strong { color: var(--soul-bright); }
+  .callout-chaos {
+    background: var(--chaos-soft);
+    border-color: var(--border-chaos);
+    border-left-color: var(--chaos);
+  }
+  .callout-chaos strong { color: var(--chaos-bright); }
+  .callout-warn {
+    background: var(--crimson-soft);
+    border-color: rgba(239, 68, 68, 0.38);
+    border-left-color: var(--crimson);
+  }
+  .callout-warn strong { color: #fca5a5; }
+
+  /* Tabs */
+  .tab-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  .tab-btn {
+    flex: 1;
+    min-width: 170px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    padding: 12px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: inherit;
+    text-align: left;
+    transition: all 0.2s ease;
+  }
+  .tab-btn:hover { border-color: var(--soul); color: var(--text-primary); }
+  .tab-btn.active {
+    background: linear-gradient(135deg, rgba(45, 212, 191, 0.18), rgba(168, 85, 247, 0.16));
+    border-color: var(--soul);
+    color: var(--text-primary);
+  }
+  .tab-title { font-weight: 700; font-size: 15px; color: var(--soul-bright); }
+  .tab-sub { font-size: 12.5px; color: var(--text-muted); margin-top: 2px; }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  /* Style Switcher Pills (Path A vs Path B in Gems) */
+  .style-switch {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+  }
+  .style-btn {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    padding: 10px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.18s ease;
+  }
+  .style-btn:hover { border-color: var(--chaos); color: var(--text-primary); }
+  .style-btn.active {
+    background: linear-gradient(135deg, rgba(168, 85, 247, 0.24), rgba(45, 212, 191, 0.16));
+    border-color: var(--chaos);
+    color: var(--text-primary);
+  }
+  .gem-panel { display: none; }
+  .gem-panel.active { display: block; }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--bg-card);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  thead { background: var(--bg-elevated); }
+  th {
+    text-align: left;
+    padding: 13px 15px;
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--soul-bright);
+    border-bottom: 1px solid var(--border);
+    white-space: nowrap;
+  }
+  td {
+    padding: 14px 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    vertical-align: top;
+    color: var(--text-secondary);
+  }
+  tbody tr:hover { background: rgba(255, 255, 255, 0.025); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  /* Gem Socket Badges */
+  .gem-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .gem {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    border: 1px solid transparent;
+    white-space: nowrap;
+  }
+  .gem::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .gem-str { background: var(--gem-str-bg); color: #fca5a5; border-color: rgba(239, 68, 68, 0.38); }
+  .gem-str::before { background: var(--gem-str); box-shadow: 0 0 6px var(--gem-str); }
+  .gem-dex { background: var(--gem-dex-bg); color: #86efac; border-color: rgba(34, 197, 94, 0.38); }
+  .gem-dex::before { background: var(--gem-dex); box-shadow: 0 0 6px var(--gem-dex); }
+  .gem-int { background: var(--gem-int-bg); color: #93c5fd; border-color: rgba(59, 130, 246, 0.38); }
+  .gem-int::before { background: var(--gem-int); box-shadow: 0 0 6px var(--gem-int); }
+  .gem-meta { background: var(--gem-meta-bg); color: #fde047; border-color: rgba(234, 179, 8, 0.38); }
+  .gem-meta::before { background: var(--gem-meta); box-shadow: 0 0 6px var(--gem-meta); }
+
+  .skill-title {
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--text-primary);
+    display: block;
+  }
+  .skill-role {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .alt-note {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  .alt-note strong { color: var(--soul-bright); }
+
+  /* Rotation Steps */
+  .step-card {
+    position: relative;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .step-num {
+    font-family: 'Cinzel', serif;
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--soul-bright);
+    line-height: 1;
+  }
+  .step-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--chaos-bright);
+  }
+  .step-body {
+    font-size: 14px;
+    color: var(--text-secondary);
+  }
+
+  /* Warning List */
+  .warn-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+  .warn-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--crimson);
+    border-radius: 10px;
+    padding: 16px 18px;
+  }
+  .warn-item h4 {
+    font-size: 15px;
+    color: #fca5a5;
+    margin-bottom: 6px;
+  }
+  .warn-item p {
+    font-size: 14px;
+    color: var(--text-secondary);
+  }
+
+  code {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12.5px;
+    background: rgba(255, 255, 255, 0.07);
+    color: var(--soul-bright);
+    padding: 2px 6px;
+    border-radius: 5px;
+  }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  @media (max-width: 960px) {
+    .hero { padding: 28px 22px; }
+    .hero-stats, .grid-4 { grid-template-columns: repeat(2, 1fr); }
+    .grid-3, .grid-2, .warn-grid { grid-template-columns: 1fr; }
+    .hero-crest { width: 135px; height: 135px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- STICKY SCROLLSPY NAV -->
+<nav class="topbar">
+  <div class="topbar-inner">
+    <a class="nav-brand" href="#top">
+      <span class="nav-brand-dot"></span>
+      <span class="nav-brand-text">SOULREAVER LICH</span>
+    </a>
+    <div class="nav-links">
+      <a class="nav-link active" href="#core">1. แกนหลัก &amp; 2 สไตล์</a>
+      <a class="nav-link" href="#progression">2. เส้นทาง Act 1–6</a>
+      <a class="nav-link" href="#ascendancy">3. Ascendancy (Lich)</a>
+      <a class="nav-link" href="#gems">4. Skill &amp; Support Gems</a>
+      <a class="nav-link" href="#gear">5. ไอเทมครบชุด &amp; Passive Tree</a>
+      <a class="nav-link" href="#rotation">6. ลูปการเล่น &amp; ข้อควรระวัง</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container" id="top">
+
+  <!-- HERO BANNER -->
+  <header class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-eyebrow">
+          <span class="pill pill-soul">💀 Path of Exile 2 · Patch 1.0.0</span>
+          <span class="pill pill-chaos">⚔️ Witch — Lich (1H Sword + Focus)</span>
+          <span class="pill pill-lightning">🌪️ Mid-Range Blade (No Cyclone)</span>
+          <span class="pill pill-gold">💥 Unholy Might + Rupture the Soul</span>
+        </div>
+        <h1>SOULREAVER LICH</h1>
+        <div class="hero-sub">Lich (Witch) — 1H Sword + Focus | ดาบมือเดียวระยะกลาง-ไกล ระเบิดศพเคออส</div>
+        <p class="hero-desc">
+          บิลด์สายอินดี้ที่ปั้น <strong>Lich</strong> ให้ถือ <strong>ดาบมือเดียว (1H Sword) + Focus</strong> ได้อย่างลงตัวโดยไม่ต้องเสี่ยงเข้าไปยืนปั่น <em>Cyclone</em> ประชิดตัว!
+          รักษาระยะปลอดภัยด้วยการสาดคมลม <strong>Slicing Winds / Sand Disks</strong> หรือปักดาบช็อตสายฟ้า <strong>Earthrend + Charged Slash</strong>
+          อัดโบนัส <strong>Unholy Might (+30% Extra Chaos)</strong> และจุดระเบิดศพ <strong>Rupture the Soul</strong> หายทั้งจอ พร้อมหลอด <strong>Pure Energy Shield</strong> หนาเตอะจาก Focus ที่เลี้ยง <em>Eternal Life</em> ได้เต็มประสิทธิภาพ
+        </p>
+      </div>
+
+      <!-- Animated Lich 1H Cursed Sword + Runic Focus Orb SVG -->
+      <svg class="hero-crest" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <radialGradient id="soulOrbGrad" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#5eead4"/>
+            <stop offset="55%" stop-color="#a855f7" stop-opacity="0.8"/>
+            <stop offset="100%" stop-color="#06090c" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <!-- Outer Necro Ring -->
+        <g class="ring-outer">
+          <circle cx="100" cy="100" r="90" stroke="#2dd4bf" stroke-opacity="0.40" stroke-width="1.5" stroke-dasharray="10 6"/>
+          <circle cx="100" cy="100" r="81" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 8"/>
+          <polygon points="100,6 105,16 95,16" fill="#5eead4"/>
+          <polygon points="100,194 105,184 95,184" fill="#5eead4"/>
+          <polygon points="6,100 16,95 16,105" fill="#d8b4fe"/>
+          <polygon points="194,100 184,95 184,105" fill="#d8b4fe"/>
+        </g>
+        <!-- Inner Rune Ring -->
+        <g class="ring-inner">
+          <circle cx="100" cy="100" r="64" stroke="#a855f7" stroke-opacity="0.50" stroke-width="1.6" stroke-dasharray="16 10"/>
+        </g>
+        <!-- Floating Runic Focus (Right Side) -->
+        <g class="soul-orb">
+          <circle cx="136" cy="104" r="30" fill="url(#soulOrbGrad)"/>
+          <polygon points="136,82 152,104 136,126 120,104" stroke="#5eead4" stroke-width="1.5" fill="rgba(15,20,28,0.6)"/>
+          <circle cx="136" cy="104" r="6" fill="#f0fdfa"/>
+        </g>
+        <!-- 1H Chaos Sword (Left-Center Tilted) -->
+        <g transform="rotate(-14 82 105)">
+          <path d="M82 26 L89 124 L82 132 L75 124 Z" fill="#131926" stroke="#5eead4" stroke-width="1.6"/>
+          <path d="M82 32 L82 126" stroke="#a855f7" stroke-width="2"/>
+          <!-- Crossguard -->
+          <path d="M62 124 L102 124 L97 131 L67 131 Z" fill="#a855f7" stroke="#e9d5ff" stroke-width="1"/>
+          <!-- Grip & Pommel -->
+          <rect x="78.5" y="131" width="7" height="28" rx="2" fill="#0f141c" stroke="#2dd4bf" stroke-width="1.2"/>
+          <circle cx="82" cy="163" r="5" fill="#5eead4"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-box">
+        <div class="stat-label">คลาส &amp; สายอาชีพ</div>
+        <div class="stat-value">Witch → Lich</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">อาวุธหลัก &amp; มือรอง</div>
+        <div class="stat-value">1H Sword + Pure ES Focus</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">ระยะการต่อสู้</div>
+        <div class="stat-value">Mid–Long Range (ไม่ใช้ Cyclone)</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">ฐานป้องกันหลัก</div>
+        <div class="stat-value">Pure Energy Shield + Eternal Life</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 1: CORE CONCEPT & 2 STYLES -->
+  <section id="core">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <h2>แกนหลักบิลด์ &amp; เลือก 2 สไตล์สกิลดาบระยะกลาง–ไกล</h2>
+    </div>
+
+    <div class="callout">
+      <strong>ทำไม 1H Sword + Focus ถึงแก้ปัญหา Lich สายดาบได้ครบ?</strong>
+      (1) ดาบมือเดียวกินค่า STR/DEX น้อยกว่าดาบสองมือมาก (2) มือรองถือ <strong>Focus</strong> ช่วยเติมฐาน Energy Shield มหาศาลให้โหนด <code>Eternal Life</code> อึดขึ้นหลายเท่า และ (3) การใช้สกิลดาบระยะกลาง–ไกลช่วยให้ยืนคุมระยะหลบท่าบอสได้ง่าย ไม่ต้องเอาหน้าไปแลกจน ES แตกเหมือนสาย <em>Cyclone</em>
+    </div>
+
+    <div class="grid-2" style="margin-bottom: 18px;">
+      <div class="card card-soul">
+        <h3>🌪️ สไตล์ A: คมลม &amp; กงจักรทราย (Wind &amp; Sand) <span class="pill pill-soul" style="margin-left:auto;">ลื่นและปลอดภัยสุด</span></h3>
+        <ul>
+          <li><strong>สกิลหลัก:</strong> <code>Slicing Winds</code> (ฟันปล่อยคมลมระยะ 5 เมตร แปะ Wind Blades) + <code>Sand Scour</code> (ถอยฉากทำ Blind + เข้า Sand Stance)</li>
+          <li><strong>สกิลปิดจ็อบ:</strong> <code>Perforate</code> (ยิง Sand Disks วงกว้างจาก Sand Stance) + <code>Rending Dash</code> (พุ่งกระตุ้น Wind Blades)</li>
+          <li><strong>จุดเด่น:</strong> กดง่าย เคลื่อนที่คล่องตัว ถอยฉากได้ตลอดเวลาด้วย <code>Sand Scour</code> พร้อมติด Blind ลดความแม่นยำศัตรู</li>
+        </ul>
+      </div>
+
+      <div class="card card-lightning">
+        <h3>⚡ สไตล์ B: ดาบปักพื้นช็อตสายฟ้าเคออส (Buried Blades) <span class="pill pill-lightning" style="margin-left:auto;">เคลียร์ทั้งจอ + บอสแรง</span></h3>
+        <ul>
+          <li><strong>สกิลหลัก:</strong> <code>Earthrend</code> (กรีดพื้นระยะไกลปัก Buried Blades เรียงแถว) + <code>Charged Slash</code> (ยิงสายฟ้าชิ่งใส่ดาบที่ปักไว้)</li>
+          <li><strong>สกิลเสริม:</strong> <code>Blade Conduit</code> (ระเบิด Lightning Nova แปลง Phys 100% เป็นสายฟ้า + ทิ้งพื้น Shocked Ground)</li>
+          <li><strong>จุดเด่น:</strong> บัฟ <strong><code>Unholy Might</code></strong> แถม 30% Extra Chaos ให้กับ <strong>ทุกธาตุ (รวมถึง Lightning)</strong> สายฟ้าที่ชิ่งข้ามฝูงมอนจะพ่วงดาเมจ Chaos ระเบิดศพ <code>Rupture the Soul</code> ลามหายทั้งจอ!</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card card-chaos">
+      <h3>💀 เคล็ดลับความแรงของสายนี้ (Hybrid Chaos Scaling)</h3>
+      <p>
+        แม้ Witch จะเกิดไกลจากโหนดดาบด้านล่าง แต่คุณ <strong>ไม่จำเป็นต้องเดินลงไปเก็บโหนดดาบ</strong> เลยครับ! เพราะสกิลดาบที่พ่วง <code>Unholy Might</code> (+30% Extra Chaos) และคำสาป <code>Despair</code> + <code>Withering Presence</code> จะสเกลความแรงได้มหาศาลจากกลุ่ม <strong><code>% increased Chaos Damage</code></strong>, <strong><code>% increased Withered Effect</code></strong> และ <strong><code>Critical Hit Chance / Bonus</code></strong> ที่อยู่รอบตัว Witch และ Monk อยู่แล้ว
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 2: PROGRESSION TABS -->
+  <section id="progression">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <h2>เส้นทางเก็บเลเวล (Act 1 – Act 6 &amp; Endgame)</h2>
+    </div>
+
+    <div class="tab-bar">
+      <button class="tab-btn active" data-tab="act12">
+        <div class="tab-title">Act 1 – Act 2</div>
+        <div class="tab-sub">Lv 1–28 · เริ่มต้นสบาย &amp; เก็บ STR/DEX</div>
+      </button>
+      <button class="tab-btn" data-tab="act34">
+        <div class="tab-title">Act 3 – Act 4</div>
+        <div class="tab-sub">Lv 29–47 · เปลี่ยนถือ 1H Sword + Focus</div>
+      </button>
+      <button class="tab-btn" data-tab="act56">
+        <div class="tab-title">Act 5 – Act 6</div>
+        <div class="tab-sub">Lv 48–65 · Unholy Might + Rupture</div>
+      </button>
+      <button class="tab-btn" data-tab="endgame">
+        <div class="tab-title">Endgame (Maps)</div>
+        <div class="tab-sub">Lv 66+ · Pure ES + Crit Chaos Blade</div>
+      </button>
+    </div>
+
+    <!-- ACT 1-2 -->
+    <div class="tab-panel active" id="panel-act12">
+      <div class="grid-2">
+        <div class="card">
+          <h3>🧙‍♀️ แนะนำการผ่าน Act 1–2 แบบไม่เหนื่อย</h3>
+          <ul>
+            <li><strong>ทางเลือกที่ 1 (ไวที่สุด):</strong> ช่วง Act 1–2 ใช้ <code>Essence Drain + Contagion</code> วิ่งเนื้อเรื่องไปก่อน (เพราะดาบ 1H ต้นเกมยังไม่มี <code>Unholy Might</code> และสเตตัส STR/DEX ยังน้อย)</li>
+            <li><strong>ทางเลือกที่ 2 (จับดาบตั้งแต่ต้น):</strong> หยิบ 1H Sword ต้นเกมใช้ <code>Charged Slash</code> + <code>Earthrend</code> (Tier 3) ควบคู่กับ <code>Sand Scour</code> และปรับ Travel Nodes เป็น +5 STR / +5 DEX ตามความต้องการของดาบ</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>💀 Ascendancy รอบที่ 1 (Act 2)</h3>
+          <ul>
+            <li>เลือก <strong>Lich</strong> → อัป <strong><code>Soulless Form</code></strong> (ได้รับ Mana Regeneration สูงมากจาก Max Life และกันมานาหมดเวลาสแปมสกิลดาบ)</li>
+            <li>หาชุดเกราะที่มี <code>Maximum Life</code> + <code>Elemental Resistances</code> ใส่ขัดตาทัพไปก่อน ยังไม่ต้องฝืนใส่ Pure ES ทุกชิ้น</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ACT 3-4 -->
+    <div class="tab-panel" id="panel-act34">
+      <div class="grid-2">
+        <div class="card">
+          <h3>⚔️ จุดเปลี่ยนเข้าสู่ร่าง 1H Sword + Focus</h3>
+          <ul>
+            <li>ช่วง Act 3 (เลเวล 30+) สเตตัสและ Gem Tier 5 (<code>Slicing Winds</code> / <code>Perforate</code> / <code>Rending Dash</code>) พร้อมใช้งานเต็มที่ ให้สลับมาถือ <strong>1H Sword (High Phys + Accuracy) + Focus (High ES)</strong></li>
+            <li>เปิด Spirit Buff <strong><code>Grim Feast</code></strong> + <strong><code>Withering Presence</code></strong> และร่ายคำสาป <strong><code>Despair</code></strong> ลงพื้นก่อนสาดสกิลดาบ</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>🛡️ Ascendancy รอบที่ 2 (Act 3)</h3>
+          <ul>
+            <li><strong>Trial รอบที่ 2:</strong> อัป <strong><code>Eternal Life</code></strong> (เลือดไม่มีวันลดตราบใดที่ยังมี Energy Shield เหลืออยู่) — เริ่มทยอยเปลี่ยนเสื้อ/หมวก/Focus เป็นฐาน <strong>Pure Energy Shield</strong> เพื่อดึงพลังของโหนดนี้ให้สุด</li>
+            <li>เริ่มเช็กค่า <strong>Accuracy</strong> บนหน้าจอ Character ให้ Chance to Hit อยู่ระดับ 95%+</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ACT 5-6 -->
+    <div class="tab-panel" id="panel-act56">
+      <div class="grid-2">
+        <div class="card">
+          <h3>🌑 ปลดพลัง Chaos Blade เต็มรูปแบบ</h3>
+          <ul>
+            <li><strong>Trial รอบที่ 3:</strong> อัป <strong><code>Unholy Might</code></strong> (แถม <strong>30% of All Damage as Extra Chaos Damage</strong>) — ดาเมจของ <code>Slicing Winds</code> หรือ <code>Earthrend + Charged Slash</code> จะพุ่งก้าวกระโดดทันที</li>
+            <li>ถ้าเล่นสไตล์ B ให้เพิ่ม <strong><code>Blade Conduit</code></strong> (Tier 9) มาช่วยระเบิด Shocked Ground + ชาร์จไฟดาบปักพื้นพร้อมกันทั้งจอ</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>💍 อัปเกรดแหวน &amp; สร้อยแก้สเตตัส</h3>
+          <ul>
+            <li>ช่วง Act 5–6 ดาบ 1H ระดับสูงจะเริ่มกิน STR/DEX มากขึ้น ให้หาออปชัน <code>+All Attributes</code>, <code>+STR/+DEX</code> และ <code>+Accuracy Rating</code> บนแหวนและสร้อยให้ครบ</li>
+            <li>เริ่มปั้นค่า <code>Critical Hit Chance</code> บนดาบและ Passive Tree เพื่อคูณทั้งดาเมจหลักและดาเมจ Chaos</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ENDGAME -->
+    <div class="tab-panel" id="panel-endgame">
+      <div class="grid-2">
+        <div class="card">
+          <h3>💥 Ascendancy รอบที่ 4 — ระเบิดศพทั้งจอ!</h3>
+          <ul>
+            <li><strong>Trial รอบที่ 4 (8 แต้ม):</strong> อัป <strong><code>Rupture the Soul</code></strong> (ศัตรูที่ติดคำสาปเมื่อตายมีโอกาสระเบิดเป็นดาเมจ Chaos แรงมากตามเลือดสูงสุดของศพ)</li>
+            <li>จังหวะเคลียร์แมป Endgame: โยน <code>Despair</code> (ใส่ <code>Cursed Ground</code> หรือ <code>Magnified Area</code>) → สาด <code>Slicing Winds</code> หรือช็อต <code>Buried Blades</code> → มอนตัวแรกตายปุ๊บ ระเบิดศพลูกโซ่หายทั้งกลุ่ม!</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>👑 การปั้นของ Endgame (Min-Max)</h3>
+          <ul>
+            <li>เปลี่ยนชุดเกราะทุกชิ้นเป็น <strong>Pure Energy Shield</strong> ระดับสูง คู่กับหมวก Unique <strong><code>Atziri's Disdain</code></strong> (ดึง Max Life มาเพิ่มเป็น ES ก้อนโต) และปั้น <em>Faster Start of Energy Shield Recharge</em></li>
+            <li>อัป Quality 20% ให้สกิลโจมตีหลัก, <code>Despair</code> และ <code>Withering Presence</code></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: ASCENDANCY -->
+  <section id="ascendancy">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <h2>สายอาชีพ: Lich (8 แต้ม Ascendancy)</h2>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:90px;">ลำดับ</th>
+            <th style="width:210px;">โหนด Notable (2 แต้ม/จุด)</th>
+            <th>กลไกและเหตุผลที่เข้ากับ 1H Sword + Focus</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="pill pill-soul">แต้ม 1–2</span></td>
+            <td><span class="skill-title">Soulless Form</span><span class="skill-role">Mana Sustain &amp; Damage Bypass</span></td>
+            <td>เปลี่ยน Mana Regeneration พื้นฐานให้สเกลตาม Maximum Life ช่วยให้สแปมสกิลดาบอย่าง <code>Slicing Winds</code> หรือ <code>Earthrend + Charged Slash</code> ได้รัว ๆ โดย <strong>ไม่ต้องหา Mana Leech</strong></td>
+          </tr>
+          <tr>
+            <td><span class="pill pill-soul">แต้ม 3–4</span></td>
+            <td><span class="skill-title">Eternal Life</span><span class="skill-role">Immortal HP Layer</span></td>
+            <td><strong>เลือดของคุณไม่มีวันเปลี่ยนแปลง (ลดลง) ตราบใดที่ยังมี Energy Shield เหลืออยู่</strong> — เมื่อถือ <strong>Focus (Pure ES)</strong> และยืนตีระยะกลาง–ไกล หลอด ES ของคุณจะหนาและปลอดภัยจากดาเมจทะลุเกราะแทบทั้งหมด</td>
+          </tr>
+          <tr>
+            <td><span class="pill pill-chaos">แต้ม 5–6</span></td>
+            <td><span class="skill-title">Unholy Might</span><span class="skill-role">+30% Extra Chaos Damage</span></td>
+            <td><strong>หัวใจดาเมจของสายดาบ:</strong> แถม <strong>30% of ALL Damage as Extra Chaos Damage</strong> (คูณให้ทั้งดาเมจกายภาพของดาบ 1H และดาเมจสายฟ้าของ <code>Charged Slash / Blade Conduit</code>) ทำให้สเกลเข้ากับคำสาป <code>Despair</code> และ <code>Withered</code> ได้เต็ม ๆ</td>
+          </tr>
+          <tr>
+            <td><span class="pill pill-gold">แต้ม 7–8</span></td>
+            <td><span class="skill-title">Rupture the Soul</span><span class="skill-role">Chaos Corpse Explosion</span></td>
+            <td>ศัตรูที่ติดคำสาปเมื่อตายจะระเบิดเป็นความเสียหายธาตุ Chaos (รับโบนัสจาก <code>% increased Chaos Damage</code> เต็ม 100%) ช่วยให้สาย 1H Sword เคลียร์แมปได้ไวไม่แพ้สายเวทหลัก</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION 4: SKILL & SUPPORT GEMS -->
+  <section id="gems">
+    <div class="sec-head">
+      <span class="sec-num">04</span>
+      <h2>Skill Gems &amp; Support Gems (เลือกดูแยกตามสไตล์ A / B)</h2>
+    </div>
+
+    <div class="callout callout-warn">
+      <strong>🚫 ข้อห้ามสำคัญ:</strong> ห้ามใส่ Support Gem <strong><code>Brutality</code></strong> ในสกิลโจมตีเด็ดขาด! เพราะจะปิดไม่ให้ทำดาเมจธาตุและ Chaos ทำให้บัฟ <code>Unholy Might</code> (+30% Extra Chaos) และดาเมจสายฟ้าของสไตล์ B หายไปทั้งหมด
+    </div>
+
+    <div class="style-switch">
+      <button class="style-btn active" data-style="styleA">🌪️ ชุด Gem สไตล์ A: คมลม &amp; กงจักรทราย (Slicing Winds)</button>
+      <button class="style-btn" data-style="styleB">⚡ ชุด Gem สไตล์ B: ดาบปักพื้นช็อตสายฟ้า (Earthrend + Charged Slash)</button>
+    </div>
+
+    <!-- STYLE A GEMS -->
+    <div class="gem-panel active" id="gem-styleA">
+      <div class="table-wrap" style="margin-bottom: 18px;">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:190px;">Skill Gem (สไตล์ A)</th>
+              <th style="width:315px;">Support Gems แนะนำ (BiS)</th>
+              <th>ใส่อะไรแทนได้บ้าง (Alternatives / Swaps)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <span class="skill-title">Slicing Winds</span>
+                <span class="skill-role">สกิลสแปมหลัก (ระยะ 5 ม.)</span>
+              </td>
+              <td>
+                <div class="gem-list">
+                  <span class="gem gem-dex">Martial Tempo</span>
+                  <span class="gem gem-int">Chaos Infusion</span>
+                  <span class="gem gem-int">Supercritical</span>
+                  <span class="gem gem-dex">Wind Blades</span>
+                  <span class="gem gem-int">Withering Touch</span>
+                </div>
+              </td>
+              <td class="alt-note">
+                • สกิลยืนยิงระยะกลางหลัก แปะ Wind Blades พร้อมพ่วง Extra Chaos จาก <code>Unholy Might</code><br>
+                • <strong>ช่วงยังไม่เล่น Crit:</strong> เปลี่ยน <code>Supercritical</code> เป็น <strong><code>Close Combat</code></strong> หรือ <strong><code>Heavy Swing</code></strong>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <span class="skill-title">Sand Scour</span>
+                <span class="skill-role">ถอยฉาก / Blind / Sand Stance</span>
+              </td>
+              <td>
+                <div class="gem-list">
+                  <span class="gem gem-dex">Eroding Sands</span>
+                  <span class="gem gem-str">Overpower</span>
+                  <span class="gem gem-int">Magnified Area</span>
+                </div>
+              </td>
+              <td class="alt-note">
+                • ใช้ขัดแอนิเมชันก้าวถอยหลังเมื่อมอนเข้าประชิด ทำให้ติด Blind และกดค้างเข้า <strong>Sand Stance</strong> เพื่อยิงกงจักรทราย
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <span class="skill-title">Perforate</span>
+                <span class="skill-role">ท่าปิด Sand Disks / บอส</span>
+              </td>
+              <td>
+                <div class="gem-list">
+                  <span class="gem gem-int">Concentrated Effect</span>
+                  <span class="gem gem-int">Chaos Infusion</span>
+                  <span class="gem gem-str">Heavy Swing</span>
+                  <span class="gem gem-dex">Gouge</span>
+                </div>
+              </td>
+              <td class="alt-note">
+                • กดต่อจาก Sand Stance เพื่อข้ามเข้า Final Strike และปล่อย Sand Disks วงกว้าง
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <span class="skill-title">Rending Dash</span>
+                <span class="skill-role">Mobility / กระตุ้น Wind Blades</span>
+              </td>
+              <td>
+                <div class="gem-list">
+                  <span class="gem gem-dex">Momentum</span>
+                  <span class="gem gem-int">Ingenuity</span>
+                </div>
+              </td>
+              <td class="alt-note">
+                • พุ่งข้ามตำแหน่งเพื่อหลบท่าบอสพร้อมจุดระเบิดสถานะ Wind Blades ที่แปะไว้จาก <code>Slicing Winds</code>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- STYLE B GEMS -->
+    <div class="gem-panel" id="gem-styleB">
+      <div class="table-wrap" style="margin-bottom: 18px;">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:190px;">Skill Gem (สไตล์ B)</th>
+              <th style="width:315px;">Support Gems แนะนำ (BiS)</th>
+              <th>ใส่อะไรแทนได้บ้าง (Alternatives / Swaps)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <span class="skill-title">Earthrend</span>
+                <span class="skill-role">ปัก Buried Blades ระยะไกล</span>
+              </td>
+              <td>
+                <div class="gem-list">
+                  <span class="gem gem-dex">Martial Tempo</span>
+                  <span class="gem gem-int">Galvanising Blades</span>
+                  <span class="gem gem-int">Magnified Area</span>
+                  <span class="gem gem-str">Prolonged Duration I/II</span>
+                </div>
+              </td>
+              <td class="alt-note">
+                • กรีดพื้นปักดาบลงสนามรบ (ใช้จาก Ready Stance จะปักเรียงแถวยาวทันที) ให้เป็นเสาล่อสายฟ้า
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <span class="skill-title">Charged Slash</span>
+                <span class="skill-role">ยิงสายฟ้าชิ่ง + Extra Chaos</span>
+              </td>
+              <td>
+                <div class="gem-list">
+                  <span class="gem gem-int">Lightning Infusion</span>
+                  <span class="gem gem-int">Chaos Infusion</span>
+                  <span class="gem gem-int">Supercritical</span>
+                  <span class="gem gem-dex">Chain</span>
+                  <span class="gem gem-int">Withering Touch</span>
+                </div>
+              </td>
+              <td class="alt-note">
+                • ฟันชาร์จไฟใส่ <em>Buried Blades</em> เพื่อปล่อย Chain Lightning พ่วงดาเมจ Chaos จาก <code>Unholy Might</code><br>
+                • <strong>ช่วงยังไม่เล่น Crit:</strong> เปลี่ยน <code>Supercritical</code> เป็น <strong><code>Elemental Focus</code></strong> หรือ <strong><code>Martial Tempo</code></strong>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <span class="skill-title">Blade Conduit</span>
+                <span class="skill-role">100% Lightning Nova + Shock</span>
+              </td>
+              <td>
+                <div class="gem-list">
+                  <span class="gem gem-int">Concentrated Effect</span>
+                  <span class="gem gem-int">Lightning Penetration</span>
+                  <span class="gem gem-int">Chaos Infusion</span>
+                  <span class="gem gem-int">Overcharge</span>
+                </div>
+              </td>
+              <td class="alt-note">
+                • ระเบิดคลื่นสายฟ้าชาร์จ Buried Blades ทั้งหมดในระยะ พร้อมทิ้งพื้น <em>Shocked Ground</em> (+20% Damage Taken ให้บอส)
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <span class="skill-title">Sand Scour</span>
+                <span class="skill-role">เข้า Ready Stance / ถอยฉาก</span>
+              </td>
+              <td>
+                <div class="gem-list">
+                  <span class="gem gem-str">Overpower</span>
+                  <span class="gem gem-dex">Martial Tempo</span>
+                </div>
+              </td>
+              <td class="alt-note">
+                • กดค้างเพื่อเข้า <strong>Ready Stance</strong> ก่อนปล่อย <code>Earthrend</code> (ปักดาบเต็มแถว) หรือ <code>Charged Slash</code> (หมุนยิงสายฟ้าชิ่ง)
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- SHARED LICH UTILITY GEMS -->
+    <h3 style="color:var(--chaos-bright); margin: 18px 0 12px;">💀 สกิลบังคับของ Lich (ใช้เหมือนกันทั้งสไตล์ A และ B)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:190px;">Skill / Spirit Gem</th>
+            <th style="width:315px;">Support Gems แนะนำ</th>
+            <th>หน้าที่ &amp; ทางเลือกทดแทน</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <span class="skill-title">Despair</span>
+              <span class="skill-role">Curse · ลดต้านทาน Chaos</span>
+            </td>
+            <td>
+              <div class="gem-list">
+                <span class="gem gem-int">Heightened Curse</span>
+                <span class="gem gem-int">Focused Curse</span>
+                <span class="gem gem-int">Cursed Ground</span>
+              </div>
+            </td>
+            <td class="alt-note">
+              • <strong>แนะนำกดร่ายมือ (Self-Cast)</strong> เพราะคุณยืนตีระยะกลาง–ไกล ใส่ <code>Cursed Ground</code> หรือ <code>Magnified Area</code> เพื่อให้คำสาปติดทันทีกลางฝูงมอนสเตอร์ รอจุดระเบิดศพ <code>Rupture the Soul</code>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <span class="skill-title">Withering Presence</span>
+              <span class="skill-role">Spirit Buff · ออร่า Withered</span>
+            </td>
+            <td>
+              <div class="gem-list">
+                <span class="gem gem-int">Persistence</span>
+                <span class="gem gem-int">Chaos Mastery</span>
+              </div>
+            </td>
+            <td class="alt-note">
+              • แปะสถานะ Withered รอบตัวอัตโนมัติ (ทำงานร่วมกับ <code>Withering Touch</code> บนสกิลดาบเพื่อเร่งสแต็กเต็มไวสุด ๆ)
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <span class="skill-title">Grim Feast</span>
+              <span class="skill-role">Spirit Buff · โอเวอร์ชาร์จ ES</span>
+            </td>
+            <td>
+              <div class="gem-list">
+                <span class="gem gem-int">Clarity</span>
+                <span class="gem gem-int">Vitality</span>
+              </div>
+            </td>
+            <td class="alt-note">
+              • เก็บ Remnant จากศพมอนสเตอร์มาเติม Energy Shield ทะลุหลอดสูงสุดได้ถึง <strong>200%</strong> ช่วยเลี้ยง <code>Eternal Life</code> ให้ไม่มีวันแตก
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <span class="skill-title">Intimidate</span>
+              <span class="skill-role">Warcry · เสริมดาเมจตีบอส</span>
+            </td>
+            <td>
+              <div class="gem-list">
+                <span class="gem gem-str">Premeditation</span>
+                <span class="gem gem-dex">Second Wind</span>
+              </div>
+            </td>
+            <td class="alt-note">
+              • กดคำรามใส่บอสก่อนปล่อยคอมโบชุดใหญ่ เพื่อแปะ Intimidate (ศัตรูรับดาเมจ Attack แรงขึ้น) และเสริมคลื่นกระแทก Shockwave
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION 5: GEAR & PASSIVE TREE -->
+  <section id="gear">
+    <div class="sec-head">
+      <span class="sec-num">05</span>
+      <h2>อาวุธ, ชุดเกราะครบทุกช่อง &amp; Passive Skill Tree</h2>
+    </div>
+
+    <div class="grid-3" style="margin-bottom: 20px;">
+      <div class="card card-soul">
+        <h3>⚔️ ดาบมือเดียว (1H Sword — มือหลัก)</h3>
+        <ul>
+          <li><strong>ออปชันบังคับ:</strong> <strong>Physical DPS สูงสุด</strong> (<code>% increased Physical Damage</code> + <code>Adds Physical Damage</code>) และ <strong><code>+Accuracy Rating</code></strong></li>
+          <li><strong>ออปชันรอง:</strong> <code>Attack Speed</code>, <code>Critical Hit Chance</code> และ <code>Adds Chaos / Lightning Damage</code></li>
+          <li><em>ทริค:</em> เลือกฐานดาบ 1H ที่ต้องการ STR/DEX ไม่สูงเกินไป จะช่วยประหยัดแต้มสเตตัสได้มาก</li>
+        </ul>
+      </div>
+
+      <div class="card card-chaos">
+        <h3>🔮 โฟกัส (Focus — มือรอง)</h3>
+        <ul>
+          <li><strong>ออปชันบังคับ:</strong> <strong>Energy Shield สูงสุด</strong> (<code>+Maximum ES</code> + <code>% increased ES</code>), <code>Elemental / Chaos Resistances</code> และ <strong><code>+STR / +DEX</code></strong></li>
+          <li><strong>⚠️ ข้อควรจำ:</strong> ออปชัน <code>% increased Spell Damage</code> บน Focus <strong>ไม่เพิ่มดาเมจให้สกิลดาบ (Attack)</strong> ไม่ต้องเสียเงินแพงหาออปชัน Spell Damage (เว้นแต่ใส่หมวก Unique ที่แปลง Spell Damage เป็น Attack Damage ได้)</li>
+        </ul>
+      </div>
+
+      <div class="card card-gold">
+        <h3>🛡️ เกราะ &amp; เครื่องประดับ (Pure ES)</h3>
+        <ul>
+          <li><strong>เสื้อ / ถุงมือ / รองเท้า:</strong> เน้นฐาน <strong>Pure Energy Shield</strong> สูงสุด + <code>Elemental Resistances 75%</code> + <code>Movement Speed</code> (และหา <code>+Attack Speed</code> / <code>+Accuracy</code> บนถุงมือ)</li>
+          <li><strong>หมวก Endgame:</strong> <strong><code>Atziri's Disdain</code></strong> (ดึง % Max Life มาเพิ่มเป็น ES ก้อนใหญ่ เหมาะกับ Lich มาก) หรือหมวก Pure ES + Crit</li>
+          <li><strong>แหวน / สร้อย / เข็มขัด:</strong> ล็อกหา <strong><code>+Accuracy Rating</code></strong>, <strong><code>+All Attributes / STR / DEX</code></strong>, <code>Adds Physical/Chaos Damage to Attacks</code> และ <code>+Spirit</code> (บนสร้อย/เสื้อ)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>🌳 แนวทาง Passive Skill Tree (อยู่โซนบน–ขวา ไม่ต้องเดินลงล่าง!)</h3>
+      <div class="grid-2" style="margin-top: 12px;">
+        <div>
+          <p><strong style="color:var(--soul-bright);">1. กลุ่มป้องกัน &amp; ความยืดหยุ่น (โซน Witch):</strong></p>
+          <ul style="margin-top:6px;">
+            <li><strong><code>% increased Maximum Energy Shield</code></strong> และ <strong><code>Faster Start of Energy Shield Recharge</code></strong> (หัวใจความอึดของ <code>Eternal Life</code>)</li>
+            <li><strong><code>Energy Shield from Equipped Focus</code></strong> (เพิ่ม ES จากมือรองแบบก้าวกระโดด)</li>
+            <li><strong><code>Stun Threshold based on Energy Shield</code></strong> (กันโดนตีขัดจังหวะตอนฟันสกิล)</li>
+            <li><strong>Travel Nodes:</strong> ปรับจุดทางเดินเป็น <strong><code>+5 Strength</code></strong> และ <strong><code>+5 Dexterity</code></strong> ตามความต้องการของดาบ 1H และ Gem สีแดง/เขียว</li>
+          </ul>
+        </div>
+        <div>
+          <p><strong style="color:var(--chaos-bright);">2. กลุ่มดาเมจ Chaos, Crit &amp; Curse (โซน Witch → Monk):</strong></p>
+          <ul style="margin-top:6px;">
+            <li><strong><code>% increased Chaos Damage</code></strong> *(คูณทั้ง Extra Chaos จาก <code>Unholy Might</code> และระเบิดศพ <code>Rupture the Soul</code>)*</li>
+            <li><strong><code>% increased Withered Effect</code></strong> *(ตัวคูณดาเมจบอสที่คุ้มค่าที่สุดต่อแต้ม)*</li>
+            <li><strong><code>Critical Hit Chance</code> &amp; <code>Critical Damage Bonus</code></strong> (โซนขวาบนฝั่ง Monk — คูณได้ทั้ง Physical, Lightning และ Chaos)</li>
+            <li><strong><code>Curse Magnitude</code> &amp; <code>Curse Area of Effect</code></strong> (ช่วยให้ <code>Despair</code> ครอบคลุมกว้างและลดกัน Chaos แรงขึ้น)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: ROTATION & WARNINGS -->
+  <section id="rotation">
+    <div class="sec-head">
+      <span class="sec-num">06</span>
+      <h2>ลูปการเล่นจริง (Combat Loop) &amp; 5 ข้อควรระวัง</h2>
+    </div>
+
+    <h3 style="color:var(--soul-bright); margin-bottom:14px;">⚡ ลำดับการกดสกิล (Map Clear &amp; Boss Fight)</h3>
+    <div class="grid-4" style="margin-bottom: 28px;">
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <div class="step-title">ปูคำสาป Despair</div>
+        <div class="step-body">โยน <strong><code>Despair</code></strong> ลงกลางฝูงมอนสเตอร์หรือใต้เท้าบอสก่อนเสมอ เพื่อลดต้านทาน Chaos และเตรียมเงื่อนไขให้ <code>Rupture the Soul</code> ทำงาน</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <div class="step-title">จัดระยะ / เข้า Stance</div>
+        <div class="step-body">กด <strong><code>Sand Scour</code></strong> เพื่อถอยรักษาระยะปลอดภัย (แปะ Blind) และเข้า <strong>Ready / Sand Stance</strong> — หากสู้บอสให้กดคำราม <strong><code>Intimidate</code></strong> เสริมพลังก่อน</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">03</div>
+        <div class="step-title">สาดสกิลดาบระยะกลาง</div>
+        <div class="step-body"><strong>สไตล์ A:</strong> สแปม <code>Slicing Winds</code> + <code>Perforate</code><br><strong>สไตล์ B:</strong> ปัก <code>Earthrend</code> แล้วฟัน <code>Charged Slash</code> / <code>Blade Conduit</code> ช็อตสายฟ้าเคออส</div>
+      </div>
+      <div class="step-card" style="border-color: var(--border-chaos); background: linear-gradient(180deg, #191229, #0f141c);">
+        <div class="step-num">04</div>
+        <div class="step-title">ระเบิดศพ + เก็บ ES</div>
+        <div class="step-body">มอนตัวแรกตายปุ๊บ <strong><code>Rupture the Soul</code></strong> จะจุดระเบิดศพ Chaos ลามหายทั้งกลุ่ม จากนั้นเดินเก็บลูกแก้ว <strong><code>Grim Feast</code></strong> เติมหลอด ES ทะลุ 200% ไปฝูงถัดไป!</div>
+      </div>
+    </div>
+
+    <h3 style="color:#fca5a5; margin-bottom:14px;">⚠️ 5 ข้อควรระวังสำคัญของ Soulreaver Lich</h3>
+    <div class="warn-grid">
+      <div class="warn-item">
+        <h4>1. อย่าหลงซื้อ Focus ที่เน้น "% increased Spell Damage"</h4>
+        <p>สกิลดาบทั้งหมด (<code>Slicing Winds</code>, <code>Earthrend</code>, <code>Charged Slash</code>) เป็นสกิลประเภท <strong>Attack</strong> ไม่ใช่ Spell ค่า Spell Damage บน Focus จึงไม่ช่วยเพิ่มดาเมจเลย ให้เน้น <strong>Maximum Energy Shield + Resistances + Attributes</strong> แทน</p>
+      </div>
+      <div class="warn-item">
+        <h4>2. ห้ามใส่ Support Gem "Brutality" เด็ดขาด</h4>
+        <p><code>Brutality</code> จะตัดดาเมจ Chaos จาก <code>Unholy Might</code> และดาเมจสายฟ้าของสไตล์ B ออกเป็นศูนย์ทันที ให้ใช้ <code>Chaos Infusion</code>, <code>Supercritical</code> หรือ <code>Heavy Swing</code> แทน</p>
+      </div>
+      <div class="warn-item">
+        <h4>3. ต้องเช็กค่า Accuracy (Chance to Hit) ให้ใกล้ 100%</h4>
+        <p>Witch ไม่มีโหนด Accuracy รอบจุดเกิด หากฟันวืดจะเสียทั้งจังหวะและไม่ได้แปะ Withered บังคับหา <code>+Accuracy Rating</code> บนดาบ 1H, แหวน และถุงมืออย่างน้อย 2 ชิ้น</p>
+      </div>
+      <div class="warn-item">
+        <h4>4. รักษาระยะห่าง อย่าฝืนยืนแลกตอน ES ใกล้แตก</h4>
+        <p>Lich ไม่มี Instant ES Leech แบบ Monk หากหลอด ES ลดต่ำกว่า 30% ให้กด <code>Sand Scour</code> หรือ <code>Rending Dash</code> ถอยออกมารอให้ <strong>ES Recharge</strong> เด้งกลับก่อน แล้วค่อยกลับเข้าไปสาดสกิลต่อ</p>
+      </div>
+      <div class="warn-item" style="grid-column: 1 / -1;">
+        <h4>5. ปั้น Faster Start of ES Recharge &amp; Stun Threshold ให้ครบ</h4>
+        <p>เพราะ <code>Eternal Life</code> ป้องกันไม่ให้เลือดลดตราบใดที่มี ES เหลืออยู่ การลงทุนกับ <strong>Faster Start of Energy Shield Recharge</strong> (ให้เกราะเริ่มเด้งกลับไวขึ้นหลังถอยฉาก) และ <strong>Stun Threshold จาก ES</strong> จะทำให้บิลด์ 1H Sword + Focus นี้ตายยากกว่าสาย Melee ทั่วไปมากครับ</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    SOULREAVER LICH — Path of Exile 2 (Version 1.0.0) Witch / Lich Build Guide · 1H Sword + Focus Mid-Range Chaos Edition
+  </footer>
+</div>
+
+<script>
+  // Progression Tabs
+  const tabBtns = document.querySelectorAll('.tab-btn');
+  const tabPanels = document.querySelectorAll('.tab-panel');
+  tabBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.tab;
+      tabBtns.forEach(b => b.classList.remove('active'));
+      tabPanels.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('panel-' + target).classList.add('active');
+    });
+  });
+
+  // Gem Style Switcher (Style A vs Style B)
+  const styleBtns = document.querySelectorAll('.style-btn');
+  const gemPanels = document.querySelectorAll('.gem-panel');
+  styleBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.style;
+      styleBtns.forEach(b => b.classList.remove('active'));
+      gemPanels.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('gem-' + target).classList.add('active');
+    });
+  });
+
+  // Sticky Topbar Scrollspy
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-link');
+  window.addEventListener('scroll', () => {
+    let current = 'core';
+    sections.forEach(sec => {
+      if (window.scrollY >= sec.offsetTop - 130) {
+        current = sec.id;
+      }
+    });
+    navLinks.forEach(link => {
+      link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+    });
+  }, { passive: true });
+</script>
+
+<!-- Back to Hub Floating Button -->
+<style>
+  .hub-back-btn {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    z-index: 9999;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: rgba(12, 14, 20, 0.90);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(212, 168, 83, 0.45);
+    color: #f3cd7a;
+    font-family: 'Noto Sans Thai', sans-serif;
+    font-size: 13.5px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+    transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  }
+  .hub-back-btn:hover {
+    transform: translateY(-2px);
+    background: rgba(212, 168, 83, 0.18);
+    border-color: #f3cd7a;
+    color: #ffffff;
+    box-shadow: 0 12px 32px rgba(212, 168, 83, 0.25);
+  }
+</style>
+<a href="../index.html" class="hub-back-btn" title="กลับไปหน้ารวมไกด์ทั้งหมด">
+  <span>←</span>
+  <span>กลับหน้าแรก (All Guides)</span>
+</a>
+</body>
+</html>
