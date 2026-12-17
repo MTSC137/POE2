@@ -1,0 +1,42 @@
+# Keystones (passive tree, GGG data)
+
+พื้นที่ = class start ที่ใกล้ที่สุด (ระยะ = หน่วยพิกัดของ tree, ยิ่งน้อยยิ่งใกล้)
+
+- **Ancestral Bond** — Your Totem Limit is doubled / No Charge requirement for placing Totems / Totems reserve 75 Spirit each  _(ใกล้ Templar/Druid, ~9643)_
+- **Arcane Archery** — You can equip a Wand while wielding a Bow / 50% less bonuses gained from Equipped Wand  _(ใกล้ Ranger/Huntress, ~4594)_
+- **Avatar of Fire** — 75% of Damage Converted to Fire Damage / Deal no Non-Fire Damage  _(ใกล้ Marauder/Warrior, ~9417)_
+- **Blackflame Covenant** — Fire Spells Convert 100% of Fire Damage to Chaos Damage / Chaos Damage from Fire Spells Contributes to Flammability and Ignite Magnitudes / Ignite inflicted with Fire Spells deals Chaos Damage instead of Fire Damage  _(ใกล้ Witch/Sorceress, ~6920)_
+- **Blood Magic** — You have no Mana / Skill Mana Costs Converted to Life Costs  _(ใกล้ Marauder/Warrior, ~8897)_
+- **Bulwark** — Dodge Roll cannot Avoid Damage / Take 30% less Damage from Hits while Dodge Rolling  _(ใกล้ Marauder/Warrior, ~6708)_
+- **Chaos Inoculation** — Maximum Life is 1 / Immune to Chaos Damage and Bleeding  _(ใกล้ Shadow/Monk, ~9129)_
+- **Conduit** — If you would gain a Charge, Allies in your Presence gain that Charge instead  _(ใกล้ Templar/Druid, ~6148)_
+- **Crimson Assault** — Bleeding you inflict is Aggravated / Base Bleeding Duration is 1 second / 50% more Magnitude of Bleeding you inflict  _(ใกล้ Ranger/Huntress, ~6935)_
+- **Eldritch Battery** — Convert 100% of maximum Energy Shield to maximum Mana / Mana Costs are Doubled  _(ใกล้ Witch/Sorceress, ~8463)_
+- **Elemental Equilibrium** — Create Lightning Infusion Remnants instead of Fire / Create Cold Infusion Remnants instead of Lightning / Create Fire Infusion Remnants instead of Cold  _(ใกล้ Witch/Sorceress, ~9727)_
+- **Embrace the Night** — You have no Spirit / Base Maximum Nightguard is 100 / +10 to Maximum Nightguard per Level / If you would lose Energy Shield or Life from taking Damage, Reserve that much Nightguard instead if able / Nightguard Reservation lasts for 5 seconds  _(ใกล้ Shadow/Monk, ~9223)_
+- **Emergency Aid** — Your Companions use your Life Flasks when reaching Low Life  _(ใกล้ Duelist/Mercenary, ~9431)_
+- **Eternal Youth** — Life Recharges instead of Energy Shield / 50% less Life Recovery from Flasks  _(ใกล้ Shadow/Monk, ~7715)_
+- **Giant's Blood** — You can wield Two-Handed Axes, Maces and Swords in one hand / Triple Attribute requirements of Martial Weapons / Inherent Life granted by Strength is halved  _(ใกล้ Marauder/Warrior, ~9409)_
+- **Glancing Blows** — Chance to Evade is Unlucky / Chance to Deflect is Lucky  _(ใกล้ Duelist/Mercenary, ~6477)_
+- **Heartstopper** — Take 50% less Damage over Time if you've started taking Damage over Time in the past second / Take 50% more Damage over Time if you haven't started taking Damage over Time in the past second  _(ใกล้ Ranger/Huntress, ~9132)_
+- **Hollow Palm Technique** — Can Attack as though using a Quarterstaff while both of your hand slots are empty / Unarmed Attacks that would use an Equipped Quarterstaff's damage have: / • Base Unarmed Physical damage replaced with damage based on their Skill Level / • 1% more Attack Speed per 75 Item Evasion on Equipped Armour Items / • +0.1% to Critical Hit Chance per 10 Item Energy Shield on Equipped Armour Items  _(ใกล้ Shadow/Monk, ~6290)_
+- **Indomitable Will** — Modifiers which add a percentage of maximum Energy Shield to your Stun or Ailment Threshold add a percentage of maximum Mana to your Stun or Ailment Threshold instead  _(ใกล้ Witch/Sorceress, ~7069)_
+- **Iron Reflexes** — Converts all Evasion Rating to Armour  _(ใกล้ Duelist/Mercenary, ~9688)_
+- **Lord of the Wilds** — You can equip a non-Unique Sceptre while wielding a Talisman / 50% less Spirit / Non-Minion Skills have 50% less Reservation Efficiency  _(ใกล้ Templar/Druid, ~9005)_
+- **Mind Over Matter** — All Damage is taken from Mana before Life / 50% less Mana Recovery Rate  _(ใกล้ Templar/Druid, ~8291)_
+- **Necromantic Talisman** — All bonuses from Equipped Amulet apply to your Minions instead of you  _(ใกล้ Witch/Sorceress, ~8512)_
+- **Oasis** — Cannot use Charms / 30% more Recovery from Flasks  _(ใกล้ Ranger/Huntress, ~6515)_
+- **Pain Attunement** — Deal 20% more Damage for 8 seconds when you are Hit by an Enemy when on Low Life / Hits against you have 50% more Critical Damage Bonus  _(ใกล้ Templar/Druid, ~8983)_
+- **Primal Hunger** — 100% more Maximum Rage / Regenerate 1 Rage per second per 4 Rage spent Recently / No Rage effect  _(ใกล้ Templar/Druid, ~8978)_
+- **Resolute Technique** — Accuracy Rating is Doubled / Never deal Critical Hits  _(ใกล้ Marauder/Warrior, ~6947)_
+- **Resonance** — Gain Power Charges instead of Frenzy Charges / Gain Frenzy Charges instead of Endurance Charges / Gain Endurance Charges instead of Power Charges  _(ใกล้ Shadow/Monk, ~6193)_
+- **Ritual Cadence** — Invocation Skills instead Trigger Spells every 2 seconds / Invocation Skills cannot gain Energy while Triggering Spells / Invoked Spells consume 50% less Energy  _(ใกล้ Witch/Sorceress, ~6969)_
+- **Scarred Faith** — 5% of Physical Damage prevented Recouped as Energy Shield per monster Power / Energy Shield does not Recharge / You cannot Recover Energy Shield from Regeneration / You cannot Recover Energy Shield to above Armour  _(ใกล้ Templar/Druid, ~4551)_
+- **Trarthan Ingenuity** — You can use Grenade Skills with any Main Hand Martial Weapon / Grenade Skills require consuming 10 Mana Flask charges  _(ใกล้ Duelist/Mercenary, ~7170)_
+- **Trusted Kinship** — You can have two Companions of different types / 30% more Reservation Efficiency of Companion Skills / 20% less Reservation Efficiency of non-Companion Skills  _(ใกล้ Ranger/Huntress, ~8948)_
+- **Unwavering Stance** — Cannot be Light Stunned / Hits taken while Sprinting only cause 35% Heavy Stun buildup / Movement Speed bonus from Sprinting is halved  _(ใกล้ Marauder/Warrior, ~6309)_
+- **Vaal Pact** — 50% more amount of Life Leeched / Leech Life 67% less quickly / Cannot Recover Life other than from Leech / Life Leech effects are not removed when Unreserved Life is Filled  _(ใกล้ Duelist/Mercenary, ~7149)_
+- **Whispers of Doom** — You can apply an additional Curse / Double Activation Delay of Curses  _(ใกล้ Witch/Sorceress, ~8774)_
+- **Wildsurge Incantation** — Storm and Plant Spells: / • deal 50% more damage / • cost 50% less / • have 75% less duration  _(ใกล้ Templar/Druid, ~6541)_
+- **Withering Disintegration** — Withered you inflict also increases Chaos Hit Damage Taken / You deal no Damage over Time  _(ใกล้ Witch/Sorceress, ~9479)_
+- **Zealot's Oath** — Excess Life Recovery from Regeneration is applied to Energy Shield / Energy Shield does not Recharge  _(ใกล้ Templar/Druid, ~8388)_

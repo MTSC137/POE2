@@ -1,0 +1,222 @@
+Path of Exile 2
+Guides
+Acolyte of Chayula Ascendancy Class Guide: Tree & Passives
+PoE 2 
+Acolyte of Chayula Ascendancy Class Guide: Tree & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+7
+Acolyte of Chayula Overview
+
+The Acolyte of Chayula is the Monk ascendancy that turns to the void, wielding chaos power, void flames and, since 1.0, a Keeper of the Flame companion. It has been in the game since early access launched in December 2024. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Monk.
+
+Acolyte of Chayula Attributes and Passive Tree Starting Position
+
+As a Monk ascendancy, the Acolyte of Chayula is a Dexterity/Intelligence hybrid starting with 7 Strength, 11 Dexterity and 11 Intelligence. It starts in the upper right of the passive tree, between the Dexterity and Intelligence zones, near evasion, energy shield, chaos and elemental clusters. In 1.0 this section is shared with the new Shadow class. Its new Embrace the Night keystone, north-east of the start, is similar to the old Darkness mechanic: you have no Spirit, and damage is reserved from Nightguard first.
+
+Acolyte of Chayula Signature Weapons and Skills
+
+Quarterstaves and unarmed attacks. Common skills include chaos-converted quarterstaff strikes, Flames of Chayula effects, and the 1.0 ascendancy skills Herald of Chayula, Dreamer's Wrath and Dreamer's Path. Your Keeper of the Flame companion uses your socketed Quarterstaff attacks.
+
+Acolyte of Chayula Playstyle
+
+A monk lost to the Breach. You fight with void flames beside your Keeper of the Flame, swap places with it using Dreamer's Path, and recover through Chaos-based leech.
+
+Acolyte of Chayula Ascendancy Mechanics and Key Notables
+
+Notables stack chaos damage bonuses and chaos defences, let Chaos damage feed elemental ailments, and unlock the Flames of Chayula from the Breach. In 1.0 the Acolyte gained a Keeper of the Flame companion, Dreamer's Path, and Herald of Chayula, whose Decay explosions chain through packs. Inner Turmoil was removed, and Embrace the Darkness and Deepening Shadows are no longer on the Acolyte tree.
+
+Acolyte of Chayula Strengths
+Companion and Herald explosions add damage and clear speed.
+Strong recovery.
+Distinctive chaos flavour.
+Acolyte of Chayula Weaknesses
+Companion and Decay setup adds complexity.
+The Darkness defence is no longer part of the ascendancy; the similar Embrace the Night keystone costs passive points instead.
+One of the hardest ascendancies to build well.
+Best Acolyte of Chayula Builds
+
+Popular builds are chaos-converted quarterstaff builds, Keeper of the Flame companion builds and Herald of Chayula Decay-explosion builds.
+
+Acolyte of Chayula Tree
+
+
+
+
+1.0 Updates
+Added a new Ascendancy Passive Skill, 
+Order of the Keepers
+. This grants you a Companion, a Keeper of the Flame. The Keeper will use socketed Quarterstaff Attacks.
+Added a new Ascendancy Passive Skill, 
+Shared Teachings
+. This grants the Dreamer's Path Skill, which allows you to take the position of your Keeper of the Flame, exploding the body you left behind. You or your Keepers Melee Hits grant the other Flame Training, Gaining Extra Chaos damage with Attacks per stack.
+Added a new Ascendancy Passive Skill, 
+Herald of the Dreamer
+. This grants the Herald of Chayula Reservation Skill, which makes non-Herald Attack Hits inflict Decay, and creates explosions of Chaos Damage when Consuming Decay via Killing Blows on afflicted enemies. Also grants the Active Skill Dreamer's Wrath, which can be used to cause these Herald explosions on living targets that have Decay.
+The 
+Unravelling
+ Ascendancy Passive Skill now requires Waking Dream, and is now a multi-choice Passive with 4 options available. One of these options grants the previous benefits from Unravelling, with the other 3 being: Your Chaos Damage also contributes to Freeze Buildup. Your Chaos Damage also contributes to Flammability and Ignite Magnitudes. Your Chaos Damage also contributes to Shock Chance.
+The 
+Chayula's Gift
+ Ascendancy Passive Skill now also grants 20% of Physical Damage taken as Chaos Damage.
+The Inner Turmoil Ascendancy Passive Skill has been removed.
+The illusion created by the 
+Void Illusion
+ skill (granted by the Grasp of the Void Ascendancy Passive Skill) is now a Shade. Its behaviour is otherwise unchanged.
+Archon of Chayula
+: Now has the Sustained tag.
+Acolyte of Chayula Passives
+
+The Acolyte's tree changed a lot in 1.0. Inner Turmoil was removed, and Order of the Keepers, Shared Teachings and Herald of the Dreamer were added. Embrace the Darkness and Deepening Shadows are no longer on the Acolyte tree in the 1.0 game data. Their Darkness defence now resembles the general-tree keystone Embrace the Night, which uses Nightguard instead.
+
+1. Herald of the Dreamer
+
+Herald of the Dreamer
+
+
+
+Grants Skill: Herald of Chayula
+
+New in 1.0. Herald of Chayula is a Reservation skill that makes your non-Herald Attack Hits inflict Decay. Killing Blows that Consume Decay cause Chaos explosions. The node also grants the active skill Dreamer's Wrath, which triggers these explosions on living enemies that have Decay.
+
+2. Archon of Chayula
+
+Archon of Chayula
+
+
+
+This is a hidden Ascendancy Passive Skill that can be unlocked by speaking to The Dreamer in the Monastery of the Keepers 
+
+In 1.0 Archon of Chayula now has the Sustained tag.
+
+3. Chayula's Gift
+
+Chayula's Gift
+
+
+
++10% to Maximum Chaos Resistance
+20% of Physical Damage taken as Chaos Damage
+Chaos Resistance is doubled
+
+4. Sap of Nightmares
+
+Sap of Nightmares
+
+
+
+Leech recovers based on Chaos Damage as well as Physical Damage
+
+5. Waking Dream
+
+Waking Dream
+
+
+
+Grants Skill: 
+Into the Breach
+
+
+
+Flames of Chayula
+
+Collecting Flames of Chayula grants the following bonuses:
+
+Red Flames of Chayula Leech 20% of your maximum Life to you
+Blue Flames of Chayula Leech 20% of your Maximum Mana to you
+Purple Flames of Chayula provide a stacking Buff granting 7% of damage as Chaos damage for 8 seconds and stacks up to 10 times.
+6. Lucid Dreaming
+
+Lucid Dreaming
+
+
+
+Multi-choice Notable with the following choices
+
+Choice of Life – All Flames of Chayula you manifest are Red 
+Choice of Mana – All Flames of Chayula you manifest are Blue
+Choice of Power – All Flames of Chayula you manifest are Purple.
+
+Each of the above also grants
+
+Remnants you create have 50% increased effect
+Remnants can be collected from 50% further away 
+7. Threads of Chaos (Unravelling)
+
+Threads of Chaos
+
+
+
+Requires Waking Dream. Multichoice Passive - Select One
+
+Unravelling: Chaos Damage from Hits also Contributes to Ignite Chance and Magnitude, Freeze Buildup, or Shock Chance, changing every 2 seconds
+Chaos Damage from Hits also Contributes to Flammability and Ignite Magnitudes
+Chaos Damage from Hits also Contributes to Freeze Buildup
+Chaos Damage from Hits also Contributes to Shock Chance
+
+In 1.0 Unravelling became a multi-choice node that requires Waking Dream. The in-game name of the node is Threads of Chaos, and the original rotating Unravelling effect is one of its four options. The other three lock your Chaos damage onto a single ailment.
+
+8. Grasp of the Void
+
+Grasp of the Void
+
+
+
+Grants Skill: 
+Void Illusion
+
+
+
+In 1.0 the illusion created by Void Illusion is now a Shade. Its behaviour is otherwise unchanged.
+
+9. Order of the Keepers
+
+Order of the Keepers
+
+
+
+Grants Skill: Keeper of the Flame
+
+New in 1.0. This grants you a Companion, a Keeper of the Flame, that uses your socketed Quarterstaff Attacks.
+
+10. Shared Teachings
+
+Shared Teachings
+
+
+
+Grants Skill: Dreamer's Path
+You and your Keeper of the Flame Melee Hits grant the other Flame Training
+
+New in 1.0. Dreamer's Path swaps you to your Keeper of the Flame's position and explodes the body you left behind. Each stack of Flame Training grants extra Chaos damage with Attacks.
+
+Explore our Acolyte of Chayula Builds!
+
+Go to Acolyte Builds
+Table of Contents
+1. Acolyte of Chayula Overview
+Acolyte of Chayula Attributes and Passive Tree Starting Position
+Acolyte of Chayula Signature Weapons and Skills
+Acolyte of Chayula Playstyle
+Acolyte of Chayula Ascendancy Mechanics and Key Notables
+Acolyte of Chayula Strengths
+Acolyte of Chayula Weaknesses
+Best Acolyte of Chayula Builds
+2. Acolyte of Chayula Tree
+3. 1.0 Updates
+4. Acolyte of Chayula Passives
+1. Herald of the Dreamer
+2. Archon of Chayula
+3. Chayula's Gift
+4. Sap of Nightmares
+5. Waking Dream
+6. Lucid Dreaming
+7. Threads of Chaos (Unravelling)
+8. Grasp of the Void
+9. Order of the Keepers
+10. Shared Teachings
+Back to top

@@ -1,0 +1,206 @@
+Path of Exile 2
+Guides
+Sorceress Guide - Overview, Skills, and Ascendancies
+PoE 2 
+Sorceress Guide - Overview, Skills, and Ascendancies
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+24
+0
+Sorceress Overview
+
+The Sorceress is Path of Exile 2's elementalist, built to fill the screen with fire, cold and lightning spells. She has been playable since early access launched in December 2024, remains a core class in the 1.0 full release, and is the go-to class for spell clear speed.
+
+Sorceress Attributes and Passive Tree Starting Position
+
+The Sorceress is a pure Intelligence class, starting with 7 Strength, 7 Dexterity and 15 Intelligence. She starts at the top of the passive tree in the Intelligence zone, sharing the region with the Witch but with her own starting nodes. Nearby clusters favour spell damage, mana and energy shield. Patch 1.0 added two keystones near her start, Indomitable Will (north-west) and Withering Disintegration (north-east), plus new Physical Spell, Pin, Mana Flask and Decay passives in the Witch and Sorceress section.
+
+Sorceress Signature Weapons and Skills
+
+Staves and wands, often with a focus offhand. Signature skills include 
+Spark
+, 
+Arc
+, 
+Fireball
+, 
+Flame Wall
+, 
+Comet
+, 
+Frost Bomb
+, 
+Ice Nova
+ and 
+Firestorm
+.
+
+Sorceress Playstyle and Vibe
+
+A classic mage. Her skills combine across elements: walls set projectiles ablaze, cold grounds freeze packs for shattering, and lightning chains between targets to shock them. Weapon swapping adds tricks, such as laying a Flame Wall with one staff and firing Spark through it with another.
+
+Sorceress Strengths
+Best-in-class area damage and mapping speed.
+Elemental combos give huge damage multipliers once set up.
+Easy access to energy shield and spell damage scaling.
+Sorceress Weaknesses
+Low life and armour make her fragile against heavy hits, often needing to be mitigated by large Energy Shield pools or Mana before Life mitigation.
+Mana-hungry; sustain is a constant concern early on.
+Crit-based builds lost most of their passive tree crit chance in 1.0, so crit now has to come mainly from gear and gems.
+Best Sorceress Builds
+
+Common archetypes are lightning spell spam (Spark, Arc, Ball Lightning), cold freeze-and-shatter, fire ignite, Comet casters and Djinn summoners.
+
+Sorceress Ascendancy Classes
+
+The Sorceress has three ascendancies: the Stormweaver, a raw elemental amplifier; the Chronomancer, who bends time; and the Disciple of Varashta, who commands Djinn. You choose one after completing your first Ascendancy Trial.
+
+Disciple of Varashta
+
+
+
+
+Go to Ascendancy Page
+
+The Disciple of Varashta can summon a powerful Djinn to assist in combat in a variety of ways. Become a summoner that doesn't draw on the power of the Undead and Chaos with the Disciple.
+
+Chronomancer
+
+
+
+
+Go to Ascendancy Page
+
+The Chronomancer is all about controlling time itself. You can reset your cooldowns, warp back in time, freeze enemies, and more. While the Chronomancer synergizes clearly with Spells, the utility surely can be combined with other Skills to make very unique builds.
+
+Stormweaver
+
+
+
+
+Go to Ascendancy Page
+
+The Stormweaver is all about mastering the Elements. You can Shock enemies with any Elemental damage, Shock enemies twice, summon Elemental Storms on Crit (20% more damage as of 1.0), and more.
+
+Sorceress Skill Gems
+Tier 1
+Spark
+
+
+Ice Nova
+
+
+Flame Wall
+
+
+Frost Bomb
+
+
+Tier 3
+Frost Darts
+
+
+Living Bomb
+
+
+Fireball
+
+
+Snap
+
+
+Tier 5
+Arc
+
+
+Frostbolt
+
+
+Orb of Storms
+
+
+Ember Fusillade
+
+
+Tier 7
+Elemental Weakness
+
+
+Mana Tempest
+
+
+Temporal Chains
+
+
+Tier 9
+Incinerate
+
+
+Lightning Warp
+
+
+Frost Wall
+
+
+Tier 11
+Ball Lightning
+
+
+Firestorm
+
+
+Comet
+
+
+Tier 13
+Flameblast
+
+
+Eye of Winter
+
+
+Lightning Conduit
+
+
+Spirit Gems
+
+New in 1.0: 
+Spirits of Solerai
+ is a new Sorceress persistent skill. Its gemcutting tier hasn't been confirmed yet. Raging Spirits moved to the Witch's spirit gem page in 1.0, and Convalescence is now Sorceress-only.
+
+Tier 4
+Convalescence
+
+
+Arctic Armour
+
+
+Mana Remnants
+
+
+Tier 8
+Barrier Invocation
+
+
+Elemental Invocation
+
+
+Siphon Elements
+
+
+Blink
+
+
+Tier 14
+Cast on Elemental Ailment
+
+
+Archmage
+
+
+Elemental Conflux
+

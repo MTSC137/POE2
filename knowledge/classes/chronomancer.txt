@@ -1,0 +1,168 @@
+Path of Exile 2
+Guides
+Chronomancer Ascendancy Class Guide: Tree & Passives
+PoE 2 
+Chronomancer Ascendancy Class Guide: Tree & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+7
+0
+Chronomancer Overview
+
+The Chronomancer is a Sorceress ascendancy that bends time instead of dodging. It has been in the game since early access launched and was reworked in patch 0.5.0 with new nodes and stronger defences. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Sorceress.
+
+Chronomancer Attributes and Passive Tree Starting Position
+
+As a Sorceress ascendancy, the Chronomancer is a pure Intelligence class starting with 7 Strength, 7 Dexterity and 15 Intelligence. It starts at the top of the passive tree in the Intelligence zone, near spell damage, mana and energy shield clusters.
+
+Chronomancer Signature Weapons and Skills
+
+Staves and wands, often with a focus. Signature ascendancy skills are 
+Time Freeze
+, 
+Temporal Rift
+ and 
+Time Snap
+, paired with spells such as 
+Ice Nova
+, 
+Frost Bomb
+, and 
+Comet
+.
+
+Chronomancer Playstyle
+
+A time mage who outplays bosses. You freeze dangerous enemies mid-attack, rewind out of bad positions and reset cooldowns for big burst windows.
+
+Chronomancer Ascendancy Mechanics and Key Notables
+
+Time Freeze stops enemies in place, Temporal Rift rewinds your position and life, and Time Snap resets cooldowns. Patch 0.5 added 
+Quicksand Hourglass
+ (skill speed that trades into area of effect over time) and 
+Now and Again
+ (a chance for spells to Echo or Repeat), and made Temporal Rift instant. Since 1.0, most skills go on cooldown when their effect begins rather than when you start using them, and bypassing a skill's cooldown now also restarts it. Keep this in mind when planning 
+Time Snap
+ reset windows.
+
+Chronomancer Strengths
+Strong defensive tools against bosses.
+Quicksand Hourglass
+ and 
+Now and Again
+ give casters strong damage scaling.
+Cooldown resets enable powerful skills.
+Chronomancer Weaknesses
+High skill floor; multiple active buttons demand good timing.
+Historically one of the least-played ascendancies.
+Best Chronomancer Builds
+
+Popular builds are energy shield casters, Hourglass-boosted Ice Nova and Frost Bomb, and echo-scaled Comet.
+
+Chronomancer Ascendancy Skill Tree
+
+
+
+
+Chronomancer Passives
+1. Quicksand Hourglass
+
+Quicksand Hourglass
+
+
+
+Grants Sands of Time
+
+Sands of Time grants 60% increased Skill Speed, scaling down to 1% over 10 seconds, at which point it will then scale back up to 60%. It also grants 1% increased Area of Effect, scaling up to 60% over 10 seconds, at which point it will then scale back down to 1%. 
+
+2. Inevitability
+
+Inevitability
+
+
+
+Grants Skill: 
+Inevitable Agony
+
+
+
+Ignores Curse Limit 
+
+Causes Cursed Targets to take 50% of Hit Damage dealt to them while Cursed again when Curse expires
+
+3. Now and Again
+
+Now and Again
+
+
+
+Repeatable Spells have 20% chance to Repeat
+Cascadable Spells have 20% chance to Echo
+4. Apex of the Moment
+
+Apex of the Moment
+
+
+
+Enemies in your Presence are Slowed by 20%.
+
+5. Phased Form
+
+Phased Form
+
+
+
+Take 30% less Damage
+4 seconds after being Damaged by an Enemy Hit, take Damage equal to 30% of that Hit's Damage
+6. Footprints in the Sand
+
+Requires Phased Form
+
+Footprints in the Sand
+
+
+
+Grants Skill: 
+Temporal Rift
+
+
+
+Temporal Rift
+
+Passively leaves afterimages of your recent past. Cast the Spell to return to the oldest afterimage, teleporting to that location and resetting your Life, Mana, and Energy Shield to the values they had at the time.
+
+7. Unbound Encore
+
+Unbound Encore
+
+
+
+Grants Skill: 
+Time Snap
+
+
+
+Time Snap
+
+Manipulates time, resetting the Cooldowns of your other Skills.
+
+8. Ultimate Command
+
+Requires Unbound Encore
+
+Ultimate Command
+
+
+
+Grants Skill: 
+Time Freeze
+
+
+
+Time Freeze
+
+Releases a large wave that stops time for all affected enemies for a duration. Duration is lower the more times the enemy has had time stopped for them.

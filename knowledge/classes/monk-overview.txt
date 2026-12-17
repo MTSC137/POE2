@@ -1,0 +1,194 @@
+Path of Exile 2
+Guides
+Monk Guide - Overview, Skills, and Ascendancies
+PoE 2 
+Monk Guide - Overview, Skills, and Ascendancies
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+26
+0
+Monk Overview
+
+The Monk is Path of Exile 2's martial artist, dashing in with a quarterstaff or bare fists and darting out before enemies can respond. He has been playable since early access launched in December 2024, and with the Martial Artist added in 0.5.0 he now has all three of his planned ascendancies. In the 1.0 Full Release (December 2026) all three ascendancies received changes, and the Acolyte of Chayula gained three new passives.
+
+Monk Attributes and Passive Tree Starting Position
+
+The Monk is a Dexterity/Intelligence hybrid, starting with 7 Strength, 11 Dexterity and 11 Intelligence. He starts in the upper right of the passive tree, between the Dexterity and Intelligence zones. Nearby clusters mix evasion, energy shield, attack speed, elemental damage and quarterstaves. In 1.0 the Monk shares this section with the new Shadow class, which added 166 Shadow-themed passives and the Embrace the Night keystone (no Spirit, but damage is reserved from Nightguard first) north-east of the start. Almost all increased Critical Hit Chance was removed from the tree, so crit now comes mainly from gear and skills.
+
+Monk Signature Weapons and Skills
+
+Quarterstaves and unarmed attacks. Signature skills include 
+Tempest Flurry
+, 
+Ice Strike
+, 
+Falling Thunder
+, 
+Killing Palm
+, 
+Tempest Bell
+, 
+Whirling Assault
+, 
+Staggering Palm
+ and 
+Flicker Strike
+. Gem tiers are unchanged in 1.0.
+
+Monk Playstyle
+
+Fast, flashy and combo-driven. Quarterstaff skills cover lightning, ice and wind, and many build or spend Power Charges. You weave strikes, dashes and bells into chains rather than holding one button. In 1.0 most maximum charge nodes were removed from the tree; notables that gave +2 maximum charges now give +1.
+
+Monk Strengths
+Very high mobility and attack speed.
+Evasion plus energy shield gives a strong hybrid defence.
+Huge combo damage ceiling.
+Monk Weaknesses
+Melee range with low life is risky against bosses.
+Combo-heavy play has a steep learning curve.
+Hybrid defences take careful gearing to balance.
+Best Monk Builds
+
+Popular archetypes are elemental strike builds, power charge spenders, bell combo builds and unarmed clone builds.
+
+Monk Skill Gems
+Tier 1
+Falling Thunder
+
+
+Killing Palm
+
+
+Glacial Cascade
+
+
+Frozen Locus
+
+
+Tier 3
+Wind Blast
+
+
+Staggering Palm
+
+
+Tempest Bell
+
+
+Tier 5
+Ice Strike
+
+
+Tempest Flurry
+
+
+Vaulting Impact
+
+
+Tier 7
+Wave of Frost
+
+
+Siphoning Strike
+
+
+Freezing Mark
+
+
+Storm Wave
+
+
+Tier 9
+Charged Staff
+
+
+Mantra of Destruction
+
+
+Hand of Chayula
+
+
+Tier 11
+Whirling Assault
+
+
+Shattering Palm
+
+
+Tier 13
+Flicker Strike
+
+
+Gathering Storm
+
+
+Spirit Gems
+Tier 4
+Herald of Ice
+
+
+Herald of Thunder
+
+
+Ghost Dance
+
+
+Tier 8
+Barrier Invocation
+
+
+Lingering Illusion
+
+
+Elemental Invocation
+
+
+Tier 14
+Cast on Dodge
+
+
+Charge Regulation
+
+
+Reaper's Invocation
+
+
+
+These tiers match the 1.0 gemcutting list. The only notable 1.0 change to these gems' tags is that Mantra of Destruction is now considered a Spell.
+
+Monk Ascendancy Classes
+
+The Monk has three ascendancies: the Invoker, who channels elemental force; the Acolyte of Chayula, who wields void Darkness; and the Martial Artist, who fights with clones and spectral bells. You choose one after completing your first Ascendancy Trial.
+
+Invoker
+
+
+
+
+Go to Ascendancy Page
+
+The Invoker specialises in harnessing the power of the Elements, and empowering his Spirit to gain more buffs. If he is able to inflict Ailments reliably, he can transform into an Unbound Avatar, dealing devastating damage for a short period. In 1.0, Unbound Avatar grants 50% more Elemental Damage and makes all damage contribute to elemental ailments, and Elemental Expression is now an Attack. The Invoker can also Meditate, recharging his Energy Shield to Overflow the maximum pool.
+
+Acolyte of Chayula
+
+
+
+
+Go to Ascendancy Page
+
+The Acolyte draws on Chayula's void, scaling Chaos damage and Chaos defences. In 1.0 the Spirit-for-Darkness trade is no longer part of the ascendancy; the similar Embrace the Night keystone on the main passive tree uses Nightguard instead.
+
+The Acolyte of Chayula is also able to enhance his damage and defences by collecting Remnants, or learn to recover his resources through dealing Chaos Damage. In 1.0 he can also fight alongside a Keeper of the Flame companion that uses his Quarterstaff attacks, and use Herald of Chayula to inflict Decay and detonate Chaos explosions.
+
+The Martial Artist
+
+
+
+
+Go to Ascendancy Page
+
+The Martial Artist is a master of illusions who is able to harness the power of the Runes socketed into his flesh to empower his abilities. He is also able to summon phantom Bells that resonate as he attacks and transform his equipped Gloves into a much more powerful version.

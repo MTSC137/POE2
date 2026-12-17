@@ -1,0 +1,164 @@
+Path of Exile 2
+Guides
+Ranger Guide - Overview, Skills, and Ascendancies
+PoE 2 
+Ranger Guide - Overview, Skills, and Ascendancies
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+12
+0
+Ranger Overview
+
+The Ranger is Path of Exile 2's archer, raining arrows while staying constantly on the move. She has been playable since early access launched in December 2024 and remains a core class in the 1.0 full release, with her Deadeye ascendancy among the most-played throughout early access.
+
+Ranger Attributes and Passive Tree Starting Position
+
+The Ranger is a pure Dexterity class, starting with 7 Strength, 15 Dexterity and 7 Intelligence. She starts in the lower right of the passive tree in the Dexterity zone, sharing the region with the Huntress but with her own starting nodes. Nearby clusters favour projectile damage, evasion, attack speed, movement speed and bows. In 1.0, the area gained the new Arcane Archery keystone east of the start, which lets you equip a Wand while wielding a Bow (with 50% reduced bonuses from the Wand), plus 31 new Huntress-themed and 35 new Flask passives shared with the Huntress.
+
+Ranger Signature Weapons and Skills
+
+Bows, usually paired with a quiver. Signature skills include 
+Lightning Arrow
+, 
+Lightning Rod
+, 
+Ice Shot
+, 
+Snipe
+, 
+Gas Arrow
+, and 
+Poisonburst Arrow
+.
+
+Ranger Playstyle
+
+Fast, mobile kiting. She can shoot while moving, and many bow skills include built-in leaps or repositioning. Lightning arrows chain through packs, cold arrows slow and freeze, and poison skills leave gas clouds and toxic plants behind.
+
+Ranger Strengths
+Excellent clear speed and safe ranged damage.
+High mobility and evasion make dodging boss mechanics easier.
+Deadeye is consistently strong and popular across patches.
+Ranger Weaknesses
+Low life and armour; one-shots are a real risk.
+Damage scales heavily with the bow, so gear gating is strong.
+Evasion is luck-based against big hits.
+Best Ranger Builds
+
+Popular archetypes are Elemental Bow Builds, such as 
+Lightning Arrow
+ or 
+Ice Shot
+, and poison or flask-based builds. Note that 1.0 fixed Ice Shot's shards at 7 projectiles, so they can no longer be increased, while poison bows got big buffs: 
+Gas Arrow
+ deals far more damage and applies Necrotic Poison, and base Poison duration is now longer.
+
+Ranger Ascendancy Classes
+
+The Ranger currently has two ascendancies: the Deadeye, a projectile and speed specialist, and the Pathfinder, who weaponises flasks and poison. You choose one after completing your first Ascendancy Trial.
+
+Deadeye
+
+
+
+
+Go to Ascendancy Page
+
+The Deadeye is your classic Bow & Arrow character, shooting a variety of Arrow Skills to deal damage. The Deadeye also has access to Tailwind, a buff that makes your character much faster.
+
+Pathfinder
+
+
+
+
+Go to Ascendancy Page
+
+The Pathfinder can also use a Bow and Arrow, but she has access to an exclusive assortment of Damage Skills known as Concoctions, such as 
+Acidic Concoction
+.
+
+The Pathfinder also has a very unique passive that gives you extra Passive Points on your regular Skill Tree, and even lets you path from a different Class starting location.
+
+Ranger Skill Gems
+Tier 1
+Lightning Arrow
+ 
+Escape Shot
+ 
+Lightning Rod
+ 
+Poisonburst Arrow
+ 
+Tier 3
+Snipe
+ 
+Vine Arrow
+ 
+Stormcaller Arrow
+ 
+Freezing Salvo
+ 
+Tier 5
+Ice Shot
+ 
+Toxic Growth
+ 
+Barrage
+ 
+Electrocuting Arrow
+ 
+Tier 7
+Voltaic Mark
+ 
+Sniper's Mark
+ 
+Freezing Mark
+ 
+Gas Arrow
+ 
+Tier 9
+Detonating Arrow
+
+
+Ice-Tipped Arrows
+ 
+Rain of Arrows
+ 
+Tier 11
+Shockchain Arrow
+ 
+Tornado Shot
+ 
+Tier 13
+Spiral Volley
+ 
+Magnetic Salvo
+ 
+Toxic Domain
+ 
+Spirit Gems
+Tier 4
+Herald of Thunder
+ 
+Plague Bearer
+ 
+Wind Dancer
+ 
+Alchemist's Boon
+ 
+Tier 8
+Projected Mirage
+ 
+Combat Frenzy
+ 
+Herald of Plague
+ 
+Tier 14
+Rhoa Mount
+ 
+
+1.0 gem changes: Ice Shot moved to Tier 5 and Ice-Tipped Arrows to Tier 9, Alchemist's Boon is now a Tier 4 Spirit Gem (previously Tier 14), and Mirage Archer was renamed to Projected Mirage.

@@ -1,0 +1,191 @@
+Path of Exile 2
+Guides
+Invoker Ascendancy Class Guide: Tree & Passives
+PoE 2 
+Invoker Ascendancy Class Guide: Tree & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+11
+Invoker Overview
+
+The Invoker is a Monk ascendancy that channels inner strength into waves of elemental force. It has been in the game since early access launched in December 2024 and is one of the most flexible ascendancies available. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Monk.
+
+Invoker Attributes and Passive Tree Starting Position
+
+As a Monk ascendancy, the Invoker is a Dexterity/Intelligence hybrid starting with 7 Strength, 11 Dexterity and 11 Intelligence. It starts in the upper right of the passive tree, between the Dexterity and Intelligence zones, near evasion, energy shield and elemental clusters. In 1.0 this section is shared with the new Shadow class, and almost all increased Critical Hit Chance was removed from the tree.
+
+Invoker Signature Weapons and Skills
+
+Quarterstaves and unarmed attacks, with spells as an option. Signature skills include 
+Tempest Flurry
+, 
+Ice Strike
+, 
+Falling Thunder
+ and elemental meta skills.
+
+Invoker Playstyle and Vibe
+
+A serene elemental channeler. You strike with lightning and ice, ignore enemy resistances on crits and fuel triggered skills with Energy.
+
+Invoker Ascendancy Mechanics and Key Notables
+
+Invoker notables grant Spirit from energy shield and evasion gear, mitigate physical damage, add Energy for meta skills, and let critical strikes ignore enemy elemental resistances.
+
+Invoker Strengths
+Strong and flexible.
+Easy damage scaling.
+Works for both attacks and spells, though Elemental Expression is now an Attack in 1.0, so it suits attack builds best.
+Invoker Weaknesses
+Fewer unique mechanics than the Martial Artist.
+Relies on Critical Hit investment, which is harder in 1.0 now that almost all crit chance has been removed from the passive tree.
+Best Invoker Builds
+
+Popular builds are Tempest Flurry, Ice Strike, Falling Thunder and elemental meta-skill builds. The 1.0 buffs to I am the Blizzard..., I am the Thunder... and Unbound Avatar make elemental ailment builds stronger.
+
+Invoker Tree
+
+
+
+
+1.0 Updates
+The 
+I am the Blizzard...
+ Ascendancy Passive Skill now grants 15% of Damage as Extra Cold Damage (previously 10%).
+The 
+I am the Thunder...
+ Ascendancy Passive Skill now grants 15% of Damage as Extra Lightning Damage (previously 10%).
+The 
+Unbound Avatar
+ Skill granted by the 
+...and I Shall Rage
+ Ascendancy Passive Skill now grants 50% more Elemental Damage while Unbound (previously 40%) and causes all damage dealt to contribute to Shock, Ignite, Chill and Freeze. It no longer grants more chance or buildup for elemental ailments.
+The 
+...and Protect me from Harm
+ Ascendancy Passive Skill now grants 25% less Evasion Rating (previously 35%).
+The 
+Elemental Expression
+ Skill granted by the 
+...and Scatter Them to the Winds
+ Ascendancy Passive Skill is now an attack. The Fiery Explosion converts 100% of Physical damage to Fire damage and deals 95–296% base damage at levels 1-20. The Arcing Bolt converts 100% of Physical damage to Lightning damage and deals 85–265% base damage at levels 1-20. The Icy Wave converts 100% of Physical damage to Cold damage and deals 75–234% base damage at levels 1-20.
+Invoker Passives
+1. Lead me through Grace...
+
+Lead me through Grace...
+
+
+
+Cannot gain Spirit from Equipment
++1 to Spirit for every 20 Evasion Rating on Equipped Body Armour
++1 to Spirit for every 8 Item Energy Shield on Equipped Body Armour
+
+2. ...and Protect me from Harm
+
+...and Protect me from Harm
+
+
+
+25% less Evasion Rating
+Physical Damage Reduction from Armour is based on your combined Armour and Evasion Rating
+
+3. Faith is a Choice
+
+Faith is a Choice
+
+
+
+Grants Skill: 
+Meditate
+
+
+
+4. I am the Blizzard...
+
+I am the Blizzard...
+
+
+
+Gain 15% of Damage as Extra Cold Damage
+On Freezing Enemies create Chilled Ground
+
+5. I am the Thunder...
+
+I am the Thunder...
+
+
+
+Gain 15% of Damage as Extra Lightning Damage
+25% Chance on Shocking Enemies to create Shocked Ground
+
+6. ...and I Shall Rage
+
+...and I Shall Rage
+
+
+
+Grants Skill: 
+Unbound Avatar
+
+
+
+In 1.0 Unbound Avatar grants 50% more Elemental Damage while Unbound (previously 40%), and all damage you deal contributes to Shock, Ignite, Chill and Freeze. It no longer grants extra elemental ailment chance or buildup.
+
+7. The Soul Springs Eternal
+
+The Soul Springs Eternal
+
+
+
+Meta Skills gain 35% more Energy
+Meta Skills have 50% increased Reservation Efficiency
+
+8. Sunder my Enemies...
+
+Sunder my Enemies...
+
+
+
+Critical Hits ignore non-negative Enemy Monster Elemental Resistances
+
+9. ...and Scatter them to the Winds
+
+...and Scatter Them to the Winds
+
+
+
+Grants Skill: 
+Elemental Expression
+
+Trigger Elemental Expression on Melee Critical Hit
+
+In 1.0 Elemental Expression is an Attack. Each part converts 100% of Physical damage to its element: Fiery Explosion deals 95-296%, Arcing Bolt 85-265% and Icy Wave 75-234% base damage at levels 1-20.
+
+Explore our Invoker Builds!
+
+Go to Invoker Builds
+Table of Contents
+1. Invoker Overview
+Invoker Attributes and Passive Tree Starting Position
+Invoker Signature Weapons and Skills
+Invoker Playstyle and Vibe
+Invoker Ascendancy Mechanics and Key Notables
+Invoker Strengths
+Invoker Weaknesses
+Best Invoker Builds
+2. Invoker Tree
+3. 1.0 Updates
+4. Invoker Passives
+1. Lead me through Grace...
+2. ...and Protect me from Harm
+3. Faith is a Choice
+4. I am the Blizzard...
+5. I am the Thunder...
+6. ...and I Shall Rage
+7. The Soul Springs Eternal
+8. Sunder my Enemies...
+9. ...and Scatter them to the Winds
+Back to top

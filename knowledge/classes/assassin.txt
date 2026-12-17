@@ -1,0 +1,200 @@
+Path of Exile 2
+Guides
+Assassin - Shadow Ascendancy Class Overview, Tree, & Passives
+PoE 2 
+Assassin - Shadow Ascendancy Class Overview, Tree, & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+0
+Assassin Overview
+
+The Assassin is an Ascendancy Class for the Shadow Class, a DEX / INT hybrid class that starts on the upper right of the Passive Tree, similar to the Monk.
+
+The Focus of the Assassin is of enhancing Stealth and building up Killstreaks to improve his power. Additionally, the Assassin can enhance his Poisons, use special new Mark Skills and equip Prospero's Coins dropped by Unique Bosses.
+
+Assassin Tree
+
+
+
+
+
+
+
+Assassin Passives
+1. Reaper's Touch
+
+You can have up to 100 Reaper's Touch.
+
+You lose 1 Reaper's Touch if able when Hitting a Normal or Magic target to give that Hit Culling Strike and infinite Culling Strike threshold.
+
+All Reaper's Touch is lost if you go 10 seconds without gaining any.
+
+Reaper's Touch (Passive)
+Gain 1 Reaper's Touch per Power of slain Rare or Unique Enemies
+15% more Damage against Rare and Unique enemies
+2. Soul Collector
+
+Requires Reaper's Touch to Allocate
+
+Gain 1 Killstreak per Power of slain enemies
+
+Killstreak
+
+Killstreak causes you to become stronger the more monsters you kill within an area, unlocking bonuses at the milestones below.
+
+Milestone rewards are permanent within each area. If you go 8 seconds without killing an enemy, your Killstreak resets to the highest milestone you've achieved.
+
+Milestones:
+
+Kills
+
+	
+
+Reward
+
+
+
+
+25
+
+	
+
+15% More Evasion and Energy Shield
+
+
+
+
+60
+
+	
+
+Gain 20 Reaper's Touch (once per area)
+
+
+
+
+100
+
+	
+
+Gain 5 life on Opening Blow
+
+
+
+
+150
+
+	
+
+Enemies in your Presence are Haunted
+
+
+
+
+250
+
+	
+
+8% increased Skill Speed
+
+
+
+
+400
+
+	
+
+Intimidate enemies in your Presence on kill
+
+
+
+
+600
+
+	
+
+Gain 5% increased Critical Hit chance per second up to 40%, resetting when you Critically Hit
+
+
+
+
+800
+
+	
+
+50% increased Opening Blow Threshold
+
+
+
+
+1000
+
+	
+
+Culling Strike against Unique Enemies, with 100% increased Culling Strike Threshold
+
+3. Lethal Venom
+Poisons you inflict deal Damage 30% faster
+Cannot inflict non-Necrotic Poison on targets already inflicted with non-Necrotic Poison
+Non-Necrotic Poison you inflict has 50% chance to be re-inflicted as Necrotic Poison after expiring, with an unscalable duration of 16 seconds
+Necrotic Poison
+
+Necrotic Poison behaves identically to regular Poison, except that Necrotic Poison does not count towards the maximum number of Poisons that can affect a target.
+
+This means that any number of Necrotic Poisons can affect a target at the same time, in addition to regular Poisons. Necrotic Poison also cannot be Spread.
+
+A target can only be affected by a single Necrotic Poison from gas clouds at a time.
+
+4. Into the Shadows
+
+Select One:
+
+4.1 Elusive Shade (Multichoice Passive)
+Grants Skill: Into The Shadows
+Deflect all Hits while in Stealth
+4.2 Veil of Night (Multichoice Passive)
+Grants Skill: Into The Shadows
+Deflected Hits do not break Stealth
+
+
+
+
+5. Prospero's Blade
+Unlocks: Soul Contracts
+Unique Bosses drop Prospero's Coins when slain
+You can equip up to 2 Prospero's Coins
+6. First Blood
+
+Grants Skill: Bloodstalker
+
+
+
+
+7. Marked for Death
+
+Grants Skill: Assassin's Mark
+
+
+
+
+8. Dark Fortune
+
+Requires Bloodstalker or Veil of Night/Elusive Shade
+
+Regenerate 3 Darkness per second
+Darkness Remnants you create also grant 5 Shadowcloak
+Darkness
+
+Ambushing Attacks expend all of your Darkness to deal 2% more damage per Darkness expended. By default you have 30 maximum Darkness, and Darkness only decays if you do not gain any for a long time.
+
+Darkness and Rage fight for control of your emotions. Gaining Darkness while you have Rage will cause you to lose Rage if there isn't space for both, and vice versa
+
+Shadowcloak
+
+Shadowcloak is a stacking Buff with infinite duration.
+
+Each stack of Shadowcloak causes you to take -1 Pre-mitigation Physical Damage from Hits. You lose stacks equal to the amount of damage that was Mitigated.

@@ -1,0 +1,202 @@
+Path of Exile 2
+Guides
+Spirit Walker Ascendancy Class Guide: Tree & Passives
+PoE 2 
+Spirit Walker Ascendancy Class Guide: Tree & Passives
+Classes
+By
+Lolcohol
+Follow
+LIVE
+Updated on
+Dec 11, 2026
+26
+1
+Spirit Walker Overview
+
+The Spirit Walker is the Huntress's third ascendancy, calling on three Azmeri animal spirits and taming powerful beasts as companions. It arrived in patch 0.5.0 (Return of the Ancients, May 2026). You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Huntress.
+
+Spirit Walker Attributes and Passive Tree Starting Position
+
+As a Huntress ascendancy, the Spirit Walker is a pure Dexterity class starting with 7 Strength, 15 Dexterity and 7 Intelligence. It starts in the lower right of the passive tree in the Dexterity zone, near evasion, projectile, spear and companion clusters.
+
+Spirit Walker Signature Weapons and Skills
+
+Spears, often with a buckler or targe. Signature skills include 
+Lightning Spear
+, 
+Twister
+, 
+Tame Beast
+ and the ascendancy's spirit skills such as 
+Wild Protector
+.
+
+Spirit Walker Playstyle
+
+A totemic beast-caller. Stags stampede through packs, owls empower your throws and a spirit bear fights by your side, alongside a tamed beast of your choosing.
+
+Spirit Walker Ascendancy Mechanics and Key Notables
+
+The Stag (Vivid Stampede) makes stag spirits leap at enemies, the Owl (Primal Bounty) empowers projectile skills like Lightning Spear and Twister (in 1.0 with 20-25% increased Projectile Speed plus 5-8% of Damage as Extra Cold), and the Bear (Wild Protector) summons a spirit companion that maims, leeches and intimidates without using your companion slot. The Natural Order lets Tame Beast control bosses, and Idolatry boosts minion builds.
+
+Spirit Walker Strengths
+Very flexible: specialise in one spirit or mix all three.
+Can tame boss monsters as companions.
+Strong at both clear and bossing.
+Spirit Walker Weaknesses
+Companion builds provide numerous options, but often only a few viable options.
+Complex node choices.
+Companions take 15 seconds to revive in 1.0 (previously 7.5), so losing your tamed beast hurts more.
+Best Spirit Walker Builds
+
+Popular builds are Owl-boosted Lightning Spear and Twister, Stag stampede melee, and tamed-boss companion builds. 1.0 reworked Tamed Beast damage: beasts now deal much less damage with spells and gain much less from flat added damage at high gem levels, but high-power attack beasts gain far more from flat added Attack damage, so pick a strong attacking beast. 1.0 also added two new Unique beasts to tame, The Vermin Lord and Siro, the Tortured Beast.
+
+Spirit Walker Tree
+
+
+
+
+1.0 Updates
+A number of Unique Beasts that can be Tamed after allocating 
+The Natural Order
+ Ascendancy Passive Skill have been updated:
+The Tamed Ashar, the Sand Mother now deals added Chaos Damage instead of inflicting Impale.
+The Tamed Akthi, the Final Sting now deals added Chaos Damage instead of inflicting Impale.
+The Tamed Chetza, the Feathered Plague now deals more Physical Damage instead of inflicting Corrupted Blood.
+The Tamed Karash, The Dune Dweller now deals added Chaos Damage instead of inflicting Impale.
+The Tamed Scourge of the Skies now deals more Physical Damage instead of inflicting Corrupted Blood.
+Added two new Unique Tamed Beast companions that can be Tamed after allocating The Natural Order Ascendancy Passive Skill: The Vermin Lord, and Siro, the Tortured Beast.
+The 
+Primal Bounty
+ Skill (granted by the Ascendancy Passive Skill of the same name) now grants Empowered Skills 20% - 25% increased Projectile Speed at Gem levels 1-20 (previously 30% - 68%). It now additionally grants Empowered Skills 5% - 8% of Damage as Extra Cold Damage at Gem levels 1-20. Quality now grants 20% increased Projectile Speed at 20% quality (previously 30%).
+Primal Bounty now interacts more favourably with the Olroth's Conviction Lineage Support when the 
+Mhacha's Gift
+ passive skill is allocated. It now tracks the number of skill empowerments remaining separately for each owl feather you spend, rather than always removing the buff after three empowerments.
+The Spirit Walker had mixed up two aspects of the Goddess, but the Spirit set her straight. Updated the names on two Spirit Walker Ascendancy Passive Skills to 
+The Catha's Guidance
+ and 
+The Mórrigan's Balance
+, to reflect this new wisdom.
+Spirit Walker Passives
+1. Idolatry
+
+Idolatry
+
+
+
+2% increased Reservation Efficiency of Skills per Idol in your Equipment
+Companions deal 10% increased damage per Idol in your Equipment
+-4% to all Elemental Resistances per non-Idol Augment in your Equipment
+
+2. The Natural Order
+
+The Natural Order
+
+
+
+Tame Beast can capture Unique Beasts
+Can have up to one Unique Tamed Beast summoned
+Unique Tamed Beasts are Possessed by random Azmeri Spirits, changing every 20 seconds
+Unique Tamed Beasts have 30% increased movement speed
+
+1.0 added two new Unique beasts you can tame, The Vermin Lord and Siro, the Tortured Beast. Ashar the Sand Mother, Akthi the Final Sting and Karash the Dune Dweller now deal added Chaos damage instead of inflicting Impale, and Chetza the Feathered Plague and Scourge of the Skies now deal more Physical damage instead of inflicting Corrupted Blood.
+
+3a. Vivid Stampede
+
+Vivid Stampede
+
+
+
+Grants Skill 
+Vivid Stampede
+
+
+
+Gain a Vivid Wisp for every 10 metres you move, up to a maximum of 3
+Expend all Vivid Wisps to trigger Vivid Stampede when you Attack
+
+3b. The Catha's Guidance
+
+The Catha's Guidance
+
+
+
+Gain a Vivid Wisp when Vivid Stampede ends
+Stags deal 20% more damage per leap
+Stags have 20% more Shock Magnitude per leap
+
+Renamed in 1.0 (previously The Mórrigan's Guidance). The effect is unchanged.
+
+4a. Primal Bounty
+
+Primal Bounty
+
+
+
+Grants Skill: 
+Primal Bounty
+
+
+
+Gain a Primal Owl Feather every 4 seconds, up to a maximum of 3
+Expend an Owl Feather when you Dodge to trigger Primal Bounty
+
+In 1.0, Primal Bounty grants Empowered Skills 20-25% increased Projectile Speed (previously 30-68%) and now also 5-8% of Damage as Extra Cold Damage.
+
+4b. The Mhacha's Gift
+
+The Mhacha's Gift
+
+
+
+Dodging can expend up to 3 Owl Feathers, granting Primal Bounty 100% more Empowerment effect per additional Feather expended
+Gain Owl Feathers 50% faster
+
+In 1.0 this node works much better with the Olroth's Conviction Lineage Support, because Primal Bounty now tracks the remaining empowerments separately for each Owl Feather you spend instead of always removing the buff after three empowerments.
+
+5a. Wild Protector
+
+Wild Protector
+
+
+
+Grants Skill: 
+Wild Protector
+
+
+
+Summons a spirit bear that maims, leeches and intimidates enemies, and does not take up one of your companion slots.
+
+5b. The Mórrigan's Balance
+
+The Mórrigan's Balance
+
+
+
+Companions gain added Attack damage equal to 60% of your main hand Weapon's damage
+
+Renamed in 1.0 (previously The Catha's Balance). The effect is unchanged.
+
+7. Sacred Unity (free to allocate, hidden by default)
+
+Sacred Unity
+
+
+
+Requires 
+Vivid Stampede
+, 
+Primal Bounty
+ and 
+Wild Protector
+ to be allocated
+
+Bear Spirit gains Embrace of the Wild
+Central Projectile of Owl Feather-Empowered Skills leaves a trail of Soaring Ground
+Vivid Stags leap towards enemies
+Soaring Ground
+
+Soaring Ground grants 30% increased Evasion Rating, 40% increased damage while on Full Life, and Onslaught to you or Allies standing on it. These effects Linger for 1 second.
+
+Soaring Ground has a 6 second base duration unless otherwise specified.

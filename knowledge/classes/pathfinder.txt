@@ -1,0 +1,174 @@
+Path of Exile 2
+Guides
+Pathfinder Ascendancy Class: Tree & Passives
+PoE 2 
+Pathfinder Ascendancy Class: Tree & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+7
+0
+Pathfinder Overview
+
+The Pathfinder is the Ranger ascendancy that turns flasks into weapons and specialises in poison. It has been in the game since early access launched in December 2024. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Ranger.
+
+Pathfinder Attributes and Passive Tree Starting Position
+
+As a Ranger ascendancy, the Pathfinder is a pure Dexterity class starting with 7 Strength, 15 Dexterity and 7 Intelligence. It starts in the lower right of the passive tree in the Dexterity zone, near projectile, evasion, poison, flask and movement speed clusters.
+
+Pathfinder Signature Weapons and Skills
+
+Bows, plus thrown Concoctions fuelled by flask charges. Signature skills include 
+Acidic Concoction
+, 
+Explosive Concoction
+, and 
+Poisonburst Arrow
+.
+
+Pathfinder Playstyle
+
+A wilderness alchemist. You hurl potions, spread poison through packs and keep running while you fight.
+
+Pathfinder Ascendancy Mechanics and Key Notables
+
+The Pathfinder throws five types of Concoctions that each deal damage and inflict an ailment. Notables double the number of Poisons a target can have, reduce the movement penalty from using skills while moving, and make your speed unaffected by Slows. In 1.0, base Poison duration went up to 4 seconds (so Overwhelming Toxicity's 50% less duration now leaves 2 seconds), and Acidic Concoction now turns poisons into Necrotic Poison, which does not count towards the Poison limit.
+
+Pathfinder Strengths
+Strong poison and ailment builds.
+Excellent flask sustain.
+Very mobile.
+Pathfinder Weaknesses
+Less offensive than the Deadeye.
+Flask management adds complexity.
+Best Pathfinder Builds
+
+Popular builds are 
+Acidic Concoction
+, 
+Explosive Concoction
+, 
+Poisonburst Arrow
+ and 
+Gas Arrow
+. All four got stronger in 1.0: Explosive Concoction and Gas Arrow received big damage buffs, Acidic Concoction was reworked around Necrotic Poison, and Poisonburst Arrow's poison now lasts 4 seconds.
+
+Pathfinder Ascendancy Skill Tree
+
+
+
+
+1.0 Updates
+The 
+Running Assault
+ Ascendancy Passive Skill now grants 40% less Movement Speed Penalty from using Skills while moving (previously 30%).
+The 
+Sustainable Practices
+ Ascendancy Passive Skill now grants 60% of Evasion Rating also grants Elemental Damage reduction (previously 50%).
+Acidic Concoction
+: No longer Consumes poison to create an acidic burst. Instead, hitting a poisoned enemy transforms all poison on it into necrotic poison and refreshes its duration. Now creates a Gas Cloud if at least one poisoned enemy is hit. The gas cloud deals 20% more damage and has 30% more area of effect per poison removed from the target with the most poisons.
+Shattering Concoction
+: Now has 90-281% Added Attack Damage effectiveness (previously 70-185%). Now has 12% Critical Hit Chance (previously 11%). Now grants 20% increased Freeze Duration. Quality now grants 30% increased Exposure Effect (previously 20% increased Freeze Duration).
+Fulminating Concoction
+: Now has 90-281% Added Attack Damage effectiveness (previously 70-185%). Now has 9% Critical Hit Chance (previously 8%). Quality now grants 30% more Magnitude of Shock inflicted (previously 40% more chance to Shock).
+Explosive Concoction
+: Now deals 17 to 25 Fire Damage at Gem level 1 (previously 14-21), scaling up to 461 to 691 damage at Gem level 20 (previously 384 to 576). Now has 100-408% Added Attack Damage effectiveness (previously 70-185%). Explosion Radius is now 2 metres (previously 1.8 metres). Mini Flasks now have 80-327% Added Attack Damage Effectiveness (previously 50-145%) and an Explosion Radius of 1.4 metres (previously 1.2 metres).
+Bleeding Concoction
+: Now has 70-218% Added Attack Damage effectiveness (previously 70-185%).
+Pathfinder Passives
+1. Relentless Pursuit
+
+Relentless Pursuit
+
+
+
+Your speed is unaffected by Slows.
+
+2. Running Assault
+
+Running Assault
+
+
+
+40% less Movement Speed Penalty from using Skills while moving
+Cannot be Heavy Stunned while Sprinting 
+3. Overwhelming Toxicity
+
+Overwhelming Toxicity
+
+
+
+Double the number of Poisons that targets can be affected by at the same time. 
+50% less Poison Duration.
+
+Base Poison duration is 4 seconds as of 1.0 (previously 2), so the 50% less duration from this node now leaves 2 seconds. Necrotic Poison (for example from 
+Acidic Concoction
+) does not count towards the Poison limit.
+
+4. Brew Concoction
+
+Pick 1
+
+Grants Skill: 
+Acidic Concoction
+
+Grants Skill: 
+Fulminating Concoction
+
+Grants Skill: 
+Shattering Concoction
+
+Grants Skill: 
+Explosive Concoction
+
+Grants Skill: 
+Bleeding Concoction
+
+
+
+All five Concoctions were changed in 1.0. 
+Acidic Concoction
+ no longer consumes poison for an acidic burst. Instead it turns all poison on the enemy into Necrotic Poison and creates a Gas Cloud that grows stronger with the number of poisons removed. 
+Explosive Concoction
+ got the biggest buff, and the other three gained more damage effectiveness. See 1.0 Updates above for exact values.
+
+5. Enduring Elixirs
+
+Enduring Elixirs
+
+
+
+Life Flask Effects are not removed when Unreserved Life is Filled
+Life Flask Effects do not Queue.
+6. Path Seeker
+
+Path Seeker
+
+
+
+Multi-choice Passive
+
+Path of the Warrior: Can allocate Passives from the Warrior's starting point
+Path of the Sorceress: Can allocate Passives from the Sorceress's starting point
+
+Each choice also Grants 4 Passive Skill Points
+
+7. Traveller's Wisdom
+
+Traveller's Wisdom
+
+
+
+Attribute Passive Skills can instead grant 5% increased Damage
+Attribute Passive Skills can instead grant 5% increased Armour, Evasion and Energy Shield
+Attribute Passive Skills can instead grant 5% increased Cost Efficiency
+8. Sustainable Practices
+
+Sustainable Practices
+
+
+
+60% of Evasion Rating also grants Elemental Damage Reduction.

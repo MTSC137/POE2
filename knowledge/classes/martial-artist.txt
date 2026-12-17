@@ -1,0 +1,190 @@
+Path of Exile 2
+Guides
+Martial Artist Ascendancy Class Guide: Tree & Passives
+PoE 2 
+Martial Artist Ascendancy Class Guide: Tree & Passives
+Classes
+By
+Lolcohol
+Follow
+LIVE
+Updated on
+Dec 11, 2026
+36
+1
+Martial Artist Overview
+
+The Martial Artist is the Monk's third ascendancy, a master of three Hollow techniques who fights with clones and spectral bells. It arrived in patch 0.5.0 (May 2026), and the 1.0 Full Release toned down Hollow Form and Fists of Stone. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Monk.
+
+Martial Artist Attributes and Passive Tree Starting Position
+
+As a Monk ascendancy, the Martial Artist is a Dexterity/Intelligence hybrid starting with 7 Strength, 11 Dexterity and 11 Intelligence. It starts in the upper right of the passive tree, between the Dexterity and Intelligence zones, near evasion, attack speed and unarmed clusters. In 1.0 this section is shared with the new Shadow class, and almost all increased Critical Hit Chance was removed from the tree.
+
+Martial Artist Signature Weapons and Skills
+
+Quarterstaves and unarmed attacks. Signature skills include 
+Hollow Form
+, 
+Tempest Bell
+, 
+Whirling Assault
+, 
+Staggering Palm
+ and 
+Flicker Strike
+.
+
+Martial Artist Playstyle
+
+A kung fu master with an army of astral echoes. You set up bells and clones, then unleash combos that explode across the screen.
+
+Martial Artist Ascendancy Mechanics and Key Notables
+
+Hollow Form
+ channels astral clones that copy a socketed melee attack, and spending Power Charges creates more clones (in 1.0 you cannot gain Power Charges while using Hollow Form). 
+Hollow Focus
+ spawns bells that explode when struck and grant Power Charges, and Hollow Resonance rings a bell on your back when you crit. Notables such as Runic Meridians, Way of the Stonefist and Way of the Mountain let you socket runes in your body and boost unarmed play.
+
+Martial Artist Strengths
+One of the highest melee damage ceilings in the game.
+Clones and bells clear huge areas.
+Hollow Focus bells generate Power Charges to fuel Hollow Form.
+Martial Artist Weaknesses
+Demands timing and setup.
+Hollow Form can't gain Power Charges while channelling, and Fists of Stone bonuses were reduced in 1.0.
+Best Martial Artist Builds
+
+Popular builds are Tempest Bell and Whirling Assault combo builds, unarmed palm clone builds and Flicker Strike builds. With crit chance largely removed from the tree in 1.0, Flicker Strike crit builds rely more on gear for their crit.
+
+Martial Artist Tree
+
+
+
+
+1.0 Updates
+The 
+Hollow Form
+ Skill granted by the 
+Hollow Form Technique
+ Ascendancy Skill now has You cannot gain Power Charges while using this Skill.
+The Fist of Stone Gloves Modifiers from the 
+Way of the Stonefist
+ Ascendancy Passive Skill have been adjusted:
+The Base Critical Hit Chance Modifier now grants up to +2% to Critical Hit Chance (previously +3%).
+The Area of Effect for Attacks Modifier now grants up to 22% increased Area of Effect for Attacks (previously 32%).
+The faster start of Energy Shield Recharge Modifier now grants up to 33% faster start of Energy Shield Recharge (previously 55%).
+The Fists of Stone version of Maligaro's Virtuosity now grants Critical Hit Chance for Attacks is 25-30% (previously 25-40%).
+Explicit and Implicit Modifiers that were per 1 Player level are now Per 2 Player Levels, for example +1 to Maximum Energy Shield Per 2 Player Levels.
+Aldur's Legacy Runes are now Socket-Bound. Because of this change, Legacy Runes can no longer be socketed in the Martial Artist 
+Runic Meridians
+ Tattoos. Martial Artists can enter the /reclaimsocketboundtattooedrunes chat command to reclaim Legacy Runes that have been Tattooed.
+Martial Artist Passives
+1. Hollow Form Technique
+
+Hollow Form Technique
+
+
+
+Grants Skill: 
+Hollow Form
+
+
+
+In 1.0 you cannot gain Power Charges while using Hollow Form, so build up charges (for example with Hollow Focus bells) before you start channelling.
+
+2a. Hollow Focus Technique
+
+Hollow Focus Technique
+
+
+
+Grants Skill: 
+Hollow Focus
+
+
+
+2b. Hollow Resonance Technique
+
+Hollow Resonance Technique
+
+
+
+Grants Skill: 
+Hollow Resonance
+
+
+
+3. Runic Meridians
+
+Runic Meridians
+
+
+
+Can tattoo Runes onto your body, gaining additional Rune-only sockets:
+
+
+
+
+In 1.0 Aldur's Legacy Runes are Socket-Bound and can no longer be tattooed. If you had any tattooed, type /reclaimsocketboundtattooedrunes in chat to get them back.
+
+4a. Martial Adept
+
+Martial Adept
+
+
+
+When you gain Combo, gain an additional Combo
+-0.2 seconds to current Energy Shield Recharge delay per Combo expended when using Skills
+
+4b. Martial Master
+
+Martial Master
+
+
+
+Gain Combo from all Attack Hits
+Skills can build and retain Combo regardless of Weapon Set
+
+5. Way of the Stonefist
+
+Way of the Stonefist
+
+
+
+Gloves you equip have their Base Type transformed to Fists of Stone while equipped, and
+their Explicit Modifiers are transformed into more powerful related Modifiers
+Ignore Attribute Requirements to equip Gloves
+
+Example change:
+
+
+
+
+This example predates 1.0, which reduced several Fists of Stone modifiers: Base Critical Hit Chance up to +2% (previously +3%), Attack Area of Effect up to 22% (previously 32%), faster start of Energy Shield Recharge up to 33% (previously 55%), and the Fists of Stone Maligaro's Virtuosity to 25-30% Critical Hit Chance for Attacks (previously 25-40%). Modifiers that scaled per 1 Player Level now scale per 2 Player Levels.
+
+Unique Gloves
+
+This Ascendancy Passive works with all Unique Gloves, including Facebreaker.
+
+
+
+
+6. Way of the Mountain
+
+Way of the Mountain
+
+
+
+100% Surpassing chance per enemy Power to gain Mountain's Teachings on Immobilising an enemy, up to a maximum of 30
+
+Mountain's Teachings
+
+While you have any amount of Mountain's Teachings:
+
+Attacks you use and Attacks granted by this Ascendancy Class deal 15% more damage
+Enemy Hits you take that would deal damage less than or equal to 30% of your maximum Life (after mitigation such as Armour and Resistances, but before other modifiers to damage taken) deal 40% less damage
+You have 50% more Stun Threshold
+
+Lose a Mountain's Teaching when you are Hit, or when you use or Sustain an Attack that benefits from Mountain's Teachings
+
+These values follow the current 1.0 game data: up to 30 stacks, 15% more Attack damage and 40% less damage from small Hits. Stacks are now spent when you are Hit or use an Attack, instead of decaying after 8 seconds. These changes are not listed in the 1.0 patch notes.

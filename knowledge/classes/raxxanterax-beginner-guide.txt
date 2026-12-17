@@ -1,0 +1,470 @@
+Path of Exile 2
+Guides
+Path of Exile 2 Beginner's Guide
+PoE 2 
+Path of Exile 2 Beginner's Guide
+Beginner
+Classes
+Crafting
+Currency
+By
+Raxxanterax
+Follow
+LIVE
+Updated on
+Dec 6, 2026
+24
+What is Path of Exile 2?
+
+Path of Exile 2 is an Action Role Playing Game (ARPG) following in the footsteps of Path of Exile 1. ARPG's are based around the idea of creating a character and traversing a world where you slay monsters and build up your character through new gear and skills to become more powerful. The endgame consists of farming for more powerful gear and fighting pinnacle endgame bosses.
+
+Path of Exile 2 is a free to play game that launches on PC, XBOX and Playstation on December 11th. The game hosts a shop where you can spend money on extra stash tabs and cosmetics to grant your account quality of life and cool new looks. (this is how they earn their money if you like their game)
+
+Every few months POE2 has new leagues which allow you to play the game with new league mechanics, items and class balance, and start your journey over again.
+
+The game starts off slow and lets you learn how to manage the different Skills, Passives and Itemization of the game. As you progress you'll have access to a wide array of gamemodes, gear crafting, passive choices, etc. that let you advance and customize your build. Finally you enter the endgame where difficult challenges and rare legendary gear await.
+
+If you've played other ARPG's in the past but haven't checked out Path of Exile 2, I highly recommend giving it a shot and seeing if this is the game for you!
+
+Before You Start
+Loot Filters
+
+POE2 drops tons of loot and using a Loot Filter from the start helps you not be overwhelmed. Filters are often described as Regular, Semi-strict, Strict, Uber-strict, etc. to indicate how strict they are. A Regular of Semi-strict filter is going to show you way more items than an Uber-strict one will. When starting out use the least strict one then move to the next ones when there are too many items. 
+
+Here's how to get one:
+
+Go to Pathofexile2.com
+Select the "Game" tab at the top and scroll down to "Item Filters."
+Look at the top for Neversink's filters and follow them.
+Go in game and open your options. Find the "Item Filter" selection under the Game tab and load the one you want to play with.
+
+If you're following a build guide they often have their own customized Loot Filter already made. When you're more experienced you can use Filterblade.xyz to even customize your own filters.
+
+Stash Tabs
+
+In game you can go to the micro-transaction shop to buy Stash Tabs. This is not required, but provides your entire account with a massive amount of quality of life boost if you really enjoy POE2. They have Stash Tab sales fairly often where you can get these tabs for a reduced cost. Here are some of the most beneficial Stash Tabs you can buy to make your journey through POE2 much more enjoyable:
+
+Premium Stash Tabs (allow you to trade Peer-to-Peer)
+Market Tab (allow you to trade with interacting with people)
+Currency Tab
+Map Tab
+
+
+
+
+There are other great Stash Tabs to consider such as the Quad Tab, Gems Tab and Essence Tab, but the above 3 are the most crucial ones to acquire. If you want to read more about Stash Tabs check out our Stash Tabs Overview.
+
+ 
+
+Server, League & Gamemodes
+Server
+
+Once logged in look at the top right of your main screen and pick the server or realm that has the lowest ping. This should be automatically picked for you, but if you ever find yourself lagging you can swap to another one.
+
+League Selection
+
+You'll see multiple Leagues to choose from before you create your character. There are usually 3-4 options here with some sub options within them. Here's a quick rundown.
+
+Standard is the base game of Path of Exile 2 without an active league mechanic. This is where characters are sent when a League ends if you wish to continue playing on them. This server won't host the new League mechanics when they come out and is essentially the "graveyard" for old characters.
+
+Challenge Leagues are where most players are going to actively play when new Leagues come out. This is the new content, and is where the majority of new and returning players want to play the game. 
+
+
+
+
+Gamemodes
+
+Once you pick your league you'll have 2 other options to choose from, Solo Self-Found and Hardcore. 
+
+Solo Self-Found means that you cannot trade or interact with other players in any way on your journey. Some people enjoy this playstyle quite a bit and find it very rewarding to acquire all their own gear and power on their own. 
+
+Hardcore is pretty straight forward, if you die your character can no longer be played on that realm and will be send back to being a Softcore Character. This is for the people who want a serious challenge to see if they can get through the games content without ever dying.
+
+If you're really a glutton for punishment you can select both Solo Self-Found and Hardcore and feel what suffering really feels like.
+
+Pick Your Class
+
+Every class in POE2 has sub classes called Ascendancies. These let you further specialize your character and are essentially what you're actually choosing when picking a class. Every class has unique playstyles and utilizes different skills and items. Path of Exile 2 isn't as linear as most other games in that any Class/Ascendancy can use anything they want in game. Let your creative mind wander as you customize your own build. Not everything has to be abstract though, i.e. as a beginner you can just keep it more straightforward when picking your class. 
+
+Instead of going through every class and ascendancy in this guide I'm going to direct you to our page dedicated to this so you can read about all about them: Here's a full rundown of the classes available in POE2.
+
+Game Options
+Renderer
+
+Directx11, Directx12 or Vulcan. You can hover over these options in game to read about them a little more. This choice is going to depend on your platform and power of your PC. You can try all 3 of them out to see which gives you the best performance in game.
+
+Screen Shake
+
+I prefer to disable it, you can try both and see what you prefer.
+
+Landscape Transparency
+
+I like to have it turned all the way down so my map is crystal clear.
+
+Input
+
+You can use Click to Move, WASD or Controller. Customize whichever one feels best for you.
+
+Skill, Spirit & Support Gems
+
+Gems can drop anywhere in Path of Exile 2. You can use the marketplace to purchase them or trade them too. Gems are how you obtain and use Skills and support them, the fundamental core of the game.
+
+You'll find gems as "Uncut" and then "Cut" them into the Skills/Supports you want. From here you put the Gems into your Skill Panel, which you can open by default with "G". When cutting Gems POE2 has a built in "Recommended" tab to help guide you. If you aren't following a build guide this tab will help you to pick good skills and powerful supports for them.
+
+Skill, Spirit & Support Gems can be leveled up as your character progresses through the game and become more powerful as you go. At certain milestones you'll unlock new tiers of Gems and tons of new options for all 3 types of Gems. This can be a bit overwhelming at first, but as you read and learn about them more you'll find that certain Support gems are excellent for your build while others do not belong.
+
+Here's a quick rundown of how the three different types of gems work and how you can use them to become more powerful in POE2. For a more comprehensive look at the Gem System in POE2 check out our Skill Gems Overview.
+
+Skill Gems
+
+Skill gems are your core abilities that are added to your action bar. You power them up by attaching Support Gems to them. In general you'll be using a small amount of Skill Gems to do the bulk of your damage and pick others that buff your character or debuff enemies. 
+
+Skill Gems have 4 main categories: Melee, Ranged, Spell & Summoning. Depending on what playstyle you want and what class you choose you can focus on building your character around the right Skills.
+
+Gems like 
+Bone Blast
+, 
+Entangle
+ & 
+Thrashing Vines
+ are examples of your core DPS skills.
+
+Gems like 
+Sigil of Power
+ & 
+Impurity
+ boost your Spell Damage or Chaos Resistance.
+
+A balanced character utilizes a mixture of these different types of Skill Gems to DPS, provide buffs and make your character stronger overall.
+
+Spirit Gems
+
+As you go through the game you'll acquire a resource called Spirit. Spirit can be gained from completing quests and is also found on gear. Spirit gems require this resource to activate, so the more you have, the more gems you can use. Example: 
+Blasphemy
+ costs 60 Spirit to activate.
+
+Summoning Skills also use Spirit to summon powerful enemies by your side, making it a critical resource for minion builds. Examples: 
+Skeletal Arsonist
+, 
+Skeletal Warrior
+, 
+Skeletal Cleric
+ all use Spirit to summon more of them.
+
+Support Gems
+
+Support Gems enhance your Skill or Spirit Gems in different ways. Most of them are straight forward on how they modify your abilities. 
+Lesser Jeweller's Orb
+, 
+Greater Jeweller's Orb
+ & 
+Perfect Jeweller's Orb
+ are consumables that add a 3rd, 4th and 5th support socket to your Skill and Spirit Gems. Early on the Greater and Perfect versions can be hard to acquire, so use them on your most important Skills first.
+
+When choosing which Support Gems, you need to consider the Skills Tags first. Under each Skill and Support are Skill Tags such as: AOE, Projectile, Duration, Fire, Channeling, etc. If your Skill Gem 
+Volcano
+ has the AOE tag and your Support Gem 
+Concentrated Area
+ also has the AOE tag, you know they'll function together.
+
+There are tons of Support Gems in POE2, when picking supports on your own consider things like: 
+
+"What's going to make me do more damage" 
+"What's going to make me hit a bigger area with my damaging skill" 
+"What's going to provide me with a powerful buff when using this skill"
+"What's going to simplify and/or automate my gameplay"
+Equipment
+
+Equipment in POE2 is very similar to other ARPG's. You're going to start with nothing and work your way towards having the greatest gear ever. The gear system is color coded and each color represents a level of rarity: Normal, Magic, Rare, and Unique. There are many systems withing the game that allow you to trade, craft and upgrade your items that you'll come across and have to become familiar with to reach maximum power. I'll touch on each different type of gear and some basics here, but you can read our equipment guide for a more comprehensive overview.
+
+Normal
+
+The most basic of gear with no stats on it. The only real use of normal items is to start the crafting process. Use 
+Orb of Transmutation
+ to upgrade them to Magic, or throw an 
+Orb of Alchemy
+ on them to go straight to Rare with 4 affixes.
+
+Magic
+
+Can have up to 2 stats on it, one prefix and one suffix. These items are very common throughout the game, but can be quite powerful/valuable if you hit the right pair of affixes. Use a 
+Regal Orb
+ on a good Magic item to upgrade it to Rare and add an affix to it. There are more advanced ways to craft on them in the endgame, but we'll explore that in a different guide.
+
+
+
+
+Rare
+
+Can have up to 6 stats, 3 prefixes and 3 suffixes. These are what you'll aim to have for most of your gear slots. If you're missing affixes you can add more with 
+Exalted Orb
+, but these are also a valuable endgame currency so spend them wisely. Learning to master rare crafting is an extremely valuable skill in Path of Exile 2 and takes some time to master.
+
+
+
+
+Unique
+
+Hard to find items that often have very "unique" stats on them. Some of them are extremely powerful and build defining, while others can be underwhelming or not benefit your build at all. Remember that in a trade league you can always throw unwanted ones in your shop to make some extra currency and make someone else's build come alive.
+
+
+
+
+Gearing Up Early
+
+It can be tough to know if an item is an upgrade or not for a beginner. One general rule of thumb for gearing throughout the campaign is to look for 4 things: Damage, Life, Movement Speed & Resistances. When you find a new item you can look at the DPS section of your Skill Panel to see if it makes you do more damage or not (this is not the true way to determine DPS, but its a decent estimate in the beginning). You can also look directly at your character stats sheet to check things like your Life, Evasion, Energy Shield, Resistances, etc to figure it out that way. In general just check that you're getting more DPS when changing to a new weapon on your core Skills. And as long as a new piece of armor is giving you more Life/Resistance you can assume it's an upgrade.
+
+Defense Choices
+
+Armor slots provide 3 different defensive options: Armor, Evasion & Energy Shield. You can find armor pieces that have 1 or even hybrid combinations of these stats. In the campaign you usually take whatever you can get, but endgame builds usually hyper focus on 1-2 of them to stay alive. These 3 different defensive stats benefit you in very different ways.
+
+
+
+
+Armor makes you take less Physical damage from hits. It can be a great choice for Strength classes and can be buffed to reduce damage from elemental hits as well.
+
+Evasion helps you avoid hits entirely. It is primarily used by Dexterity classes and pairs well with Deflection.
+
+Energy Shield acts like a second life bar. It absorbs damage from hits until it's depleted before the damage hits your Life. before you Life does. Energy Shield restores itself after a delay, and you can make this regeneration happen sooner and go up faster through your gear and Passive Tree Choices. Stacking high amounts of Energy Shield is often a great choice for Intelligence and caster builds.
+
+Sockets & Runes
+
+Your gear can have socket slots where you can insert runes to gain a wide variety of benefits. 
+Artificer's Orb
+ can be used to add sockets to an item. Runes give different benefits depending on which gear piece they're slotted in. Runes are great for picking up Resistances you're low on until you finalize your gear. At low levels you'll find Lesser Runes like 
+Lesser Adept Rune
+. Around level 30 you'll start finding stronger versions like 
+Adept Rune
+. 
+Greater Adept Rune
+ and other Greater runes start dropping around level 50+. Finally Perfect Runes like 
+Perfect Adept Rune
+ drop at level 65+. The game hosts a wide array of unique and other specialized Runes, like: 
+Countess Seske's Rune of Archery
+, 
+Astrid's Creativity
+, 
+Vorana's Carnage
+.
+
+Charms & Flasks
+
+Your character can utilize up to 3 charms, a life flask and a mana flask. Your belt determines how many Charm slots you can equip. Charms and Flask consume charges when used and restore their charges as you kill enemies. The wells in town and checkpoints in maps restore all of their charges. 
+
+
+
+
+Flasks can have 2 affixes on them giving different benefits like: increased duration, increased amount recovered or faster recovery rate. During boss fights you need to utilize them wisely or they'll deplete quickly. Unique flasks exist such as 
+Blood of the Warrior
+ and 
+Lavianga's Spirits
+ that can provide very powerful benefits.
+
+There are many different Charms, and they trigger automatically when you're effected by the ailment they cure. Some popular ones are 
+Thawing Charm
+ and 
+Stone Charm
+ that cure freezes and stuns. They can also have 2 affixes that improve how they function. Godly unique charms exist in the endgame, like 
+Rite of Passage
+.
+
+Weapon Swap
+
+You can equip and use a second set of weapons which can provide different benefits. In the skill panel you can configure which skills use which weapon so they automatically swap as you use them. You can also allocate different passive points for each weapon set to further enhance their utility. 
+
+Here are some situations where second weapons are useful:
+
+Speed - Some movement abilities can only be used with certain weapon types (like 
+Pounce
+ requiring Talismans). Equipping the right secondary weapon gives you access to these skills you otherwise couldn't use.
+
+Buffs - If a weapon gives a buff, like a 
+Chiming Staff
+, you can cast it before swapping back to your main weapon.
+
+Single vs Multi Targeting - If one weapon is perfect for an AOE spell/attack, while another is for bossing, you can swap between them for more damage.
+
+Passive Tree
+
+The Passive Tree is the most daunting sight for a new Path of Exile 2 player. It's not as scary as it looks though. Each class has a specific starting point and many of the nodes do will not apply to your build. As a general rule it is much better to gain offensive stats in your passive tree, and defense from your gear early on. It's not until the endgame that most builds spec into defenses that synergize with their items. Use the search function at the top to search for the tags in your skills (like: Spell, Lightning, Cast Speed etc.) to find ideal nodes to grab early on. Remember that you can always respec your points for gold at The Hooded One NPC.
+
+Like all things in life, the passive tree becomes easier to navigate the more you play!
+
+
+
+
+For even more information check out our full Passive Tree Guide.
+
+Ascending
+
+In the center of your Passive Tree you'll see the small tree for Ascending your character. In Act 2 you'll complete your Trial, choose your Ascendancy, and get your first 2 points into this section. Take a look at all the nodes at the end of each path and figure out what to work toward. You'll unlock 2 new Ascendancy points each time you complete a new Trial, up to 8 in total. You CAN change your Ascendancy by redoing the highest level trial over again, so don't feel like you're locked into these decisions.
+
+
+
+
+Crafting
+
+Crafting is a gigantic topic in Path of Exile 2 and is the best way to create pinnacle gear. Basic crafting while leveling up is an easy way to power up as well. Here we'll stick to the basics to get your crafting journey started.
+
+Basic crafting uses some of the early currency orbs to enhance your Magic and Rare items to make them more powerful. You'll use 
+Orb of Augmentation
+, 
+Orb of Transmutation
+, 
+Orb of Alchemy
+, 
+Regal Orb
+ & 
+Exalted Orb
+ to improve the gear you find. Here's what they do:
+
+Orb of Transmutation
+ - Upgrades a Normal base item to a Magic item. Useful when you know you have a good base item like a strong weapon to gain affixes.
+Orb of Augmentation
+ - Use these when you find a Magic item with 1 affix to add a second one.
+Orb of Alchemy
+ - Can be used on Normal or Magic items to upgrade them to Rare. Make sure you only use these on Magic items with BAD affixes because it randomly chooses 4 news ones - aka there's no guarantee you can keep the affixes you already have.
+Regal Orb
+ - Use these on Magic items that have 2 good affixes for your build to add another affix and make the item Rare. Unlike 
+Orb of Alchemy
+ they preserve the affixes you have, so it's a great way to advance your best Magic items. If you get lucky and it ends up with 3 good affixse you can use 
+Exalted Orb
+ to add more up to 6 total. Be careful what items you choose to exalt though as they have value in the endgame for trading.
+
+The last thing we'll touch on are Essences. They work like 
+Orb of Alchemy
+ but come with a guaranteed affix that will be applied. You can hover over the 
+Essence of Electricity
+ and see that it comes with a guaranteed lightning affix for a weapon. These can be very useful early on as well if you find one that directly buffs the type of damage you do, or provides something great like Life or a Resistance you're short on.
+
+To learn more about crafting check out some of these in depth currency & crafting guides: Currency Guide, Crafting for Beginner's, Vaal orbs and Corrupting Guide, Runes, Sockets & Soul Cores Guide
+
+Vendors
+
+There are several vendors in town that you should become familiar with. They let you buy gear with gold and can sometimes have very powerful upgrades if you know how to look for them. You can look through the items yourself and seek things that are relevant to your build like "spell damage" on wands or "movement speed" on boots. You can also use a Regex if one is provided for you in a build guide you're following to make searching through vendors a breeze.
+
+Regex
+
+A regular expression, or Regex, is a tool that searches for items relevant for your build. You can create one poe2.re by selecting vendors, and then picking the affixes you're looking for. If you're following a leveling build guide, the content creator usually provides a regex specifically for that build, like this one from my Plant Druid Leveling Build: 
+
+"y: (r|m)" "\d+% i.+mov|ph.*da|ell.*ge$|^\+.*l sp.*ls$|^\+.*al sp.*ls$|spiri|st spe|\d.+life" "s: (am|ri|be|wa|st|gl|boo|bod|he|fo)"
+
+You would copy the entire thing from " to " and past it into a vendor search bar.
+
+The Hooded One
+
+This guy will identify all of your items for free and respec your passive tree after you rescue him in Act 1!
+
+Benches
+Reforging Bench
+
+You can put 3 of the same item type into the Reforging Bench to make a new single item of that type. This is used more in the endgame to reforge good items bases or maps, so just remember it's there for later.
+
+
+
+
+Salvage Bench
+
+Allows you to break down Socketed items to build up more 
+Artificer's Orb
+. This is smart to do if you're low on them and you should always break down your unwanted socketed items instead of selling them early on.
+
+Campaign
+
+Here are some quick tips about getting through the Campaign. If you want full Campaign guides you can check out our Act 1, Act 2, Act 3 and Act 4 Campaign Guides. We also have a Campaign Cheat Sheet you can use as well to make sure you don't miss any buffs or secrets along the way. Act 5 & 6 come out on launch day so we're all going in blind for those 2 new acts.
+
+Checkpoints & Waypoints
+
+Checkpoints allow you to teleport between them to get back to other parts of an area without having to walk all the way back. You can utilize these quite often to help you get through the campaign and lower your travel time.
+
+
+
+
+Waypoints are very handy to teleport between zones. Grab each one you see  as you move through the campaign.
+
+Campaign Map Icons
+
+The map icons give you special information if you know what to look for. If an icon is highlighted or flashing it means you haven't done it yet. If an icon has a "+" sign by it, it provides a permanent buff that you need to acquire. Double check that you have completed all of them once you move to another Act.
+
+
+
+
+Dodge Rolling & Sprinting
+
+Sprinting can be a great way to move around faster, but it comes with a crushing penalty of being stunned and knocked down if you're hit while using it. This is almost always a guaranteed death, so make sure to interrupt a sprint when you see a pack of enemies with a spell or attack. Dodge rolling doesn't have this penalty and can be very useful during boss fights and to traverse out of dangerous situations.
+
+Endgame
+Hideout
+
+This the main place you'll be while going through the endgame. Consider it your own personal home that you can customize to your heart's desire and run your maps, trading, bossing, etc. There's no place like home.
+
+Trading
+
+Currency Exchange allows you to trade currency, socketables, and other misc items for each other. What it does not deal with is gear. You can access this directly in your hideout by talking to Ange. 
+
+
+
+
+The Market is accessible through Ange as well and this is the in game market where you can trade currency for items. If you have a Market Tab (purchased through the shop) you can list your own items in those tabs for other people to find on the Marketplace as well. Sellers never have to leave to go trade these items, buyers will travel to the Hideout of the seller to purchase the items from their shop.
+
+Atlas Tree
+
+The Atlas Tree is a new endgame Passive Tree that boosts mapping, endgame mechanics, and bossing. You can obtain every single point in the main and side trees, so it's not critical to allocate it perfectly. Fill in the nodes you like running the most first before filling out the rest later on.
+
+
+
+
+Mapping
+
+The end game is an infinite mapping system that let's you focus on your favorite mechanics. The first step is to head north into the temple to fight the first set of pinnacle bosses. Completing this unlocks all the points in your main tree to boost your rewards. After that circle around the starting area to learn about the various endgame mechanics and complete there trees. Finally pick your favorite mechanic and boost it with higher maps, more affixes, and tablets to make thousands of 
+Divine Orb
+.
+
+
+
+
+For more information on the Endgame head on over to our Endgame Guides page.
+
+Video
+Table of Contents
+1. What is Path of Exile 2?
+2. Before You Start
+3. Server, League & Gamemodes
+4. Pick Your Class
+5. Game Options
+6. Skill, Spirit & Support Gems
+7. Equipment
+8. Passive Tree
+9. Ascending
+10. Crafting
+11. Vendors
+12. Benches
+13. Campaign
+14. Endgame
+Back to top
+Latest Guides
+All Permanent Buffs from Campaign
+By
+Mobalytics
+∙
+Dec 16, 2026
+Beginner
+Guide: Runes, Sockets, & Soul Cores
+By
+Mobalytics
+∙
+Dec 16, 2026
+Crafting
+Infiltrator - Shadow Ascendancy Class Overview, Tree, & Passives
+By
+Mobalytics
+∙
+Dec 16, 2026
+Classes
+PoE 2 Stash Tabs Guide
+By
+Lolcohol
+LIVE
+∙
+Dec 16, 2026
+Beginner

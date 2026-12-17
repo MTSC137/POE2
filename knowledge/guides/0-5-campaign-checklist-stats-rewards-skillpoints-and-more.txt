@@ -1,0 +1,403 @@
+Use your favourite features in-game with our Desktop App
+PoE 2
+PoE 2 1.0 Campaign Checklist: Stats, Rewards & Skill Points
+Beginner
+By
+Mordarim
+Follow
+Updated on
+Dec 15, 2026
+Dec 15, 2026
+340 Favorites
+340
+0
+Share
+Overview
+--------------------------------------------------------
+Duelist Starter:
+https://mobalytics.gg/poe-2/profile/mordarim/builds/duelist-knight-leveling-build-league-starter
+--------------------------------------------------------
+This guide is a campaign checklist aimed at providing you with a checklist to go through for Act 1, Act 2, Act 3, Act 4, Act 5 and Act 6.
+Update 2.6.2026: Added shark fin rewards and fixed all reward distrubution suggestions according to the changes this patch.
+You can find:
+24 Weapon set passive skill points
+100 spirit
+10% cold, fire and lightning res
+20 flat life as well as 5% maximum life and mana
+Skill gems
+and passive gems
+as well as many additional gear rewards
+My current league starter:
+https://mobalytics.gg/poe-2/profile/mordarim/builds/duelist-man-at-arms-icebolt-payoff-league-starter
+Guide
+Act 1:
+For this section I will also be including a lot of gems to boost you performance early. There are a variety of rewards from bosses and quests that you obtain automatically. Those are not listed. In Act 1 you can obtain
+4 Weapon set passive skill points
+30 spirit
+10% cold resistance
+20 maximum life
+as well as a variety of skill gems and
+support gems
+.
+In order of obtainability
+permanent rewards
+:
+Zone
+Condition
+Reward
+Clearfell
+Kill Beira of the Rotten Pack
+10% Cold Resistance
+Hunting Grounds
+Kill Cowbell
++2 Skill Points
+Freythorn
+Kill The Kind In The Mist
++30 Spirit
+Ogham Farmlands
+Find Una's Lute & deliver it.
++2 Skill Points
+Ogham Village
+Find Smithing Tools & deliver them.
+Salvaging Bench Unlock
+Oghman Manor
+Kill Candlemass, The Livingh Rite
++20 Maximum Life
+Additional
+Gem & Equipment rewards worth going out of your way in
+Act 1
+:
+Zone
+Condition
+Reward
+Clearfell
+Find and loot Mysterious Campsite
+Uncut Skill Gem L1
+Mud Burrow
+Kill The Devourer & Report back.
+Uncut Skill Gem L2 + Uncut Support Gem L1 + 100 Gold
+The Grelwood
+Loot Aregane's Hut and slay the Rare that spawns.
+Medium Life and Mana Flask + Uncut Support Gem L1
+The Red Vale
+Loot refined weapon racks
+T2 Marital weapons
+The Grim Tangle
+Kill The Rotten Druid, he is optional to kill.
+Uncut Support Gem L1
+Cemetery
+Loot the grave found in the Cemetery.
+50/50 chance between the Iron Ring and Lazuli Ring
+Tomb of the Consort
+Loot Haunted Treasure and slay the rare that spawns.
+Rare item + Uncut Support Gem L1
+Dryadic Ritual
+Kill the dryads.
+Uncut Support Gem L1
+Ogham Farmlands
+Kill the monster ambushing you.
+Uncut Skill Gem L4
+Ogham Village
+Loot the Blacksmith's chest next to the Smithing tools.
+Artificer's Orb + Blank Lesser Rune -> Turn in for Rune of your choice at Renly
+The Gallows
+Loot the hanged corpse
+Uncut Support Gem L1
+Act 2:
+For this section I will only include a few extra rewards since you will naturally obtain a lot of extra at this point. There are a variety of rewards from bosses and quests that you obtain automatically. Those are not listed. In Act 2 you can obtain:
++4 Weapon Set Passive Points
+10% Lightning Resistance
++1 Charm slot; Choose either 30% Charm Charges gained or Charm Effect Duration
+Zone
+Condition
+Reward
+Keth
+Kill Kabala, Constrictor Queen
++2 Skill Points
+Keth
+Find the Kabal Clan Relic
+dropped by hyenas exclusively!!
+Nothing yet
+Bone Pits
+Find the Sun Clan Relic
+dropped by snakes exclusively!!
+Nothing yet
+Valley of the Titans
+Deliver Relic found above to altar.
+Swapable!!
++1 Charm slot; Choose either 30% Charm Charges gained or Charm Effect Duration
+Deshar
+Find corpse with Final Latter & deliver to Shambrin in caravan
++2 Skill Points
+Spires of Deshar
+Interact with the Sisters of Garukhan Shrine,
+no need to kill anything
+, just run.
+10% Lightning Resistance
+Additional
+Gem & Equipment rewards worth going out of your way in
+Act 2
+:
+Zone
+Condition
+Reward
+Vastiri Outskirts
+Loot Devasted Camp
+Uncut Support Gem L2
+Mawdun Quarry
+Follow outer wall and loot camp. Hard to find, do not backtrack if you miss it.
+Artificer's Orb
+Traitor's Passage
+Find and loot the Bellchest
+Uncut Skill Gem L6
+Traitor's Passage
+Kill Balbala
+Level 22 Barya
+Keth
+Find Treasure Room
+White base Amulet
+Burried Shrines
+Find the Elemental Shrine and loot 1 of 3 chests.
+Depending on the chests you will be rewarded with an elemental ring + its matching rune.
+Ruby Ring + Desert Rune
+Topaz Ring + Storm Rune
+Sapphire Ring + Glacial Rune
+Valley of The Titans
+This zone is great for EXP and Loot due to a guaranteed Abyss spawn.
+EXP + Rare Loot
+Deshar
+Find and loot the container along the left or right wall. If its on the left, the twins are on the right, and vice versa.
+Artificer's Orb
+Deshar
+Kill the Watchful Twins
+Level 28 Barya + Rare Loot
+Act 3:
+Again, for this section I will only include a few extra rewards since you will naturally obtain a lot of extra at this point. There are a variety of rewards from bosses and quests that you obtain automatically. Those are not listed. In Act 3 you can obtain:
++4 Weapon Set Passive Points
++30 Spirit
+Permanent Utility Choice
+10% Fire Resistance
+Reforging Bench
+Zone
+Condition
+Reward
+Jungle Ruins
+Kill Mighty Silverfist
++2 Skill Points
+Azak Bog
+Kill Ignagduk, The Bog Witch
++30 Spirit + Uncut Spirit Gem
+Venom Crypts
+Find a certain corpse, pick up Venom Vial and deliver to Servi in the camp.
+Permanent Choice!!
+Pick one:
+25% Stun Threshold
+30% Elemental Ailment Threshold
+25% Mana Regen
+Jinquani's Machinarium
+Kill Blackjaw, The Remnant;
+Tip: Respawn at checkpoint and check map to see new cores if you can´t find enough.
++10% Fire Resistance
+Molten Vault
+Kill Mektul, the Forgemaster and talk to Oswald in camp
+Reforging Bench unlock
+Aggorat/Utzaal
+Kill the Large Bois for a chance to drop a Sacrificial Heart in
+Aggorat OR Utzaal
+. Sacrifice heart at altar.
++2 Skill Points
+Additional
+Gem & Equipment rewards worth going out of your way in
+Act 3
+:
+Zone
+Condition
+Reward
+Sandswept Marsh
+Kill Rootridge
+Uncut Skill Gem L9
+Sandswept Marsh
+Find and loot Orok Campfire
+Lesser Jewller's Orb
+Jungle Ruins
+Find camp with chests. Loot chests
+The chest contains a rare pair of gloves. This location also features guaranteed beast spawns of the tame beast gem and will guide you to the next locations entrance.
+Waterways
+Find Jungle Grave
+Rare belt of your choice by interacting with Servi. She was relocated with the Azak Bog entrance in 0.5. The rewards are now basically free along the way.
+Infested Barrens
+Find camp with chests. Loot chests
+The chest contains a rare pair of boots. This location also features guaranteed beast spawns of the tame beast gem and will guide you to the next locations entrance.
+Azak Bog
+Find the start the Flame Ritual
+Incredible EXP spot.
+Beat all the rare and magic monsters that spawn and respawn at checkpoint to repeat. Very good spot to farm exp until 34.
+Act 4:
+Again, for this section I will only include a few extra rewards since you will naturally obtain a lot of extra at this point. There are a variety of rewards from bosses and quests that you obtain automatically. Those are not listed. In Act 4 you can obtain:
++4 Weapon Set Passive Points
++5% Maximum Mana
+Permanent Choice:
+Tawhoa's Test
+: +5 dex or +5 lightning res
+Tasalio's Test
+: +5 int or +5 cold res
+Ngamahu's Test
+: +5 str or +5 fire res
+Swapable Choice:
++30% Mana Recovery from flasks
++30% Life Recovery from Flasks
+Zone
+Condition
+Reward
+Journey's End
+Kill Omniphobia, Fear Manifest. For this boss to spawn you need to complete Dark Mists.
++2 Skill Points
+Eye of Hinekora - The Silent Hall
+Press F to pay Respect
++5% Maximum Mana
+Whakapanu Island
+Kill the Shark and go back to Kingsmarch to the Karui boat.
+Permanent Choice!!
+Kaom's Lesson (Red)
+: Grants a flat +30% to your Armour, Evasion, and Energy Shield
+Rakiata's Lesson (Blue)
+: Allows 15% of your Armour to also apply to Elemental Damage, gives Deflection Rating equal to 12% of your Evasion Rating, and grants 12% faster Energy Shield Recharge.
+Halls of the dead
+Complete all 3 Trials for 3 Tatoos. Offering them rewards you with a choice between Attributes or Resistances.
+Permanent Choice!!
+Tawhoa's Test
+: +5 dex or +5 lightning res
+Tasalio's Test
+: +5 int or +5 cold res
+Ngamahu's Test
+: +5 str or +5 fire res
+Trail of the Ancestors
+Kill Yama The White
++2 Skill Points
+Abandoned Prison
+Find Goddess of Justice and pick a bonus
+Swapable!!
++30% Mana Recovery from flasks
++30% Life Recovery from Flasks
+Additional
+Gem & Equipment rewards worth going out of your way in
+Act 4
+:
+Zone
+Condition
+Reward
+Isle of Kin
+Search outer walls of map and loot the interactable
+Lesser Jeweller's Orb
+Isle of Kin
+Kill Blind Beast
+Greater Rune
+Isle of Kin - Vocanic Warrens
+Kill Fire and Lightning Golems.
+Depending on who you kill last you will receive either:
+Topaz Ring
+Ruby Ring
+The rings have heavily weighted affixes. They are nearly guaranteed to be a huge upgrade for any build.
+Whakapanu Island - Singing Caverns
+Find and loot the Beckoning Clam for a pearl
+Exchange pearl for an all res amulet in town
+Arastas
+Find Bells and interact with them
+Bell 1 rewards: 3 exalts
+Bell 2 rewards: 3 regals
+Act 5:
+For this section I will only include a few extra rewards since you will naturally obtain a lot of extra at this point. There are a variety of rewards from bosses and quests that you obtain automatically. Those are not listed. In Act 5 you can obtain:
+Zone
+Condition
+Reward
+The Cisterns
+Find the Waterwheel and destroy the Roach Nests blocking it. Return to Elwynian in The Hideaway and use the Mysterious Vial.
++5% Maximum Life
+The Grand Arena
+Enter from Plaza of Patrons. Kill Thrax, Cyclops of Trarthus, pick up Veronica and return to The Hideaway.
++2 Skill Points
+Blighted Crypt
+Enter from The Hallowed Tombs. Destroy the Heart of the Blight, defeat the Blighted Revulsion and use the Gemcrust Skull.
++40 Spirit
+Den of Pleasure
+Enter from Fallen Estates. Kill Armando, the Showman, and use the Book of Specialisation.
++2 Skill Points
+Additional Gem & Equipment Rewards in Act 5:
+Zone
+Condition
+Reward
+Blighted Crypt
+Complete The Blighted quest and return to Elwynian.
+Uncut Skill Gem L14
+The Undercroft
+Speak to Rafe in the Makeshift Prison and follow The Rat Eater quest.
+Additional treasure in The Cisterns. Also great quest, incredible voice actor. Highly recommend doing this one at least once.
+Act 6:
+This section is very very short. You basically only obtain 2 skill points, and thats it. impossible to miss, kill Oriana and you are forced to get past her to complete act 6.
+Post Campaign - Ziggurat
+2 additional skillpoints by following the quest and speaking with Doryani.
+Additional Rewards are found through the expedition. you can buy the boons listed below for the rewards or farm them from expedition encounters.
+Boon
+Effect
+Medved's Boon
+5% increased Maximum Life and Mana
+Vorana's Boon
++5% to all Elemental Resistances
+Uhtred's Boon
++10 Spirit
+Olroth's Boon
++1 Weapon Set Passive Skill Point
+Check my profile for an
+amazing monk leveling build
+.
+Comments
+0
+Top
+Newest
+Oldest
+Newest
+Table of Contents
+1
+.
+Overview
+2
+.
+Guide
+3
+.
+Comments
+Back to top
+Latest Guides
+All Permanent Buffs from Campaign
+By
+Mobalytics
+∙
+Updated on
+Dec 16, 2026
+Beginner
+Beginner
+Guide: Runes, Sockets, & Soul Cores
+By
+Mobalytics
+∙
+Updated on
+Dec 16, 2026
+Crafting
+Crafting
+Infiltrator - Shadow Ascendancy Class Overview, Tree, & Passives
+By
+Mobalytics
+∙
+Updated on
+Dec 16, 2026
+Classes
+Classes
+PoE 2 Stash Tabs Guide
+By
+Lolcohol
+LIVE
+∙
+Updated on
+Dec 16, 2026
+Beginner
+Beginner

@@ -1,0 +1,173 @@
+Path of Exile 2
+Guides
+Stormweaver Ascendancy Class Guide: Tree & Passives
+PoE 2 
+Stormweaver Ascendancy Class Guide: Tree & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+14
+0
+Stormweaver Overview
+
+The Stormweaver is the Sorceress's raw elemental amplifier and the gold standard for spell clear speed. It has been in the game since early access launched in December 2024. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Sorceress.
+
+Stormweaver Attributes and Passive Tree Starting Position
+
+As a Sorceress ascendancy, the Stormweaver is a pure Intelligence class starting with 7 Strength, 7 Dexterity and 15 Intelligence. It starts at the top of the passive tree in the Intelligence zone, near spell damage, mana and energy shield clusters.
+
+Stormweaver Signature Weapons and Skills
+
+Staves and wands, often with a focus. Signature skills include 
+Spark
+, 
+Arc
+, 
+Lightning Conduit
+, 
+Ball Lightning
+, 
+Comet
+ and 
+Ice Nova
+.
+
+Stormweaver Playstyle
+
+Pure elemental fury. You blanket the screen in lightning and storms, stacking shocks and crits until packs melt.
+
+Stormweaver Ascendancy Mechanics and Key Notables
+
+Stormweaver notables trigger Elemental Storms from critical strikes, let enemies hold two Shocks at once for stacked damage amplification, and can let all of your damage Shock. Other nodes reward stacking mana and Arcane Surge. As of 1.0, 
+Elemental Storm
+ deals 20% more damage at all levels.
+
+Multiplying Squalls
+ also increases the limit of certain spells, allowing for better clear and Infusion generation.
+
+Stormweaver Strengths
+Top-tier screen clear.
+Simple, powerful damage scaling.
+Works with almost any elemental spell.
+Stormweaver Weaknesses
+Offers little added defence.
+Leans on crit and shock uptime. Since 1.0 removed most crit chance from the passive tree, crit now has to come mainly from gear and gems.
+Best Stormweaver Builds
+
+Popular builds are Spark, Arc, Lightning Conduit, Ball Lightning, Comet and Ice Nova.
+
+Stormweaver Tree
+
+
+
+
+1.0 Updates
+The 
+Elemental Storm
+ skill granted by the 
+Tempest Caller
+ Ascendancy Passive Skill now deals 20% more damage at all levels.
+Stormweaver Passives
+1. Storm's Recollection
+
+Storm's Recollection
+
+
+
+Remnants you create reappear once, 3 seconds after being collected
+
+Remnants can be collected from 50% further away
+
+2. Tempest Caller
+
+Tempest Caller
+
+
+
+Grants Skill: 
+Elemental Storm
+
+Trigger Elemental Storm on Critical Hit with Spells
+
+Elemental Storm
+
+Creates a stationary Fire, Cold, or Lightning storm at a target location for a duration, based on the highest Elemental Damage type for the Hit that Triggered the storm. Hits which do not deal Elemental Damage will not trigger the storm.
+
+As of 1.0, 
+Elemental Storm
+ deals 20% more damage at all levels. Because 1.0 also removed most crit chance from the passive tree, the crit needed to trigger it now comes mainly from gear and gems.
+
+3. Multiplying Squalls
+
+Multiplying Squalls
+
+
+
++2 to Limit of Elemental Skills 
+
+4. Heavy Snows
+
+Heavy Snows
+
+
+
+Targets can be affected by two of your Chills at the same time
+Your Chills can reduce Action Speed by up to a maximum of 35%
+25% less Magnitude of Chill you inflict
+
+5. Shaper of Winter
+
+Shaper of Winter
+
+
+
+All Damage from Hits Contributes to Chill Magnitude.
+
+6. Strike Twice
+
+Strike Twice
+
+
+
+Targets can be affected by two of your Shocks at the same time
+25% less Magnitude of Shocks you inflict
+
+7. Shaper of Storms
+
+Shaper of Storms
+
+
+
+All Damage from Hits Contributes to Shock Chance
+
+8. Constant Gale
+
+Constant Gale
+
+
+
+You have Arcane Surge
+
+Arcane Surge
+
+Arcane Surge grants 15% increased Cast Speed and 20% more Mana Regeneration Rate
+
+9. Force of Will
+
+Force of Will
+
+
+
+20% increased Effect of Arcane Surge on you per ten percent missing Mana
+20% of Damage is taken from Mana before Life
+
+10. Refracted Infusion
+
+Refracted Infusion
+
+
+
+When collecting an Elemental Infusion, gain another different Elemental Infusion 

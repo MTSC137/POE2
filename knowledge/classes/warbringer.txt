@@ -1,0 +1,162 @@
+Path of Exile 2
+Guides
+Warbringer Ascendancy Class Guide: Tree & Passives
+PoE 2 
+Warbringer Ascendancy Class Guide: Tree & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+3
+0
+Warbringer Overview
+
+The Warbringer is a Warrior ascendancy specialising in warcries, Block chance, totems, and breaking enemy armour. It has been in the game since early access launched in December 2024. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Warrior.
+
+Warbringer Attributes and Passive Tree Starting Position
+
+As a Warrior ascendancy, the Warbringer is a pure Strength class starting with 15 Strength, 7 Dexterity and 7 Intelligence. It starts in the lower left of the passive tree in the Strength zone, near armour, totem, warcry and shield clusters.
+
+Warbringer Signature Weapons and Skills
+
+Maces, often with a shield. Signature skills include 
+Infernal Cry
+, 
+Seismic Cry
+, 
+Shockwave Totem
+, 
+Ancestral Warrior Totem
+ and 
+Shield Charge
+.
+
+Warbringer Playstyle
+
+A battlefield warlord. You bellow warcries that blow up corpses, plant totems, call ancestral spirits to your side and crack enemy armour open.
+
+Warbringer Ascendancy Mechanics and Key Notables
+
+Warbringer notables let warcries explode corpses, call ancestral spirits to fight alongside you, shatter armour with your hits, and add block-based defences. Since 1.0 removed Armour Break from the passive tree and retired the Armour Break supports, 
+Anvil's Weight
+ is now one of the few big sources of Armour Break. Fully Broken Armour also got stronger in 1.0 and now lasts 15 seconds.
+
+Warbringer Strengths
+Strong totem and warcry synergy.
+Good area clear from corpse explosions.
+Solid defences.
+Warbringer Weaknesses
+Relies on cooldowns and setup. Since 1.0, totems also use your own skill cooldowns, and you pay the cost of skills your totems use.
+Historically one of the less-played ascendancies.
+Best Warbringer Builds
+
+Popular builds are Shockwave Totem, Ancestral Warrior Totem, Infernal Cry warcry builds and shield builds. In 1.0, totem builds gained 37 new Totem passives and the new Escalating Totems support, Shockwave Totem's mana cost was cut by 70%, Ancestral Warrior Totem no longer costs mana to place, and Infernal Cry's Combust now scales with weapon damage.
+
+Warbringer Tree
+
+
+
+
+1.0 Updates
+The 
+Turtle Charm
+ Ascendancy Passive Skill now causes you to take 15% of Damage from Blocked Hits (previously 20%).
+The 
+Wooden Wall
+ Ascendancy Passive Skill now causes 30% of Damage from Hits to be taken from your nearest Totem's Life before you (previously 20%).
+The 
+Ancestral Spirits
+ Skill granted by the 
+Answered Call
+ Ascendancy Passive Skill now have additional effects.
+The Ancestral Jadecaster now causes enemies it pins to take 20% increased Physical damage.
+The Ancestral Jade Hulk now also grants 25% surpassing chance for slams to cause Aftershocks to allies buffed by its warcry.
+The Ancestral Warhorn now causes allies it buffs to deal splash damage with Strikes.
+The Ancestral Spirit Turtle now causes you to gain an Endurance Charge every 6 seconds while inside its aura.
+The small Passive Skills providing increased Block Chance now have values of 8% (previously 6%).
+Warbringer Passives
+1. Anvil's Weight
+
+Anvil's Weight
+
+
+
+Break Armour equal to 10% of Hit Damage dealt
+
+2. Imploding Impacts
+
+Imploding Impacts
+
+
+
+You can Break Enemy Armour to below 0
+
+Fully Broken Armour you inflict increases all Damage Taken from Hits instead
+
+3. Jade Heritage
+
+Jade Heritage
+
+
+
+Grants Skill: 
+Encase in Jade
+
+Gain a stack of Jade every second
+
+Jade is a stacking Buff which grants 1% additional Physical Damage Reduction per stack. Maximum of 10 Jade stacks.
+
+Encase in Jade
+
+Consumes all stacks of Jade to grant a Buff for a duration that absorbs all Damage from Hits, up to a maximum based on the amount of Jade consumed. While encased you cannot move or perform actions.
+
+4. Answered Call
+
+Answered Call
+
+
+
+Grants Skill: 
+Ancestral Spirits
+
+Trigger Ancestral Spirits when you Summon a Totem
+
++1 to maximum number of Summoned Totems
+
+As of 1.0, each Ancestral Spirit also has an extra effect: the Ancestral Jadecaster makes enemies it Pins take 20% increased Physical damage, the Ancestral Jade Hulk grants allies buffed by its warcry 25% Surpassing chance for Slams to cause Aftershocks, the Ancestral Warhorn makes allies it buffs deal splash damage with Strikes, and the Ancestral Spirit Turtle grants you an Endurance Charge every 6 seconds while you stand in its aura.
+
+5. Wooden Wall
+
+Wooden Wall
+
+
+
+30% of Damage from Hits is taken from your nearest Totem's Life before you
+
+6. Renly's Training
+
+Renly's Training
+
+
+
+Gain 35% Base Chance to Block from Equipped Shield instead of the Shield's value
+
+7. Turtle Charm
+
+Turtle Charm
+
+
+
+You take 15% of damage from Blocked Hits
+Maximum Block chance is 75%
+
+8. Warcaller's Bellow
+
+Warcaller's Bellow
+
+
+
+Warcries Explode Corpses dealing 25% of their Life as Physical Damage
+Ignore Warcry Cooldowns

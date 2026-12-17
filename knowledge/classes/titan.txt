@@ -1,0 +1,160 @@
+Path of Exile 2
+Guides
+Titan Ascendancy Class Guide: Tree & Passives
+PoE 2 
+Titan Ascendancy Class Guide: Tree & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+9
+0
+Titan Overview
+
+The Titan is a Warrior ascendancy built around hitting once and hitting hard. It has been in the game since early access launched in December 2024. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Warrior.
+
+Titan Attributes and Passive Tree Starting Position
+
+As a Warrior ascendancy, the Titan is a pure Strength class starting with 15 Strength, 7 Dexterity and 7 Intelligence. It starts in the lower left of the passive tree in the Strength zone, near armour, life, stun and mace clusters.
+
+Titan Signature Weapons and Skills
+
+Two-handed and one-handed maces. Signature skills include 
+Earthquake
+, 
+Boneshatter
+, 
+Rolling Slam
+, 
+Hammer of the Gods
+, 
+Seismic Cry
+ and the new 1.0 Slam skill 
+Molten Forge
+.
+
+Titan Playstyle
+
+A towering giant. Every slam shakes the ground, aftershocks follow your hits, and you shrug off blows that would flatten other classes.
+
+Hulking Form
+ is also a generically powerful Ascendancy Passive, allowing for many unique builds such as spell-casting Titans as well.
+
+Titan Ascendancy Mechanics and Key Notables
+
+Titan notables add aftershocks to slams, inflict Crushing Blows, make your character larger for wider area coverage, and increase the effect of small passive skills on the tree.
+
+Titan Strengths
+Massive slam damage.
+Very tanky.
+Easy to understand and build.
+Titan Weaknesses
+Slow clear without heavy investment.
+Few utility or mobility tools.
+Best Titan Builds
+
+Popular builds are Earthquake Titan, Boneshatter Titan, Rolling Slam and Hammer of the Gods. In 1.0, Boneshatter grants Endurance Charges when it Stuns, Earthquake lost its 100% increased Jagged Ground magnitude, and most mace skills now attack faster thanks to the Added Attack Time rework.
+
+Titan Tree
+
+
+
+
+1.0 Updates
+The 
+Earthbreaker
+ Ascendancy Passive Skill now grants 35% Surpassing chance for Slam Skills you use yourself to cause an additional Aftershock (previously 25%).
+Titan Passives
+1. Stone Skin
+
+Stone Skin
+
+
+
+50% more Armour from Equipped Body Armour
+
+2. Earthbreaker
+
+Earthbreaker
+
+
+
+35% Surpassing chance for Slam Skills you use yourself to cause an additional Aftershock
+
+Buffed from 25% in 1.0. All Slam Aftershock chance is now Surpassing, and more of it is available on the passive tree, so this node stacks well with tree investment.
+
+Aftershocks
+
+Aftershocks are bursts of area damage that occur after the initial impact of the skill causing them. If not otherwise specified, the Aftershock will deal the same damage as the initial impact, in the same area.
+
+3. Ancestral Empowerment
+
+Ancestral Empowerment
+
+
+
+Every second Slam Skill you use yourself is Ancestrally Boosted
+
+Ancestral Boost
+
+An Ancestrally Boosted Slam has 20% more damage and area of effect.
+
+4. Colossal Capacity
+
+Colossal Capacity
+
+
+
+Carry a chest which adds 20 Inventory Slots
+
+5. Hulking Form
+
+Hulking Form
+
+
+
+50% increased effect of Small Passive Skills
+
+6. Crushing Impacts
+
+Crushing Impacts
+
+
+
+Your Hits are Crushing Blows
+
+25% more Damage against Heavy Stunned Enemies
+
+Crushing Blows
+
+Crushing Blows cause a Heavy Stun on enemies that are Primed for Stun.
+
+Primed for Stun
+
+Normal enemies are Primed for Stun when they have at least 40% Heavy Stun buildup. Magic enemies are instead Primed at 60% buildup, Rare  at 70%, and Unique at 80%.
+
+Heavy Stun
+
+Hitting an enemy builds towards a Heavy Stun based on the damage dealt. Different enemies have different Heavy Stun thresholds and durations, with very large monsters having a high Heavy Stun Threshold. Players cannot be Heavy Stunned.
+
+While an enemy is Heavy Stunned, they cannot act and count as immobilized.
+
+Physical damage and Melee damage each cause 50% more Heavy Stun buildup. These bonuses are multiplicative with each other.
+
+7. Mountain Splitter
+
+Mountain Splitter
+
+
+
+Every Third Slam Skill that doesn't create Fissures which you use yourself causes 3 additional Aftershocks ahead and to each side of the initial area
+
+8. Mysterious Lineage
+
+Mysterious Lineage
+
+
+
+15% more Maximum Life

@@ -1,0 +1,135 @@
+Path of Exile 2
+Guides
+Lich Ascendancy Class Guide: Tree & Passive Nodes
+PoE 2 
+Lich Ascendancy Class Guide: Tree & Passive Nodes
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+16
+0
+Lich Overview
+
+The Lich is a Witch ascendancy who fractures her soul to cheat death, scaling energy shield, curses and chaos damage. It arrived in patch 0.2.0 (Dawn of the Hunt, April 2025) and is one of the more popular Witch Ascendancies historically. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Witch.
+
+Lich Attributes and Passive Tree Starting Position
+
+As a Witch ascendancy, the Lich is a pure Intelligence class starting with 7 Strength, 7 Dexterity and 15 Intelligence. It starts at the top of the passive tree in the Intelligence zone, near energy shield, chaos, curse and minion clusters.
+
+Lich Signature Weapons and Skills
+
+Sceptres and wands, often with a focus. Common skills include Essence Drain, Contagion, curses such as Despair, minions, and new 1.0 options such as Soul Extraction and Decay.
+
+Lich Playstyle
+
+An undead sorceress beyond mortality. You curse everything, pile on chaos damage and watch enemies explode in chain reactions.
+
+Lich Ascendancy Mechanics and Key Notables
+
+Lich notables reward high energy shield, empower curses, boost chaos damage and make enemies explode. Eternal Life and Soulless Form are among her key notables. An Abyssal Lich variant swaps 13 of her passives for Abyss-themed ones tied to the god Kulemak.
+
+Lich Strengths
+Strong energy shield scaling.
+Excellent curse and chaos synergy.
+Great pack clear from chain explosions.
+Lich Weaknesses
+Heavily reliant on Energy Shield, so losing it quickly is dangerous with Eternal Life.
+Leans on chaos damage, which is less flexible.
+Best Lich Builds
+
+Popular builds are Essence Drain and Contagion chaos builds, curse-stacking casters and energy shield minion hybrids. The Lich's nodes were unchanged in 1.0, so these remain solid, and the new Soul Extraction and Decay skills open up fresh chaos options.
+
+Lich Tree
+
+
+
+
+1.0 Updates
+The description of the 
+Price of Power
+ Ascendancy Passive Skill has been updated to read "Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage". This is not a functional change.
+Lich Ascendancy Passive Nodes
+1. Crystalline Phylactery
+
+Crystalline Phylactery
+
+
+
+100% increased Effect of bonuses gained from Socketed Jewel
+Can Socket a non-Unique Basic Jewel into the Phylactery
+50% more Mana Cost of Skills if you have no Energy Shield
+
+2. Price of Power
+
+Price of Power
+
+
+
+Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage
+
+The wording was updated in 1.0 to make clear that Spells which already consume Power Charges are not affected. This is not a functional change.
+
+3a. Soulless Form
+
+Soulless Form
+
+
+
+10% of Damage taken bypasses Energy Shield
+No inherent Mana regeneration
+Regenerate Mana equal to 6% of maximum Life per second
+
+3b. Eternal Life
+
+Eternal Life
+
+
+
+Your Life cannot change while you have Energy Shield
+
+4. Eldritch Empowerment
+
+Eldritch Empowerment
+
+
+
+Sacrifice 5% of maximum Energy Shield when you Cast a Spell
+Spells for which this Sacrifice was fully made deal 30% more Damage
+Sacrificing Energy Shield does not interrupt Recharge
+
+5a. Rupture the Soul
+
+Rupture the Soul
+
+
+
+Cursed Enemies Killed by you or Allies in your Presence have a 33% chance to Explode, dealing a quarter of their maximum Life as Chaos Damage
+
+5b. Incessant Cacophony
+
+Incessant Cacophony
+
+
+
+You can apply an additional Curse
+Curses you inflict have infinite Duration
+
+6a. Necromantic Conduit
+
+Necromantic Conduit
+
+
+
+While you are not on Low Mana, you and Allies in your Presence have Unholy Might
+Lose 5% of maximum Mana per Second
+
+6b. Blackened Heart
+
+Blackened Heart
+
+
+
+4% increased Magnitude of Unholy Might Buffs you grant per 100 maximum Mana

@@ -1,0 +1,148 @@
+Path of Exile 2
+Guides
+Deadeye Ascendancy Class Guide: Tree & Passives
+PoE 2 
+Deadeye Ascendancy Class Guide: Tree & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+17
+0
+Deadeye Overview
+
+The Deadeye is the Ranger's projectile specialist and one of the most popular ascendancies in Path of Exile 2. It has been in the game since early access launched in December 2024 and was consistently one of the most-played ascendancies throughout early access. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Ranger.
+
+Deadeye Attributes and Passive Tree Starting Position
+
+As a Ranger ascendancy, the Deadeye is a pure Dexterity class starting with 7 Strength, 15 Dexterity and 7 Intelligence. It starts in the lower right of the passive tree in the Dexterity zone, near projectile, evasion, attack speed and bow clusters.
+
+Deadeye Signature Weapons and Skills
+
+Bows and quivers. Signature skills include 
+Lightning Arrow
+, 
+Tornado Shot
+, 
+Ice Shot
+ and 
+Rain of Arrows
+.
+
+Deadeye Playstyle
+
+A sharpshooter who buries the screen under arrows. You move fast, mark priority targets and never miss.
+
+Deadeye Ascendancy Mechanics and Key Notables
+
+Deadeye notables fire additional projectiles, stack Tailwind for movement and attack speed, apply Marks for bonus effects, and stop your attacks from missing. Deadeye is also the Frenzy Charge ascendancy, which matters more in 1.0 because Frenzy Charge sources were removed from the passive tree. 
+Sniper's Mark
+ now grants 1, 2 or 3 Frenzy Charges when consumed on a Normal/Magic, Rare or Unique enemy, which pairs well with Avidity and Thrilling Chase.
+
+Deadeye Strengths
+Screen-wide clear.
+Strong at every budget.
+Very fast mapping.
+Deadeye Weaknesses
+Little added defence.
+Tailwind is lost when you are Hit.
+Best Deadeye Builds
+
+Popular builds include 
+Lightning Arrow
+ and 
+Ice Shot
+. In 1.0, Lightning Arrow attacks faster (100% of base attack speed, up from 90%), while Ice Shot's shards are now fixed at 7, so extra projectiles no longer add more shards.
+
+Deadeye Tree
+
+
+
+
+
+Deadeye Passives
+1. Avidity
+
+Avidity
+
+
+
+50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge
+
+2. Thrilling Chase
+
+Thrilling Chase
+
+
+
+Benefits from consuming Frenzy Charges for your Skills have 50% chance to be doubled
+
+3. Mirage Deadeye
+
+Mirage Deadeye
+
+
+
+Grants Skill: 
+Mirage Deadeye
+
+
+
+4A. Point Blank
+
+Projectiles deal 20% more Hit damage to targets in the first 3.5 metres of their movement, scaling down with distance travelled to reach 0% after 7 metres
+
+4B. Far Shot
+
+Projectiles deal 0% more Hit damage to targets in the first 3.5 metres of their movement, scaling up with distance travelled to reach 20% after 7 metres
+
+5. Endless Munitions
+
+Endless Munitions
+
+
+
+Skills fire an additional Projectile
+
+6. Gathering Winds
+
+Gathering Winds
+
+
+
+Gain Tailwind on Skill use
+
+Tailwind
+
+Tailwind is a stacking Buff which grants 1% increased movement speed, 2% increased Skill Speed, 10% increased Evasion Rating and prevent 1% of Damage from Deflected Hits per stack. Maximum 10 stacks.
+
+In 1.0 the node no longer says "Lose all Tailwind when Hit", because losing Tailwind when Hit is now Tailwind's default behaviour. How the node plays has not changed.
+
+7. Called Shots
+
+Called Shots
+
+
+
+Grants Skill: 
+Called Shots
+
+
+
+8. Bullseye
+
+Bullseye
+
+
+
+Apply 10 Critical Weakness to Enemies when Consuming a Mark on them
+
+Critical Weakness
+
+Each stack of Critical Weakness grants hits against affected targets +1% to Total Critical Hit Chance, and can stack up to 10 times. If not otherwise specified, each stack lasts for 8 seconds.
+
+Critical Weakness was reworked in 1.0 (previously +0.5% per stack, up to 20 stacks, 4 seconds). It now adds to Total Critical Hit Chance, so it no longer scales with increased Critical Hit Chance, and 
+Bullseye
+'s 10 stacks now reach the cap in one go.

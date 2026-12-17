@@ -1,0 +1,151 @@
+Path of Exile 2
+Guides
+Ritualist Ascendancy Class Guide: Tree & Passive Nodes
+PoE 2 
+Ritualist Ascendancy Class Guide: Tree & Passive Nodes
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+7
+0
+Ritualist Overview
+
+The Ritualist is the Huntress ascendancy that finds power through sacrifice, stealing monster modifiers and stacking jewellery. It arrived with the Huntress in patch 0.2.0 (Dawn of the Hunt, April 2025). You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Huntress.
+
+Ritualist Attributes and Passive Tree Starting Position
+
+As a Huntress ascendancy, the Ritualist is a pure Dexterity class starting with 7 Strength, 15 Dexterity and 7 Intelligence. It starts in the lower right of the passive tree in the Dexterity zone, near evasion, bleed, melee and spear clusters. Note that 1.0 removed Bleeding sources from the passive tree, so Bleeding now has to come from skills and gear.
+
+Ritualist Signature Weapons and Skills
+
+Spears, plus an extra ring slot. Common skills include 
+Blood Hunt
+, 
+Rake
+ and bleed-focused spear attacks, plus elemental spear skills now that 
+Wildwood Persistence
+ lets Elemental damage contribute to Bleeding Magnitude.
+
+Ritualist Playstyle
+
+A blood-soaked shaman of the hunt. You sacrifice your foes and yourself for power, wearing your trophies as rings.
+
+Ritualist Ascendancy Mechanics and Key Notables
+
+The Ritualist can sacrifice a rare monster's corpse to gain one of its modifiers, or sacrifice some of her own health for random bonuses. Notables let her equip an additional ring and increase the effect of all her equipped jewellery. In 1.0, Blood Boil was reworked around the new Corrupted Blood debuff (which doubles Life lost from damage, up to half the target's maximum Life), and Wildwood Persistence now grants immunity to Corrupted Blood and lets Elemental damage contribute to Bleeding Magnitude.
+
+Ritualist Strengths
+Huge gear ceiling from the extra ring.
+Unique monster-modifier theft.
+Strong bleed and blood synergy.
+Ritualist Weaknesses
+Gear-dependent.
+Random effects can be inconsistent.
+Best Ritualist Builds
+
+Popular builds are bleed and Blood Hunt builds, ring-stacking builds and Rake spear builds. In 1.0, Rake lost its 100% more Magnitude of Bleeding, but Bleeding itself got stronger (30% base Magnitude, up from 15%, and 8 seconds on monsters), and elemental bleed is a new Ritualist angle thanks to Wildwood Persistence.
+
+Ritualist Tree
+
+
+
+
+1.0 Updates
+The 
+Wildwood Persistence
+ Ascendancy Passive Skill now additionally grants immunity to Corrupted Blood and Elemental Damage also contributes to Bleeding Magnitude.
+The 
+Mind Phylacteries
+ Ascendancy Passive Skill now consumes 20% of maximum Mana to trigger Charms with insufficient charges (previously 25%).
+The 
+Blood Boil
+ skill granted by the 
+Corrupted Lifeforce
+ Ascendancy Passive Skill has been reworked. Applying Blood Boils now cause targets to take 0.2-0.3% of their Corrupted Blood as Physical Damage over 1 second per Blood Boil, and Blood Boil pops when targets die now inflict Corrupted Blood on surrounding enemies equal to 2% of the slain target's maximum Life.
+Ritualist Passives
+1. Unfurled Finger
+
+Unfurled Finger
+
+
+
++1 Ring Slot
+
+2. Mystic Attunement
+
+Mystic Attunement
+
+
+
+25% increased bonuses gained from Equipped Rings and Amulets
+
+3. Wildwood Persistence
+
+Wildwood Persistence
+
+
+
+10% increased Life Recovery Rate per 5% missing Unreserved Life
+Immune to Corrupted Blood
+Elemental Damage also contributes to Bleeding Magnitude
+
+4. Intricate Sigils
+
+Intricate Sigils
+
+
+
++1 Charm Slot
+20% more Charm Charges gained
+
+The maximum number of Charm Slots was raised to 6 in 1.0 (previously 3), so this extra slot now stacks with more Charm Slot sources from gear.
+
+5. Mind Phylacteries
+
+Mind Phylacteries
+
+
+
+Can instead consume 20% of maximum Mana to trigger Charms with insufficient charges
+
+6. As the Whispers Demand
+
+As the Whispers Demand
+
+
+
+Grants Skill: 
+Ritual Sacrifice
+
+
+
+7. Devotion to the King
+
+Devotion to the King
+
+
+
+Grants Skill: 
+Queen's Procession
+
+
+
+While active, Queen's Procession turns you into a locust swarm whenever you Sprint, dealing Physical Attack damage around you every 0.5 seconds. Each time the swarm hits, you take some Physical damage and gain a stack of Swarm's Advance (up to 50), and each stack gives the swarm 2% more damage. Damage from other sources won't Heavy Stun you or interrupt your sprint.
+
+8. Corrupted Lifeforce
+
+Corrupted Lifeforce
+
+
+
+Grants Skill: 
+Blood Boil
+
+
+
+You deal 15% more Damage to Enemies affected by Blood Boils
+
+Blood Boil was reworked in 1.0. Each Blood Boil now makes the target take 0.2-0.3% of its Corrupted Blood as Physical damage over 1 second, and when a target with Blood Boils dies, the pop inflicts Corrupted Blood on nearby enemies equal to 2% of the slain target's maximum Life. Corrupted Blood is now a debuff that doubles Life lost from taking damage, up to half of maximum Life.

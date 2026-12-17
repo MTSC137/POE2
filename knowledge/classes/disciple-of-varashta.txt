@@ -1,0 +1,180 @@
+Path of Exile 2
+Guides
+Disciple of Varashta Ascendancy Class Guide: Tree & Passives
+PoE 2 
+Disciple of Varashta Ascendancy Class Guide: Tree & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+7
+0
+Disciple of Varashta Overview
+
+The Disciple of Varashta is the Sorceress's summoner ascendancy, commanding up to three invulnerable Djinn that blend spellcasting with minion damage. It was added in the 0.4.0 update in December 2025 and received major buffs in 0.5. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Sorceress.
+
+Disciple of Varashta Attributes and Passive Tree Starting Position
+
+As a Sorceress ascendancy, the Disciple of Varashta is a pure Intelligence class starting with 7 Strength, 7 Dexterity and 15 Intelligence. It starts at the top of the passive tree in the Intelligence zone, near minion, spell, energy shield and cooldown clusters.
+
+Disciple of Varashta Signature Weapons and Skills
+
+Staves, wands or sceptres. The core skills are the Djinn command skills, such as 
+Kelari, the Tainted Sands
+, 
+Navira, the Last Mirage
+, and 
+Ruzhan, the Blazing Sword
+, supported by 
+Frost Bomb
+, 
+Elemental Weakness
+, and 
+Pain Offering
+.
+
+Disciple of Varashta Playstyle and Vibe
+
+A desert sorceress with genie lieutenants. You set up curses and exposure, then fire off Djinn commands for burst, mixing a caster's control with a summoner's safety.
+
+Disciple of Varashta Ascendancy Mechanics and Key Notables
+
+Each Djinn is unlocked through a Barya node: Kelari (sand) inflicts Critical Weakness and stacks single-target damage, Navira (water and cold) fractures Chilled Ground for big area damage, and Ruzhan (fire) lays down trap fields of fire tornadoes. 
+The Fourth Teaching
+ notable reduces energy shield recharge delay and speeds up recharge at low energy shield. As of 1.0, 
+Kelari's Malediction
+ spawns beetles faster with Cooldown Recovery Speed instead of being slowed down by Skill Effect Duration.
+
+Disciple of Varashta Strengths
+Djinn can't die, so there is no resummoning.
+Excellent league starter with few required skill gems.
+Strong energy shield sustain.
+Disciple of Varashta Weaknesses
+Bossing rotations are long and button-heavy.
+Damage depends on command skill cooldowns.
+Best Disciple of Varashta Builds
+
+Popular builds are Kelari crit Djinn, Navira's Fracturing cold clear, Ruzhan's Gambit fire, and Djinn plus spectre hybrids.
+
+Disciple of Varashta Tree
+
+
+
+
+
+
+
+
+
+
+
+
+
+1.0 Updates
+The Kelari's Malediction Skill granted by the 
+Kelari's Malediction
+ Ascendancy Passive Skill no longer scales its beetle spawning frequency negatively with increased Skill Effect Duration. It instead now scales with Cooldown Recovery Speed.
+The Ruzhan's Trap Ascendancy Passive Skill and the Skill it grants have been renamed to "
+Ruzhan's Gambit
+".
+Disciple of Varashta Passives
+1a. The Fourth Teaching
+
+The Fourth Teaching
+
+
+
+-1 second to base  Energy Shield Recharge delay
+40% more Energy Shield Recharge Rate while on Low Energy Shield
+
+1b. Sacred Rituals
+
+Sacred Rituals
+
+
+
+60% of your current Energy Shield is added to your Armour for determining your Physical Damage Reduction from Armour
+
+2. Varashta's Intuition
+
+Varashta's Intuition
+
+
+
+100% of Elemental Damage is taken from Mana before Life
+
+3. Instruments of Power
+
+Instruments of Power
+
+
+
+You can equip a Focus while wielding a Staff
+50% reduced bonuses gained from Equipped Focus
+
+4. Baryanic Leylines
+
+Baryanic Leylines
+
+
+
+Non-Unique Time-Lost Jewels have 40% increased radius
+
+5. Ruzhan, the Blazing Sword
+
+Ruzhan, the Blazing Sword
+
+
+
+5a. 
+Ruzhan's Gambit
+
+5b. 
+Ruzhan's Reckoning
+
+5c. 
+Ruzhan's Fury
+
+
+
+Ruzhan's Trap was renamed to Ruzhan's Gambit in 1.0.
+
+6. Navira, the Last Mirage
+
+Navira, the Last Mirage
+
+
+
+6a. 
+Navira's Fracturing
+
+6b. 
+Navira's Oasis
+
+6c. 
+Navira's Well
+
+
+
+7. Kelari, the Tainted Sands
+
+Kelari, the Tainted Sands
+
+
+
+7a. 
+Kelari's Judgment
+
+7b. 
+Kelari's Malediction
+
+7c. 
+Kelari's Deception
+
+
+
+As of 1.0, 
+Kelari's Malediction
+ spawns beetles faster with Cooldown Recovery Speed. Skill Effect Duration no longer slows it down.

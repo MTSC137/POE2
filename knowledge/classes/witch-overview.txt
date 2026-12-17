@@ -1,0 +1,236 @@
+Path of Exile 2
+Guides
+Witch Guide - Overview, Skills, and Ascendancies
+PoE 2 
+Witch Guide - Overview, Skills, and Ascendancies
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+61
+Witch Overview
+
+The Witch is Path of Exile 2's occultist, commanding minion armies and casting chaos, bone and curse magic. She has been playable since early access launched in December 2024, was reworked further in the 1.0 release, and is one of the most beginner-friendly classes in the game.
+
+Witch Attributes and Passive Tree Starting Position
+
+The Witch is a pure Intelligence class, starting with 7 Strength, 7 Dexterity and 15 Intelligence. She starts at the top of the passive tree in the Intelligence zone, sharing the region with the Sorceress but with her own starting nodes. Nearby clusters favour minions, chaos damage, curses, energy shield and Spirit.
+
+Witch Signature Weapons and Skills
+
+Sceptres and wands, often with a focus offhand. Signature skills include Raise Zombie, Skeletal Arsonists, Spectres, Bonestorm, Contagion, Essence Drain, Unearth, curses such as Despair, and the new 1.0 Soul Extraction and Raging Spirits.
+
+Witch Playstyle
+
+Dark, methodical and commanding. Minions fight for you and resummon when they die, while you curse targets, raise corpses for temporary allies and pick off enemies with chaos and bone spells. Each minion type also has a Command Skill you can trigger.
+
+Witch Strengths
+Minions let you fight from a safe distance.
+Smooth, forgiving campaign experience.
+Huge range of archetypes: summoner, chaos and Decay damage-over-time, fire caster, Blood Mage crit and leech spells, and physical bone builds.
+Witch Weaknesses
+Low base defences; she relies on energy shield and minions to stay safe.
+Minion builds can feel slow until scaled.
+Spirit limits how many permanent minions and buffs you can run.
+Best Witch Builds
+
+Popular archetypes are minion summoners (now including Infernal Hound packs and the Demon Magus), chaos and Decay damage-over-time casters, Pyromantic Pact fire casters, Blood Mage crit and leech spellcasters, and Abyssal Lich spell echo builds.
+
+Witch Skill Gems
+Tier 1
+Skeletal Sniper
+
+
+Unearth
+
+
+Contagion
+
+
+Tier 3
+Enfeeble
+
+
+Skeletal Arsonist
+
+
+Bone Cage
+
+
+Essence Drain
+
+
+Tier 5
+Raise Zombie
+
+
+Skeletal Frost Mage
+
+
+Pain Offering
+
+
+Bonestorm
+
+
+Tier 7
+Detonate Dead
+
+
+Vulnerability
+
+
+Bind Spectre
+
+
+Profane Ritual
+
+
+Tier 9
+Skeletal Reaver
+
+
+Despair
+
+
+Dark Effigy
+
+
+Tier 11
+Skeletal Storm Mage
+
+
+Bone Offering
+
+
+Hexblast
+
+
+Soul Extraction
+
+
+Tier 13
+Skeletal Brute
+
+
+Skeletal Cleric
+
+
+Soul Offering
+
+
+Spirit Gems
+Tier 4
+Raging Spirits
+
+
+Grim Feast
+
+
+Withering Presence
+
+
+Ravenous Swarm
+
+
+Tier 8
+Barrier Invocation
+
+
+Cast on Minion Death
+
+
+Blasphemy
+
+
+Tier 14
+Cast on Critical
+
+
+Sacrifice
+
+
+Witch Ascendancy Classes
+
+The Witch has three Trial ascendancies: the Blood Mage, who pays for spells with life; the Infernalist, who wields demonic fire and hellhounds; and the Lich, who cheats death through energy shield and curses. A fourth, the Abyssal Lich, is a hidden variant of the Lich unlocked in the endgame. You choose one of the first three after completing your first Ascendancy Trial.
+
+Infernalist
+
+
+
+
+Go to Ascendancy Page
+
+The Infernalist has a ton of passives that empower your character or army. 
+Loyal Hellhound
+ summons an Infernal Hound you can Command to charge and explode, 
+Loyal Pack
+ adds two more, and 
+Pyromantic Pact
+ turns extra Mana spent on spells into extra Fire damage.
+
+In 1.0 you can also summon a Demon Magus that casts your socketed Spells through 
+Vassal of K'Tash
+, and pick one of three Covenant area buffs (Beidat, Ghorr or K'Tash) through 
+Infernal Covenant
+.
+
+Blood Mage
+
+
+
+
+Go to Ascendancy Page
+
+The Blood Mage is all about using your Life as a resource. Your Spells gain a high base Critical Hit chance, you leech Life based on the damage of your Spells, and 1.0 adds blood skills such as 
+Exsanguinate
+, Blood Reservoir and Dominate, which turns slain Cursed monsters into temporary minions via 
+Dominion of Blood
+.
+
+If you want to be more defensive, you can take a passive that gives you extra maximum Life based on the Energy Shield of your Body Armour.
+
+Lich
+
+
+
+
+Go to Ascendancy Page
+
+The Lich is able to obtain 
+Eternal Life
+ itself, harnessing the power of Energy Shield to prevent Life from changing. This Ascendancy can also invest heavily into Mana to benefit from a powerful Chaos Damage buff for herself and her allies.
+
+Abyssal Lich
+
+Go to Ascendancy Page
+
+The Abyssal Lich is a hidden version of the Lich unlocked by defeating the Vessel of Kulemak in the Black Cathedral. It swaps minion support for personal spell power: 
+Steward of Kulemak
+ echoes your spells with Abyssal Apparition, and 
+Umbral Well
+ turns Skeletal Minions into Umbral Soul buffs.
+
+Find the Best Witch Builds for PoE 2
+
+Check out Witch builds from our team of partners and creators
+
+Explore our Witch Builds!
+Table of Contents
+1. Witch Overview
+Witch Attributes and Passive Tree Starting Position
+Witch Signature Weapons and Skills
+Witch Playstyle
+Witch Strengths
+Witch Weaknesses
+Best Witch Builds
+2. Witch Skill Gems
+Spirit Gems
+3. Witch Ascendancy Classes
+Infernalist
+Blood Mage
+Lich
+Abyssal Lich
+Back to top

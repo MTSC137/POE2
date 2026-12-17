@@ -1,106 +1,64 @@
 document.addEventListener('DOMContentLoaded', () => {
-  // 1. Live Search & Category Filtering
   const searchInput = document.getElementById('guideSearch');
   const filterBtns = document.querySelectorAll('#filterPills .pill-btn');
   const cards = document.querySelectorAll('.guide-card');
-  const buildSection = document.getElementById('section-builds');
-  const systemSection = document.getElementById('section-systems');
-  const buildCountEl = document.getElementById('buildCount');
-  const systemCountEl = document.getElementById('systemCount');
+  const buildSec = document.getElementById('section-builds');
+  const sysSec = document.getElementById('section-systems');
+  const buildCount = document.getElementById('buildCount');
+  const sysCount = document.getElementById('systemCount');
   const emptyState = document.getElementById('emptyState');
-
   let activeFilter = 'all';
 
   function applyFilters() {
-    const query = searchInput.value.trim().toLowerCase();
-    let visibleBuilds = 0;
-    let visibleSystems = 0;
-
+    const q = searchInput.value.trim().toLowerCase();
+    let b = 0, s = 0;
     cards.forEach(card => {
       const tags = (card.dataset.tags || '').toLowerCase();
       const group = card.dataset.group || '';
-      const text = card.textContent.toLowerCase();
-
-      const matchFilter = activeFilter === 'all' || tags.includes(activeFilter);
-      const matchQuery = !query || text.includes(query) || tags.includes(query);
-      const show = matchFilter && matchQuery;
-
+      const show = (activeFilter === 'all' || tags.includes(activeFilter)) && (!q || card.textContent.toLowerCase().includes(q) || tags.includes(q));
       card.style.display = show ? 'flex' : 'none';
-      if (show) {
-        if (group === 'build') visibleBuilds++;
-        if (group === 'system') visibleSystems++;
-      }
+      if (show) { if (group === 'build') b++; else s++; }
     });
-
-    buildSection.style.display = visibleBuilds > 0 ? 'block' : 'none';
-    systemSection.style.display = visibleSystems > 0 ? 'block' : 'none';
-    buildCountEl.textContent = `${visibleBuilds} Guides`;
-    systemCountEl.textContent = `${visibleSystems} Guides`;
-
-    emptyState.style.display = (visibleBuilds + visibleSystems === 0) ? 'block' : 'none';
+    buildSec.style.display = b ? 'block' : 'none';
+    sysSec.style.display = s ? 'block' : 'none';
+    buildCount.textContent = `${b} Guides`;
+    sysCount.textContent = `${s} Guides`;
+    emptyState.style.display = (b + s === 0) ? 'block' : 'none';
   }
 
   searchInput.addEventListener('input', applyFilters);
+  filterBtns.forEach(btn => btn.addEventListener('click', () => {
+    filterBtns.forEach(x => x.classList.remove('active'));
+    btn.classList.add('active');
+    activeFilter = btn.dataset.filter;
+    applyFilters();
+  }));
 
-  filterBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      filterBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      activeFilter = btn.dataset.filter;
-      applyFilters();
-    });
+  document.addEventListener('keydown', e => {
+    if (e.key === '/' && document.activeElement !== searchInput) { e.preventDefault(); searchInput.focus(); }
   });
 
-  // Keyboard shortcut "/" to focus search
-  document.addEventListener('keydown', (e) => {
-    if (e.key === '/' && document.activeElement !== searchInput) {
-      e.preventDefault();
-      searchInput.focus();
-    }
-  });
-
-  // 2. Subtle Wraeclast Ember Particles Background
+  // Subtle ember particles
   const canvas = document.getElementById('emberCanvas');
   if (canvas && canvas.getContext) {
     const ctx = canvas.getContext('2d');
-    let width = (canvas.width = window.innerWidth);
-    let height = (canvas.height = window.innerHeight);
-
-    const colors = ['rgba(212, 168, 83, ', 'rgba(225, 45, 57, ', 'rgba(168, 85, 247, '];
-    const particles = Array.from({ length: 38 }, () => ({
-      x: Math.random() * width,
-      y: Math.random() * height,
-      r: Math.random() * 1.8 + 0.6,
-      vx: (Math.random() - 0.5) * 0.25,
-      vy: -(Math.random() * 0.35 + 0.12),
-      alpha: Math.random() * 0.55 + 0.15,
-      color: colors[Math.floor(Math.random() * colors.length)]
+    let w = (canvas.width = window.innerWidth), h = (canvas.height = window.innerHeight);
+    const cols = ['rgba(212,168,83,', 'rgba(225,45,57,', 'rgba(168,85,247,'];
+    const pts = Array.from({ length: 30 }, () => ({
+      x: Math.random() * w, y: Math.random() * h, r: Math.random() * 1.6 + 0.6,
+      vx: (Math.random() - 0.5) * 0.22, vy: -(Math.random() * 0.3 + 0.1),
+      a: Math.random() * 0.5 + 0.15, c: cols[Math.floor(Math.random() * cols.length)]
     }));
-
-    window.addEventListener('resize', () => {
-      width = canvas.width = window.innerWidth;
-      height = canvas.height = window.innerHeight;
-    });
-
-    function animate() {
-      ctx.clearRect(0, 0, width, height);
-      for (const p of particles) {
-        p.x += p.vx;
-        p.y += p.vy;
-        if (p.y < -10) {
-          p.y = height + 10;
-          p.x = Math.random() * width;
-        }
-        if (p.x < -10) p.x = width + 10;
-        if (p.x > width + 10) p.x = -10;
-
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = `${p.color}${p.alpha})`;
-        ctx.fill();
+    window.addEventListener('resize', () => { w = canvas.width = window.innerWidth; h = canvas.height = window.innerHeight; });
+    (function loop() {
+      ctx.clearRect(0, 0, w, h);
+      for (const p of pts) {
+        p.x += p.vx; p.y += p.vy;
+        if (p.y < -10) { p.y = h + 10; p.x = Math.random() * w; }
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = `${p.c}${p.a})`; ctx.fill();
       }
-      requestAnimationFrame(animate);
-    }
-    animate();
+      requestAnimationFrame(loop);
+    })();
   }
 });

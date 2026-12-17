@@ -1,0 +1,242 @@
+Path of Exile 2
+Guides
+Infernalist Ascendancy Class Guide: Tree & Passives
+PoE 2 
+Infernalist Ascendancy Class Guide: Tree & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+24
+Infernalist Overview
+
+The Infernalist is a Witch ascendancy that draws on demonic fire, a loyal hellhound and a powerful Demon Form. It has been in the game since early access launched in December 2024 and is a long-standing league-starter favourite. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Witch.
+
+Infernalist Attributes and Passive Tree Starting Position
+
+As a Witch ascendancy, the Infernalist is a pure Intelligence class starting with 7 Strength, 7 Dexterity and 15 Intelligence. It starts at the top of the passive tree in the Intelligence zone, near minion, fire, spell and energy shield clusters.
+
+Infernalist Signature Weapons and Skills
+
+Sceptres and wands, often with a focus. Common skills include fire spells, Skeletal Arsonists, 
+Summon Infernal Hound
+, 
+Demon Magus
+, 
+Demon Form
+ and the Covenant skills.
+
+Infernalist Playstyle and Vibe
+
+A demonologist burning everything in reach. Your hellhound pack fights at your side while you pour your Mana into hellfire and transform into a demon.
+
+Infernalist Ascendancy Mechanics and Key Notables
+
+The Infernalist summons an Infernal Hound through 
+Loyal Hellhound
+, which you can Command to charge a target and explode for Fire damage, and 
+Loyal Pack
+ adds two more hounds. 
+Pyromantic Pact
+ makes your spells cost more Mana in exchange for extra Fire damage based on your current Mana. 
+Demonic Possession
+ grants Demon Form, which ramps cast speed and damage over time while draining your life. 
+Vassal of K'Tash
+ summons a Demon Magus that casts your socketed Spells, and 
+Infernal Covenant
+ lets you pick one of three Covenant area buffs.
+
+Infernalist Strengths
+Strong fire damage and minion support.
+The Covenant choice lets you lean into spells, damage over time or minions.
+Very strong league starter.
+Infernalist Weaknesses
+Demon Form's escalating self-damage needs management.
+Heavily fire-focused.
+Best Infernalist Builds
+
+Strong 1.0 directions are Pyromantic Pact fire casters with Demon Form, Infernal Hound pack and Demon Magus minion builds, and builds built around one of the three Covenants.
+
+Infernalist Tree
+
+
+
+
+1.0 Updates
+The 
+Pyromantic Pact
+ Ascendancy Passive Skill has been reworked, it now grants the Pyromantic Pact Skill, and Gain 5% of Damage as Extra Fire Damage. The Skill causes your Non-Channelling Spells to cost additional Mana based on your maximum Mana and deal extra Fire damage based on your current Mana, both doubled while you have High Mana.
+The Summoned Infernal Hound granted by the 
+Loyal Hellhound
+ Ascendancy Passive Skill is no longer considered a Companion, and now has a Command Skill to Command the Minion to charge at a target and explode dealing Fire damage.
+Added a new Ascendancy Passive Skill, 
+Loyal Pack
+, which grants Summon 2 additional Infernal Hounds. This requires Loyal Hellhound to allocate.
+Added a new Ascendancy Passive Skill, 
+Vassal of K'Tash
+, which grants the Summon Demon Magus Skill. This Skill Summons a Reviving Demon Magus which casts socketed Spells.
+Added a new multi-choice Ascendancy Passive Skill, 
+Infernal Covenant
+. These Covenant Skills are area Buffs which consume a percentage of a resource to Buff you and Allies in the area. The choices are Covenant of Beidat, Covenant of Ghorr and Covenant of K'Tash.
+The 
+Beidat's Gaze
+, 
+Beidat's Hand
+, and 
+Beidat's Will
+ Ascendancy Passive Skills each now reserve 33% of Maximum Life (previously 25%).
+The 
+Altered Flesh
+ Ascendancy Passive Skill now grants 15% of Physical Damage is taken as Fire Damage (previously 20% of Physical Damage is taken as Chaos Damage).
+The Bringer of Flame, Grinning Immolation and Seething Body Ascendancy Passive Skills have been removed.
+Infernalist Passives
+1. Altered Flesh
+
+Altered Flesh
+
+
+
+15% of Physical Damage taken as Fire Damage
+20% of Lightning Damage taken as Fire Damage
+20% of Cold Damage taken as Fire Damage
+
+In 1.0 the Physical line changed from 20% of Physical Damage taken as Chaos Damage to 15% taken as Fire Damage, so all three conversions now feed into Fire.
+
+2. Beidat's Gaze
+
+Beidat's Gaze
+
+
+
+Reserves 33% of Life
++1 to Maximum Mana per 6 Maximum Life
+
+3. Beidat's Will
+
+Beidat's Will
+
+
+
+Reserves 33% of Life
++1 to Maximum Spirit per 25 Maximum Life
+
+4. Beidat's Hand
+
+Beidat's Hand
+
+
+
+Reserves 33% of Life
++1 to Maximum Energy Shield per 8 Maximum Life
+
+All three Beidat's notables reserve 33% of Life in 1.0 (previously 25%).
+
+5. Demonic Possession
+
+Demonic Possession
+
+
+
+Grants Skill: 
+Demon Form
+
+
+
+6. Mastered Darkness
+
+Mastered Darkness
+
+
+
+Demonflame has no maximum
+
+7. Loyal Hellhound
+
+Loyal Hellhound
+
+
+
+Grants Skill: 
+Summon Infernal Hound
+
+
+
+In 1.0 the Infernal Hound is no longer a Companion. It now has a Command Skill that makes it charge at a target and explode for Fire damage. As a regular minion it revives after 7.5 seconds rather than the new 15-second Companion timer.
+
+8. Loyal Pack
+
+Loyal Pack
+
+
+
+Summon 2 additional Infernal Hounds
+
+New in 1.0. Requires Loyal Hellhound.
+
+9. Vassal of K'Tash
+
+Vassal of K'Tash
+
+
+
+Grants Skill: 
+Demon Magus
+
+
+
+New in 1.0. Summons a Reviving Demon Magus that casts the Spells you socket into the skill.
+
+10. Pyromantic Pact
+
+Pyromantic Pact
+
+
+
+Gain 5% of Damage as Extra Fire Damage
+Grants Skill: Pyromantic Pact
+
+Reworked in 1.0. The Pyromantic Pact skill makes your Non-Channelling Spells cost additional Mana based on your maximum Mana and deal extra Fire damage based on your current Mana, both doubled while you have High Mana. The old Infernal Flame mechanic is gone.
+
+11. Infernal Covenant
+
+Infernal Covenant
+
+
+
+Multi-choice Passive
+
+Surrender to Beidat: Grants Skill: Covenant of Beidat
+Surrender to Ghorr: Grants Skill: Covenant of Ghorr
+Surrender to K'Tash: Grants Skill: Covenant of K'Tash
+
+New in 1.0. Each Covenant is an area Buff that drains a resource while active and buffs you and Allies inside it. Covenant of Beidat drains Mana, sacrifices your Undead Minions on cast for Tribute of Beidat, and gives more Spell Damage and Mana on Kill. Covenant of Ghorr drains Life to spawn Withering Bloatflies and gives more Damage over Time and Life on Kill. Covenant of K'Tash drains Energy Shield, stops its Recharge, and gives more Minion Damage, Energy Shield on Kill and Souls for your minions. The selected option can be reallocated at any time.
+
+Explore our Infernalist Builds!
+
+Go to Infernalist Builds
+Table of Contents
+1. Infernalist Overview
+Infernalist Attributes and Passive Tree Starting Position
+Infernalist Signature Weapons and Skills
+Infernalist Playstyle and Vibe
+Infernalist Ascendancy Mechanics and Key Notables
+Infernalist Strengths
+Infernalist Weaknesses
+Best Infernalist Builds
+2. Infernalist Tree
+3. 1.0 Updates
+4. Infernalist Passives
+1. Altered Flesh
+2. Beidat's Gaze
+3. Beidat's Will
+4. Beidat's Hand
+5. Demonic Possession
+6. Mastered Darkness
+7. Loyal Hellhound
+8. Loyal Pack
+9. Vassal of K'Tash
+10. Pyromantic Pact
+11. Infernal Covenant
+Back to top

@@ -1,0 +1,255 @@
+Path of Exile 2
+Guides
+Knight - Duelist Ascendancy Class Overview, Tree, & Passives
+PoE 2 
+Knight - Duelist Ascendancy Class Overview, Tree, & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+3
+0
+Knight Overview
+
+The Knight is an Ascendancy Class for the Duelist Class, a DEX / STR hybrid class that starts on the bottom of the Passive Tree, similar to the Mercenary.
+
+The Knight is one of the two Duelist Ascendancies added in the Path of Exile 2 1.0 Full Release, alongside the Master-at-Arms.
+
+While the Duelist specializes in Swords and Stances to swap between different bonus effects, the Knight specializes in:
+
+Buffing/Summoning Allies
+Spend Glory for unique effects
+Banners
+Generating Valour to become 
+Honourbound
+
+
+Knight Tree
+
+
+
+
+Knight Passives
+
+
+
+
+
+
+
+1. Honourbound
+
+Grants Skill: Honourbound Blade
+
+Gain 4 Valour every 2 seconds while a Rare or Unique monster is in your Presence
+Gain 4 Valour per 10 Glory consumed
+Honourbound Blade
+
+
+
+
+Attack
+
+Trigger, Melee, AoE
+
+Level: 15
+Requires: Level 64
+
+Generate Valour in combat to become Honourbound, causing your Strikes to consume Valour to launch forward Waves of Justice.
+
+Become Honourbound on reaching maximum Valour
+While Honourbound, Strikes Consume 5 Valour to Trigger Waves of Justice
+Cannot gain Valour while Honourbound
+Count as having maximum Valour while Honourbound
+2. Oathsworn
+
+Requires Honourbound
+
+When you become Honourbound, gain a random non-damaging Shrine buff for 20 seconds
+3. Lead the Crusade
+
+Requires Glorious Entrance or Bannerlord
+
+Skills which require Glory generate 3 Glory every 2 seconds
+
+Select One:
+
+Crusade of Justice
+15% more Damage while a single Rare or Unique enemy is in your Presence
+15% less Damage taken while Surrounded
+Crusade of Faith
+15% more Damage while Surrounded
+15% less Damage taken while a single Rare or Unique enemy is in your Presence
+4. Glorious Entrance
+
+Grants Skill: Liberator's Chariot
+
+
+
+
+Liberator's Chariot
+
+Banner
+
+Attack, Melee, AoE, Physical, Duration, Channelling, Travel, Conditional
+
+Level: 15
+Cost: 7.2 Mana per second
+Added Attack Time: +0.10s
+Attack Damage: 558%
+Requires: Level 64
+
+Build Glory by Attacking enemies. When you have maximum Glory, you may Channel to ride into battle on the Liberator's Chariot, causing significant Stun buildup, pushing through enemies and exploding when crashing into obstacles that cannot be pushed. Provides a Banner Aura while Channelling which is placed when the charge ends.
+
+This Skill generates 50% less Glory from Unique Monsters
+Requires 100 Glory to use
+This Skill generates 100% of Monster Power as Glory when you Hit with an Attack
+400% more Stun buildup
+Charge speed is affected by Movement Speed modifiers instead of Attack Speed modifiers
+30% increased Movement Speed while Charging
+Standards are Triggered while Charging with 100% increased Cooldown Recovery Rate
+5. Righteous Bastion
+Gain Guard for 4 seconds equal to 25% of Damage Blocked
+6. Esteemed Mentor
+
+Grants Skill: Summon Squire
+
+
+
+
+Summon Squire
+
+Minion
+
+Companion, Persistent, Meta
+
+Level: 15
+Requires: Level 64
+
+Summon a Reviving Companion to aid you in combat. Your Squire can be given equipment in the Skills Panel and will use socketed Skills.
+
+Squire is one level lower than you
+Squire has 90 to all Attributes
+Squire has +25 to each Attribute per Socketed Gem which requires that Attribute, doubled for Single-Attribute Gems
+Can only use Non-Talisman Melee Martial Weapons
+Can only use Melee Attacks, Warcries and Marks
+Cannot use Skills granted by Equipment
+Squire deals 20% more Damage for each different Skill they have used in the past 8 seconds
+Squire takes 80% less Damage
+Increases and Reductions to Squire's maximum Life instead apply to Toughness
+Squire has +30% to all Elemental Resistances
+
+Additional Effects From Quality:
+
+Squire has 0(0-20) to all Attributes
+
+
+
+
+7. Bannerlord
+
+Select One:
+
+Grants Skill: Maraketh Standard
+Grants Skill: Karui Standard
+Grants Skill: Vaal Standard
+Grants Skill: Ezomyte Standard
+Grants Skill: Kalguuran Standard
+7.1 Maraketh Standard
+
+
+
+
+Attack
+
+Buff, Persistent, Trigger, AoE, Duration
+
+Level: 15
+Requires: Level 64
+
+Your placed Banners periodically kick up Whirlwinds, Slowing enemies and Blinding them in its area of effect. Entering or leaving the Whirlwind collapses it, dealing damage, causing Knockback and Buffing nearby Allies.
+
+Create 3 Whirlwinds when you place a Banner
+Placed Banners create a Whirlwind every 2.2 seconds
+Placed Banners add a stage to a Whirlwind in their area every second
+Modifiers to Cooldown Recovery Rate also apply to Whirlwind creation and stage gain frequency
+7.2 Karui Standard
+
+
+
+
+Attack
+
+Buff, Persistent, Trigger, Melee, Slam, AoE, Duration
+
+Level: 15
+Requires: Level 64
+
+Your placed Banners periodically thrust Earthen protrusions from the ground. Warcries performed near these protrusions will cause them to shatter, Slamming surrounding enemies and Buffing nearby Allies.
+
+Create 3 Earthen Protrusions when you place a Banner
+Placed Banners create an Earthen Protrusion every 1.4 seconds
+Modifiers to Cooldown Recovery Rate also apply to Earthen Protrusion frequency
+7.3 Vaal Standard
+
+
+
+
+Spell
+
+Buff, Persistent, Trigger, AoE, Physical, Duration
+
+Level: 15
+Requires: Level 64
+
+Your placed Banners periodically forms fields of Blood Ground, dealing damage over time to enemies in its area of effect, and Buffing Allies that enter them for a short time.
+
+Create 2 Blood Fields when you place a Banner
+Placed Banners create a Blood Field every 8 seconds
+Modifiers to Cooldown Recovery Rate also apply to Blood Field frequency
+7.4 Ezomyte Standard
+
+
+
+
+Buff
+
+Persistent, AoE, Aura, Meta
+
+Level: 15
+Requires: Level 64
+
+Your placed Banners apply the socketed Curse Skill to any enemies within their area.
+
+Banner Auras also apply socketed Curse Skills to enemies
+Supported Curses have 20% less Magnitudes
+
+Additional Effects From Quality:
+
+Supported Curses have 0(0-5)% more Magnitudes
+7.5 Kalguuran Standard
+
+
+
+
+Attack
+
+Buff, Persistent, Trigger, AoE, Lightning, Duration, Hazard
+
+Level: 15
+Requires: Level 64
+
+Your placed Banners periodically mark the ground with runes. These Runemarks explode when enemies approach dealing Attack damage that is not based on your Weapon's damage, applying Electrocution Buildup, and Buffing nearby Allies.
+
+Create 6 Runemarks when you place a Banner
+Placed Banners creates a Runemark every 0.75 seconds
+Modifiers to Cooldown Recovery Rate also apply to Runemark frequency
+Further Reading
+
+To learn more about Path of Exile 2, or to find a Knight Build, check out some of our guides below:
+
+PoE 2 Beginner Guide
+PoE 2 Build Guides
+PoE 2 Knight Build Guides

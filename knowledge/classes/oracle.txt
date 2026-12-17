@@ -1,0 +1,161 @@
+Path of Exile 2
+Guides
+Oracle Ascendancy Class Guide: Tree & Passives
+PoE 2 
+Oracle Ascendancy Class Guide: Tree & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+4
+0
+Oracle Overview
+
+The Oracle is the Druid's offensive, build-bending ascendancy, themed around visions of your future self. It launched with the Druid in patch 0.4.0. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Druid.
+
+Oracle Attributes and Passive Tree Starting Position
+
+As a Druid ascendancy, the Oracle is a Strength/Intelligence hybrid starting with 11 Strength, 7 Dexterity and 11 Intelligence. It starts in the upper left of the passive tree, between the Strength and Intelligence zones, and gains its own hidden nodes in the Druid's part of the tree.
+
+Oracle Signature Weapons and Skills
+
+The Oracle uses the Druid's Talisman, but some builds may specialize in casting, using things like Wands, Sceptres, and Staves instead. Common skills include plant spells, 
+Comet
+, 
+Thunderstorm
+, 
+Rake
+ in Wolf form and 
+Wolf Pack
+.
+
+Oracle Playstyle and Vibe
+
+A prophetic planner. The Oracle rewards players who enjoy theorycrafting passive trees and timing their burst, whether as a one-button caster or a crit-heavy werewolf.
+
+Oracle Ascendancy Mechanics and Key Notables
+
+The Unseen Path
+ reveals a suite of Oracle-only passive nodes in the Druid's part of the tree. 
+Entwined Realities
+ lets you skip pathing nodes to reach powerful notables, 
+The Lesser Harm
+ adds a defensive buffer and 
+Forced Outcome
+ turns Hits that can crit into guaranteed Critical Hits, at the cost of 50% less Critical Damage Bonus for each re-roll. With 1.0 adding 37 new Totem passives to the Druid area, 
+Unnamed Heartwood
+ and 
+Harmony Within
+ (which now also gives totem skills 50% increased Cost Efficiency) make the Oracle a strong totem ascendancy too.
+
+Oracle Strengths
+Unmatched passive tree flexibility.
+Guaranteed Critical Hits from 
+Forced Outcome
+, which matter even more now that 1.0 removed most crit chance from the passive tree.
+Supports casters, wolves and minion hybrids.
+Oracle Weaknesses
+Harder to plan; you need to know which hidden nodes to take.
+Less built-in sustain than the Shaman.
+Best Oracle Builds
+
+Popular Oracle builds are Plant Oracle casters, Cold Werewolf Oracle, Comet and Thunderstorm Oracle, and Pouncing Wolf Pack minion hybrids. Totem Oracle is also a strong option in 1.0, thanks to the new Totem passives and the Harmony Within buff.
+
+Oracle Tree
+
+
+
+
+1.0 Updates
+The 
+Harmony Within
+ Ascendancy Passive Skill now also grants 50% increased Cost Efficiency of Skills used by Totems.
+The Inevitable Critical Hits granted by the 
+Forced Outcome
+ Notable now have 50% less Critical Damage Bonus per missed Critical Hit (previously 30%).
+The First Sting Notable Passive Skill revealed by 
+The Unseen Path
+ now grants 50% chance to Poison against non-Poisoned enemies (previously 30%), and now grants 30% increased Magnitude of Poison you inflict on targets that are not poisoned (previously 80%).
+Oracle Passives
+1a. The Lesser Harm
+
+The Lesser Harm
+
+
+
+Enemy Critical Hit Chance against you is Unlucky
+Damage of Enemies Hitting you is Unlucky
+
+1b. Forced Outcome
+
+Forced Outcome
+
+
+
+Inevitable Critical Hits
+
+Hits which could potentially be a Critical Hit but do not roll a Critical Hit will re-roll Critical Hit chance until they succeed.
+
+Hits have 50% less Critical Damage Bonus for each time Critical Hit chance was re-rolled.
+
+2. Unnamed Heartwood
+
+Unnamed Heartwood
+
+
+
++1 to maximum number of Summoned Totems
+Totems die 6 seconds after their Life is reduced to 0
+
+3. Converging Paths
+
+Converging Paths
+
+
+
+Grants Skill: Moment of Vulnerability
+
+
+
+
+4. Harmony Within
+
+Harmony Within
+
+
+
+Hit damage is taken from Mana before Life if your current Mana is higher than your current Life
+15% less Maximum Life
+15% less Maximum Mana
+50% increased Cost Efficiency of Skills used by Totems
+
+5. Fateful Vision
+
+Grants Skill: Align Fate
+
+
+
+
+6a. The Unseen Path
+
+The Unseen Path
+
+
+
+Walk the Paths Not Taken
+
+You see what is and what might have been. Reveal a suite of Oracle-only Passive Tree nodes after Ascending as an Oracle.
+
+On taking the Unseen Path Ascendancy Notable, gain the ability to allocate these nodes.
+
+As of 1.0, the hidden First Sting notable grants 50% chance to Poison non-Poisoned enemies (previously 30%) and 30% increased Magnitude of Poison you inflict on targets that are not Poisoned (previously 80%).
+
+6b. Entwined Realities
+
+Entwined Realities
+
+
+
+Non-Keystone Passive Skills in Medium Radius of allocated Keystone Passive Skills can be allocated without being connected to your tree

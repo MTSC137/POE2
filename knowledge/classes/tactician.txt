@@ -1,0 +1,224 @@
+Path of Exile 2
+Guides
+Tactician Ascendancy Class Guide: Passive Tree & Nodes
+PoE 2 
+Tactician Ascendancy Class Guide: Passive Tree & Nodes
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+6
+0
+Tactician Overview
+
+The Tactician is the Mercenary's battlefield commander, built around crowd control, banners and called-in artillery. It arrived in patch 0.2.0 (Dawn of the Hunt, April 2025). You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Mercenary.
+
+Tactician Attributes and Passive Tree Starting Position
+
+As a Mercenary ascendancy, the Tactician is a Strength/Dexterity hybrid starting with 11 Strength, 11 Dexterity and 7 Intelligence. It starts at the bottom of the passive tree, between the Strength and Dexterity zones, near armour, evasion, banner, totem and crossbow clusters. In 1.0 this area is shared with the new Duelist, which added 140 Duelist-themed passives nearby.
+
+Tactician Signature Weapons and Skills
+
+Crossbows, banners and totems. Signature skills include 
+Supporting Fire
+, banner skills such as 
+War Banner
+, 
+Defiance Banner
+ and 
+Dread Banner
+, and pinning crossbow attacks.
+
+Tactician Playstyle
+
+A field commander. You pin enemies in place, raise banners for your team and call down artillery on anything that moves.
+
+Tactician Ascendancy Mechanics and Key Notables
+
+Tactician notables pin enemies so they can't act, empower banners and persistent buffs, enhance allies' weapons based on your own, and grant 
+Supporting Fire
+, a personal artillery squad.
+
+Tactician Strengths
+Strong crowd control.
+Great in group play.
+Good totem and banner support.
+Tactician Weaknesses
+Lower personal damage.
+Historically one of the less-played ascendancies.
+Best Tactician Builds
+
+Popular builds are banner support, totem builds, Supporting Fire artillery and pin-focused crossbow builds. Banners were reworked in 1.0: you can now place one of each banner type, each needs 100 Glory (previously 200) and lasts 10 seconds, and Whoever Pays Best now lets skills store up to double their maximum Glory. Artillery Ballista, Siege Ballista and Mortar Cannon now last 12 seconds (previously 8) but have 35% less Life.
+
+Tactician Tree
+
+
+
+
+1.0 Updates
+The 
+Whoever Pays Best
+ Ascendancy Passive Skill now grants Skills can store up to double their maximum Glory. It no longer grants There is no Limit to the number of Banners you can place, as this is now standard behaviour.
+Banner Skills no longer have a shared global limit and are now limited to 1 per type of Banner. They now require 100 Glory to use (previously 200), and Banners now generate half as much Glory per Hit. Banners Skills now have a 10 second duration at all gem levels (previously 6-9.8 seconds at levels 4-20), and the Banner Aura radius is now 4.5-6.1 metres at gem levels 4-20 (previously 6 metres at all gem levels). Banner Skills now generate 50% less Glory from attacking Unique Monsters.
+Tactician Passives
+1. A Solid Plan
+
+A Solid Plan
+
+
+
+Persistent Buffs have 50% Less Reservation
+
+2. Watch How I Do It
+
+Watch How I Do It
+
+
+
+Allies in your Presence gain Added Attack Damage equal to 25% of your main hand Weapon's Damage
+
+3. Whoever Pays Best
+
+Whoever Pays Best
+
+
+
+Skills can store up to double their maximum Glory
+Banners gain 5 Glory per second
+
+In 1.0 this node no longer removes the Banner limit, because banners no longer share a global limit (you can place one of each type). Banners now need 100 Glory (previously 200), generate half as much Glory per Hit and last 10 seconds, so storing double Glory lets you keep banners up far more often.
+
+4. Suppressing Fire
+
+Suppressing Fire
+
+
+
+40% more Immobilisation buildup
+
+5. Right Where We Want Them
+
+Right Where We Want Them
+
+
+
+Pinned enemies cannot perform actions
+Projectile Damage builds Pin
+
+6. Polish That Gear
+
+Polish That Gear
+
+
+
+Gain Deflection Rating equal to 20% of Armour
+Gain 100% of Evasion Rating as extra Ailment Threshold
+
+7. Stay Light, Use Cover
+
+Stay Light, Use Cover
+
+
+
+Defends with 200% of Armour
+Enemies have an Accuracy Penalty against you based on Distance
+Maximum Evade Chance is 50%
+Maximum Physical Damage Reduction is 50%
+
+8. Unleash Hell!
+
+Unleash Hell!
+
+
+
+Grants Skill: 
+Supporting Fire
+
+
+
+9. Cannons, Ready!
+
+Cannons, Ready!
+
+
+
+Skills used by Totems have 30% more Skill Speed
+Totems only use Skills when you fire an Attack Projectile
++1 to maximum number of Summoned Totems
+
+10. Strategic Embankments
+
+Strategic Embankments
+
+
+
+Totems you place grant Embankment Auras
+
+Embankment Auras
+
+Totems you place which grant Embankment Auras give a different Aura Buff to Players in range depending on the kind of Totem, as follows:
+
+Artillery Ballista grants 20% increased Skill Speed.
+Siege Ballista grants 25% more Damage against Immobilised Enemies.
+Mortar Cannon grants 25% of Damage Gained as extra Fire.
+Shockwave Totem grants 30% increased Area of Effect.
+Ancestral Warrior Totem grants 40% increased Glory Generation.
+Dark Effigy grants 40% increased Damage over Time.
+Spell Totem grants 50% increased Critical Hit Chance.
+
+The aura values are unchanged in 1.0, but the totems themselves changed: Artillery Ballista, Siege Ballista and Mortar Cannon now last 12 seconds (previously 8) and have 35% less Life, and Mortar Cannon's cooldown now matches the socketed Grenade's cooldown.
+
+Explore our Tactician Builds!
+
+Go to Tactician Builds
+Table of Contents
+1. Tactician Overview
+Tactician Attributes and Passive Tree Starting Position
+Tactician Signature Weapons and Skills
+Tactician Playstyle
+Tactician Ascendancy Mechanics and Key Notables
+Tactician Strengths
+Tactician Weaknesses
+Best Tactician Builds
+2. Tactician Tree
+3. 1.0 Updates
+4. Tactician Passives
+1. A Solid Plan
+2. Watch How I Do It
+3. Whoever Pays Best
+4. Suppressing Fire
+5. Right Where We Want Them
+6. Polish That Gear
+7. Stay Light, Use Cover
+8. Unleash Hell!
+9. Cannons, Ready!
+10. Strategic Embankments
+Back to top
+Latest Guides
+All Permanent Buffs from Campaign
+By
+Mobalytics
+∙
+Dec 16, 2026
+Beginner
+Guide: Runes, Sockets, & Soul Cores
+By
+Mobalytics
+∙
+Dec 16, 2026
+Crafting
+Infiltrator - Shadow Ascendancy Class Overview, Tree, & Passives
+By
+Mobalytics
+∙
+Dec 16, 2026
+Classes
+PoE 2 Stash Tabs Guide
+By
+Lolcohol
+LIVE
+∙
+Dec 16, 2026
+Beginner

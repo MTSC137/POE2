@@ -1,0 +1,182 @@
+Path of Exile 2
+Guides
+Blood Mage Ascendancy Class Guide: Tree & Passives
+PoE 2 
+Blood Mage Ascendancy Class Guide: Tree & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+29
+Blood Mage Overview
+
+The Blood Mage is a Witch ascendancy that pays for power in life, with high base spell critical chance, Leech sustain and blood-fuelled skills. It has been in the game since early access launched in December 2024. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Witch.
+
+Blood Mage Attributes and Passive Tree Starting Position
+
+As a Witch ascendancy, the Blood Mage is a pure Intelligence class starting with 7 Strength, 7 Dexterity and 15 Intelligence. It starts at the top of the passive tree in the Intelligence zone, near spell damage, critical strike, energy shield and life clusters.
+
+Blood Mage Signature Weapons and Skills
+
+Sceptres and wands, often with a focus. Common skills include Bonestorm, critical strike spells, curses, and the ascendancy skills 
+Exsanguinate
+, Blood Reservoir and Dominate.
+
+Blood Mage Playstyle and Vibe
+
+A hemomancer who bleeds for power. Every cast costs blood, but every hit heals you back and crits hard.
+
+Blood Mage Ascendancy Mechanics and Key Notables
+
+Blood Mage skills cost life as well as mana. In exchange, notables grant extra life from energy shield gear, leech from spell damage, Life Remnants collected from kills and a high base critical strike chance for spells. In 1.0, 
+Blood Barbs
+ grants Exsanguinate, 
+Sanguine Tides
+ grants Blood Reservoir, and 
+Dominion of Blood
+ grants Dominate, which turns slain Cursed monsters into temporary minions.
+
+Blood Mage Strengths
+Turns almost any spell into a crit build.
+Strong life sustain.
+New 1.0 skills add blood-fuelled damage and temporary minions.
+Blood Mage Weaknesses
+Life costs punish mistakes.
+Needs careful sustain planning.
+Historically less popular than other Witch ascendancies.
+Best Blood Mage Builds
+
+Strong 1.0 directions are crit Bonestorm and other crit spell builds, Exsanguinate and Blood Reservoir leech builds, and curse builds using Dominate.
+
+Blood Mage Tree
+
+
+
+
+1.0 Updates
+Added a new Ascendancy Passive Skill, 
+Dominion of Blood
+, which grants the Dominate Skill. This Skill Curses all targets in an area after a short delay, summoning any slain monsters under your control for a short duration.
+The 
+Blood Barbs
+ Ascendancy Passive Skill now grants the 
+Exsanguinate
+ Skill, which expels your own blood as Chaining blood tendrils in a cone in front of you. Enemies Hit by the tendrils take Physical damage and are inflicted with Corrupted Blood.
+The 
+Sanguine Tides
+ Ascendancy Passive Skill now requires Vitality Siphon to allocate and grants the Blood Reservoir Skill. While active, this skill stores blood equal to a percentage of the life you recover from Leech. Using this Skill violently expels the stored blood, damaging enemies around you for a short duration.
+The Gore Spike Ascendancy Passive Skill has been removed.
+Blood Mage Passives
+1. Sanguimancy (free to allocate)
+
+Sanguimancy
+
+
+
+Grants Skill: 
+Life Remnants
+
+Skills gain a Base Life Cost equal to Base Mana Cost
+
+2. Vitality Siphon
+
+Vitality Siphon
+
+
+
+20% of Spell Damage Leeched as Life
+
+3. Sanguine Tides
+
+Sanguine Tides
+
+
+
+Life Leech effects are not removed when Unreserved Life is Filled
+Grants Skill: Blood Reservoir
+
+Reworked in 1.0 and now requires Vitality Siphon. Blood Reservoir stores blood equal to a percentage of the Life you recover from Leech, and using the skill expels it to damage enemies around you for a short duration. The old Life Flask charge mechanic is gone.
+
+4. Sunder the Flesh
+
+Sunder the Flesh
+
+
+
+Base Critical Hit Chance for Spells is 15%
+
+5. Blood Barbs
+
+Blood Barbs
+
+
+
+Grants Skill: 
+Exsanguinate
+
+
+
+Reworked in 1.0. Exsanguinate expels your own blood as Chaining tendrils in a cone, dealing Physical damage and inflicting Corrupted Blood on enemies Hit. The old Aggravated Bleeding effect is gone.
+
+6. Dominion of Blood
+
+Dominion of Blood
+
+
+
+Grants Skill: Dominate
+
+New in 1.0, replacing Gore Spike. Dominate Curses all targets in an area after a short delay, and monsters slain while Cursed are summoned under your control for a short duration.
+
+7. Whispers of the Flesh
+
+Whispers of the Flesh
+
+
+
+Targets Cursed by you have at least 15% of Life Reserved
+Targets Cursed by you have 100% reduced Life Regeneration Rate
+
+8. Grasping Wounds
+
+Grasping Wounds
+
+
+
+25% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead
+
+9. Crimson Power
+
+Crimson Power
+
+
+
+Gain additional maximum Life equal to 100% of the Item Energy Shield on Equipped Body Armour
+
+Explore our Blood Mage Builds!
+
+Go to Blood Mage Builds
+Table of Contents
+1. Blood Mage Overview
+Blood Mage Attributes and Passive Tree Starting Position
+Blood Mage Signature Weapons and Skills
+Blood Mage Playstyle and Vibe
+Blood Mage Ascendancy Mechanics and Key Notables
+Blood Mage Strengths
+Blood Mage Weaknesses
+Best Blood Mage Builds
+2. Blood Mage Tree
+3. 1.0 Updates
+4. Blood Mage Passives
+1. Sanguimancy (free to allocate)
+2. Vitality Siphon
+3. Sanguine Tides
+4. Sunder the Flesh
+5. Blood Barbs
+6. Dominion of Blood
+7. Whispers of the Flesh
+8. Grasping Wounds
+9. Crimson Power
+Back to top

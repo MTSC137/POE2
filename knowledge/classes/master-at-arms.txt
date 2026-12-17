@@ -1,0 +1,337 @@
+Path of Exile 2
+Guides
+Master-at-Arms - Duelist Ascendancy Class Overview, Tree, & Passives
+PoE 2 
+Master-at-Arms - Duelist Ascendancy Class Overview, Tree, & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+1
+2
+Master-at-Arms Overview
+
+The Master-at-Arms is an Ascendancy Class for the Duelist Class, a DEX / STR hybrid class that starts on the bottom of the Passive Tree, similar to the Mercenary.
+
+The Master-at-Arms is one of the two Duelist Ascendancies added in the Path of Exile 2 1.0 Full Release. Through 
+Manifold Master
+ it gains a third Weapon Set, and it enhances its weapons with Skills learned during a life as a soldier.
+
+You've travelled far and wide to hone your craft; in your hands, all the world is a weapon.
+
+Master-at-Arms Tree
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Master-at-Arms Passives
+1. Lessons in War
+
+
+
+
+Select a Skill learned from your time with a Warband.
+Enables a set of Passives associated with the selected Skill.
+
+Select One:
+
+Grants Skill: Forge of the Molten One
+Grants Skill: Tempest of the Snowy Peaks
+Grants Skill: Conduit of the Stormy Seas
+1.1 Lightning — Conduit of the Stormy Seas
+
+
+
+
+Conduit of the Stormy Seas
+
+Attack
+
+Trigger, Melee, Projectile, AoE, Lightning, Duration, Chaining
+
+Level: 15
+Cooldown Time: 6.00s
+Requires: Level 64
+Requires: Any non-Talisman Melee Martial Weapon
+
+Charge your weapon and hurl it at the target location, creating an electrified Conduit. Striking the Conduit Triggers Living Conduits to emerge and fire lightning bolts at enemies. Projectiles that pass through the Conduit cause it to Trigger deadly Brinerot Arcs. Reusing this Skill recalls your weapon.
+
+Conduit can Trigger Brinerot Arc once every 0.15 seconds
+Conduit base Durability is 10
+Cannot Attack with thrown weapon until recalled
+
+Additional Effects From Quality:
+
+Conduit base Durability is 0(0-4)
+1.1.1 Deadly Current
+Brinerot Arc Chains an additional time
+Conduit of the Stormy Seas creates two Conduits
+1.1.2 Lightning Strikes
+Conduit of the Stormy Seas also Triggers Brinerot Arc when you use a Strike within its radius
+1.1.3 The Storm Lord
+Lightning Damage from Hits does not contribute to Shock Chance
+Lightning damage from Hits Contributes to Electrocution Buildup
+Targets you Electrocute are Shocked
+1.1.4 Tsoatha's Blessing
+Gain added Lightning Attack damage equal to 30% of thrown weapon's Lightning damage
+1.2 Fire — Forge of the Molten One
+
+
+
+
+Forge of the Molten One
+
+Attack
+
+Trigger, AoE, Fire, Duration
+
+Level: 15
+Cost: 66 Mana
+Cooldown Time: 6.00s
+Requires: Level 64
+Requires: Any non-Talisman Melee Martial Weapon
+
+Superheat your weapon and hurl it at the target location, encapsulating it in a molten sphere. Standing near the sphere periodically grants you Redblade-Forged, which is Consumed by your Strikes to unleash a fiery flare. Slams that hit the sphere cause an eruption of lava. Reusing this Skill recalls your weapon.
+
+Cannot Attack with thrown weapon until recalled
+Molten Sphere has 6 base durability
+Slams reduce Sphere durability by 1
+Gain Redblade-Forged every 0.6 seconds while within 3 metres of your Molten Sphere
+Redblade-Forged causes Strikes to Trigger a Flare
+Molten Sphere duration is 10 seconds
+1.2.1 Forged in Pain
+Molten Eruptions grant Redblade-Forged on Hit
+1.2.2 Heat Mirage
+Consuming Redblade-Forged causes a Forged Mirage to Echo the Strike
+1.2.3 From the Ashes
+Ignites you inflict spread to other Enemies that stay within 1.5 metres for 0.5 seconds
+1.2.4 Molten Offering
+Gain added Fire Attack damage equal to 30% of thrown weapon's Fire damage
+1.3 Cold — Tempest of the Snowy Peaks
+
+
+
+
+Tempest of the Snowy Peaks
+
+Attack
+
+Trigger, Melee, AoE, Cold, Duration
+
+Level: 15
+Cooldown Time: 6.00s
+Requires: Level 64
+Requires: Any non-Talisman Melee Martial Weapon
+
+Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. Projectiles that touch the Tempest are copied and Trigger a burst of ice at the end of their flight. Slamming the Tempest Triggers bursts of ice under nearby enemies. Reusing this Skill recalls your weapon.
+
+Cannot Attack with thrown weapon until recalled
+Tempest has 10 base durability
+Slams reduce Tempest durability by 2
+Projectiles reduce Tempest durability by 1
+Icy Slam targets enemies within radius of 4 metres
+Tempest duration is 10 seconds
+
+Additional Effects From Quality:
+
+Copied Projectiles Gain added Cold damage equal to 0(0-10)% of thrown weapon's damage
+1.3.1 Myriad Flurry
+Create 3 Tempests with 40% less Durability
+Tempests no longer copy Projectiles
+1.3.2 Avalanche
+Tempests destroyed by Projectiles Trigger Icy Slam under enemies within their radius
+1.3.3 One with Winter
+Freeze you inflict can be Consumed +1 times before being removed
+1.3.4 Mountain's Favour
+Gain added Cold Attack damage equal to 30% of thrown weapon's Cold damage
+2. Traditions of Combat
+
+Choose a culture from which to learn and unlock passive benefits.
+
+2.1 Vaal Artefacts
+10% chance to Aggravate Bleeding on targets you Hit with Attacks
+Martial Weapons have 30% reduced Attribute Requirements
+Life Leech recovers based on your Fire damage as well as Physical damage
+2.2 Maraketh Artefacts
+Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes
+Hits from your Sand Disks inflict 1 Wind Blade
+15% increased Strength
+2.3 Karui Artefacts
++200 to maximum Life
+Attacks gain added Physical damage equal to 15% of their Life Cost
+Using a Mana Flask grants Guard equal to 100% of Flask's recovery amount for 4 seconds
+3. Defensive Styles
+
+Select one option to allocate
+
+Restraint
+Prevent 0.5% of Life Loss from Hits per Rage, up to a maximum of 50%, then lose that much Life over 4 seconds
+30% less effects of Rage
+Abundance
+Life Leech can Overflow maximum Life
+80% less amount of Life Leeched while on Full Life
+Bait and Switch
+Deflect Hits you take if you haven't Deflected Recently
+Deflecting grants a Frenzy Charge if you haven't Deflected Recently
+
+The first lesson of the arena? Stay alive. None can slay you if they cannot hit you.
+
+4. Formative Years
+
+Select a clever trick learned in your youth.
+
+Select one option to allocate
+
+Grants Skill: Blades of the Blackguard
+Grants Skill: Blood of the Arena
+Grants Skill: Sand of the Dunes
+4.1 Blades of the Blackguard
+
+
+
+
+Attack
+
+Trigger, Melee, Sustained, Duration
+
+Level: 13
+Cost: 0 Mana
+Cooldown Time: 0.50s (5 uses)
+Attack Damage: 66%
+Requires: Level 52
+Requires: Any Martial Weapon, Unarmed
+
+Your Blackguard training showed you the power of shocking brutality. Your Slams Trigger Blades of the Blackguard to erupt at their target location, dealing damage to nearby targets. These blades can be charged with Chaining Lightning beams, causing them to fire their own periodic Chain Lightning.
+
+This Skill is Triggered when you use a Slam
+Triggers a Blade eruption per 2.5 square metres of Slam area, up to 5 Blades
+Eruption radius is 1 metre
+Blade duration is 8 seconds
+Blades charge for 4 seconds when Hit by Lightning beams
+Limit 10 active Blades
+
+Additional Effects From Quality:
+
++0(0-0.4) metres to eruption radius
+4.2 Blood of the Arena
+
+
+
+
+Buff
+
+Persistent, Physical
+
+Level: 15
+Requires: Level 64
+
+Your formative years were bathed in blood. Your Physical Hits cause Blood Loss, and Leech Life based on the target's Blood Loss.
+
+20% of Physical damage dealt by your Hits causes Blood Loss
+32% of Blood Loss on enemies Leeched as Life on Killing Blow
+18% of Blood Loss Consumed is Leeched as Life
+
+Additional Effects From Quality:
+
+0(0-5)% of Physical damage dealt by your Hits causes Blood Loss
+4.3 Sand of the Dunes
+
+
+
+
+Attack
+
+Trigger, AoE, Sustained, Duration
+
+Level: 15
+Attack Damage: 47%
+Requires: Level 64
+
+Barely scraping a living surrounded by the sands of a harsh desert has taught you many tricks. Trigger a Sand Disk when you Heavy Stun a target.
+
+Cannot Stun enemies
+Disks gain up to 150% more area of effect over their base duration
+Disks Hit every 0.15 seconds
+Disk duration is 1.4 seconds
+
+Additional Effects From Quality:
+
++0(0-0.4) seconds to Disk Duration
+5. Manifold Master
+Gain an additional Weapon Set
+Select 1 free Weapon Mastery for each Weapon Set
+Martial Weapons have 20% reduced Attribute Requirements
+6 Passive Skill Points become Weapon Set Skill Points
+5.1 Weapon Mastery: Pinpoint
+
+This Passive Skill is free to allocate
+
+20% more Ignite duration
+20% increased Cooldown Recovery Rate
+20% less Movement Speed Penalty from using Skills while moving
+5.2 Weapon Mastery: Ruin
+
+This Passive Skill is free to allocate
+
+Strikes deal Splash Damage
+Generate 1 Glory when you kill an enemy
+Warcries Empower an additional Attack
+5.3 Weapon Mastery: Conviction
+
+This Passive Skill is free to allocate
+
+20% of Blood Loss on enemies Leeched as Life on Killing Blow
+Physical Damage with Hits is Lucky
+Final Strikes can be performed twice in succession
+5.4 Weapon Mastery: Malice
+
+This Passive Skill is free to allocate
+
+Hits with Empowered Attacks Impale
+Ambushing Hits inflict Corrupted Blood equal to 30% of Damage
++5 to Maximum Darkness
+
+In 1.0, Impale has a default limit of 20 stacks (previously 60), and general sources of Impale were removed from the Passive Skill Tree, which makes this Mastery's Impale on Empowered Attacks more valuable.
+
+5.5 Weapon Mastery: Consideration
+
+This Passive Skill is free to allocate
+
++15% to Block chance
+10% increased Spirit
+Fissures Branch an additional time
+5.6 Weapon Mastery: Bombardment
+
+This Passive Skill is free to allocate
+
+Repeatable Attacks have 20% chance to Repeat an additional time
+Projectiles have 50% additional chance to Chain
+Targets can be affected by +1 of your Poisons at the same time
+5.7 Weapon Mastery: Determination
+
+This Passive Skill is free to allocate
+
+Intimidate enemies in your Presence on kill
+Parried Debuff lasts for an additional +1 second
+Your Strikes are Vampirically Boosted once every 6 seconds
+Further Reading
+
+To learn more about Path of Exile 2, or to find a Master-at-Arms Build, check out some of our guides below:
+
+PoE 2 Beginner Guide
+PoE 2 Build Guides
+PoE 2 Master-at-Arms Build Guides

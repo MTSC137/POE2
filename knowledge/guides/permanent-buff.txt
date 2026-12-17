@@ -1,0 +1,343 @@
+Use your favourite features in-game with our Desktop App
+PoE 2
+All Permanent Buffs from Campaign
+Beginner
+By
+Mobalytics
+Follow
+Updated on
+Dec 16, 2026
+Dec 16, 2026
+239 Favorites
+239
+4
+Share
+Overview
+The Campaign in Path of Exile 2 has multiple quests and side
+bosses
+that grant your character permanent buffs. Many of them are easy to miss, since the game doesn't always point them out.
+In 1.0 the Campaign runs through six Acts and there is no Cruel difficulty, so every buff is granted once. Here's a rundown of everything you can pick up by the end of the Campaign and the post-Campaign Ziggurat:
+List of Permanent Buffs
++24 Weapon Set Passive Skill Points
++100 Spirit
++10% Cold, Fire and Lightning Resistance (the Lightning Resistance shrine is easy to miss)
++20 Maximum Life
++5% increased Maximum Life
++5% increased Maximum Mana
++1 Charm Slot
+Choose 1 (choice can be changed)
+30% increased Charm Charges gained
+Increased Charm Effect Duration
+Choose 1 (choice cannot be changed)
+25% increased Stun Threshold
+30% increased Elemental Ailment Threshold
+25% increased Mana Regeneration Rate
+Choose 1 (choice cannot be changed)
+Kaom's Lesson: +30% to Armour, Evasion and Energy Shield
+Rakiata's Lesson: Armour also applies to Elemental Damage, Deflection from Evasion and faster Energy Shield Recharge
+Choose 1 for each of the three Trials of the Ancestors (choices cannot be changed): +5 to an Attribute or +5% to its matching Resistance
+Choose 1 (choice can be changed)
+30% increased Life Recovery from Flasks
+30% increased Mana Recovery from Flasks
+Salvaging Bench and Reforging Bench unlocks
+Expedition Boons from the Ziggurat (Life, Mana, Resistances, Spirit and an extra Weapon Set Passive Skill Point)
+The rest of the guide lists every Permanent Buff source, Act by Act, and how to get it.
+Permanent Buff Map Icons
+The World Map will indicate what content provides permanent buffs in the form of a small symbol on the bottom left/right of the icon. You will know you have completed the task if the symbol is grayed out.
+Every World Map is procedurally generated, meaning your map is unique/won't be the same as another players map.
+Even still, the Map contains icons that indicate
+Campaign/optional bosses (Skulls)
+Act Boss (Large Skull)
+Guaranteed loot (chests)
+Side Quests (any other symbol)
+(Also check the underground map with the
+button
+on the far right)
+Act 1
+Clearfell
+- Beira of the Rotten Pack
++10% Cold Resistance
+Kill Optional Boss
+Hunting Grounds
+- Crowbell
++2 Weapon Set Passive Skill Points
+Kill Optional Boss
+Freythorn
+- The King in the Mists
++30 Spirit
+Kill Optional Boss
+Must complete
+Rituals
+first to summon the boss
+Ogham Farmlands
+- Una's Lute
++2 Weapon Set Passive Skill Points
+Find Una's Lute and deliver it to Una
+Ogham Village
+- Smithing Tools
+Unlocks the Salvaging Bench
+Find the Smithing Tools and deliver them to Renly
+Ogham Manor
+- Candlemass, the Living Rite
++20 Maximum Life
+Kill Optional Boss
+Act 2
+Keth
+- Kabala, Constrictor Queen
++2 Weapon Set Passive Skill Points
+Kill Optional Boss
+Valley of the Titans
+- Relic Altar
++1 Charm Slot
+Choose 1 (choice can be changed by revisiting the altar)
+30% increased Charm Charges gained
+Increased Charm Effect Duration
+Insert 2 Relics into the altar
+Kabala Clan Relic (dropped only by hyenas in Keth)
+Sun Clan Relic (dropped only by snakes in The Bone Pits)
+Deshar
+- Final Letter
++2 Weapon Set Passive Skill Points
+Find the corpse with the Final Letter and deliver it to Shambrin in the caravan
+The Spires of Deshar
+- Sisters of Garukhan Shrine
++10% Lightning Resistance
+Explore the map and interact with the Shrine. No fight needed
+Act 3
+Jungle Ruins
+- Mighty Silverfist
++2 Weapon Set Passive Skill Points
+Kill Optional Boss
+The Azak Bog
+- Ignagduk, the Bog Witch
++30 Spirit
+Kill Optional Boss (also rewards an Uncut Spirit Gem)
+The Venom Crypts
+- Venom Vial
+Choose 1 (choice cannot be changed)
+25% increased Stun Threshold
+30% increased Elemental Ailment Threshold
+25% increased Mana Regeneration Rate
+Find the Venom Vial on a corpse in the Crypts and deliver it to Servi in camp
+Jiquani's Machinarium
+- Blackjaw, the Remnant
++10% Fire Resistance
+Kill Optional Boss (its icon is on the Underground Map)
+Use Small Soul Cores to open the way to the boss. If you can't find enough, respawn at the checkpoint and check the map for new ones
+The Molten Vault
+- Mektul, the Forgemaster
+Unlocks the Reforging Bench
+Kill the boss, then talk to Oswald in camp
+Aggorat / Utzaal
+- Blood Sacrifice
++2 Weapon Set Passive Skill Points
+Large monsters in Aggorat or Utzaal can drop a Sacrificial Heart
+Find the Altar and sacrifice the Heart
+Act 4
+Journey's End
+- Omniphobia, Fear Manifest
++2 Weapon Set Passive Skill Points
+Complete Dark Mists to make the boss spawn, then kill it
+Eye of Hinekora
+- The Silent Hall
++5% increased Maximum Mana
+Interact to pay your respects in The Silent Hall
+Halls of the Dead
+- Trials of the Ancestors
+Choose 1 for each Trial (choices cannot be changed)
+Tawhoa's Test:
++5 Dexterity or +5% Lightning Resistance
+Tasalio's Test:
++5 Intelligence or +5% Cold Resistance
+Ngamahu's Test:
++5 Strength or +5% Fire Resistance
+Complete all 3 Trials to earn 3 Tattoos, then offer them to pick your rewards
+Trail of the Ancestors
+- Yama the White
++2 Weapon Set Passive Skill Points
+Kill Optional Boss
+Whakapanu Island
+- The Shark
+Choose 1 (choice cannot be changed)
+Kaom's Lesson:
++30% to Armour, Evasion and Energy Shield
+Rakiata's Lesson:
+15% of Armour also applies to Elemental Damage, Deflection Rating equal to 12% of Evasion Rating, and 12% faster Energy Shield Recharge
+Kill the Shark, then return to the Karui boat in Kingsmarch
+Abandoned Prison
+- Goddess of Justice
+Choose 1 (choice can be changed)
+30% increased Life Recovery from Flasks
+30% increased Mana Recovery from Flasks
+Find the Goddess of Justice and pick a bonus
+Act 5
+The Cisterns
+- The Waterwheel
++5% increased Maximum Life
+Destroy the Roach Nests blocking the Waterwheel, then return to Elwynian in The Hideaway and use the Mysterious Vial
+The Grand Arena
+- Thrax, Cyclops of Trarthus
++2 Weapon Set Passive Skill Points
+Enter from the Plaza of Patrons, kill Thrax, pick up Veronica and return to The Hideaway
+Blighted Crypt
+- Blighted Revulsion
++40 Spirit
+Enter from The Hallowed Tombs, destroy the Heart of the Blight, defeat the Blighted Revulsion and use the Gemcrust Skull
+Den of Pleasure
+- Armando, the Showman
++2 Weapon Set Passive Skill Points
+Enter from the Fallen Estates, kill Armando and use the Book of Specialisation
+Act 6
+Oriana
++2 Weapon Set Passive Skill Points
+Kill Oriana. She blocks the way forward, so you can't miss this one
+Post-Campaign: The Ziggurat
+The Ziggurat
+- Doryani
++2 Weapon Set Passive Skill Points
+Follow the quest and speak with Doryani
+Expedition Boons
+You can buy these boons with Expedition rewards or farm them from Expedition encounters:
+Medved's Boon:
+5% increased Maximum Life and Mana
+Vorana's Boon:
++5% to all Elemental Resistances
+Uhtred's Boon:
++10 Spirit
+Olroth's Boon:
++1 Weapon Set Passive Skill Point
+Comments
+4
+Top
+Newest
+Oldest
+Newest
+F
+FreshKey
+•
+2d ago
+Shitty AI guide. This doesnt translate to the Game at all
+-1
+Reply
+Share
+Mobalytics
+Author
+•
+4h ago
+Open Your Eyes!
+Hey, thanks for your comment. Our guide was severely outdated from one of the Early Access patches as we relied on other creators who made their own checklists. We've now updated our page to 1.0.
+0
+Reply
+Share
+H
+HeyitsTrevor
+•
+4d ago
+I think this is missing buffs from Act 4. Not sure if act 5 or 6 have anything permanent
+0
+Reply
+Share
+S
+StoneDragon
+•
+4d ago
+Act 5 - Blighted Crypt(58 lvl) - 40 spirit
+0
+Reply
+Share
+Table of Contents
+1
+.
+Overview
+List of Permanent Buffs
+2
+.
+Permanent Buff Map Icons
+3
+.
+Act 1
+Clearfell - Beira of the Rotten Pack
+Hunting Grounds - Crowbell
+Freythorn - The King in the Mists
+Ogham Farmlands - Una's Lute
+Ogham Village - Smithing Tools
+Ogham Manor - Candlemass, the Living Rite
+4
+.
+Act 2
+Keth - Kabala, Constrictor Queen
+Valley of the Titans - Relic Altar
+Deshar - Final Letter
+The Spires of Deshar - Sisters of Garukhan Shrine
+5
+.
+Act 3
+Jungle Ruins - Mighty Silverfist
+The Azak Bog - Ignagduk, the Bog Witch
+The Venom Crypts - Venom Vial
+Jiquani's Machinarium - Blackjaw, the Remnant
+The Molten Vault - Mektul, the Forgemaster
+Aggorat / Utzaal - Blood Sacrifice
+6
+.
+Act 4
+Journey's End - Omniphobia, Fear Manifest
+Eye of Hinekora - The Silent Hall
+Halls of the Dead - Trials of the Ancestors
+Trail of the Ancestors - Yama the White
+Whakapanu Island - The Shark
+Abandoned Prison - Goddess of Justice
+7
+.
+Act 5
+The Cisterns - The Waterwheel
+The Grand Arena - Thrax, Cyclops of Trarthus
+Blighted Crypt - Blighted Revulsion
+Den of Pleasure - Armando, the Showman
+8
+.
+Act 6
+Oriana
+9
+.
+Post-Campaign: The Ziggurat
+The Ziggurat - Doryani
+Expedition Boons
+10
+.
+Comments
+Back to top
+Latest Guides
+Guide: Runes, Sockets, & Soul Cores
+By
+Mobalytics
+∙
+Updated on
+Dec 16, 2026
+Crafting
+Crafting
+Infiltrator - Shadow Ascendancy Class Overview, Tree, & Passives
+By
+Mobalytics
+∙
+Updated on
+Dec 16, 2026
+Classes
+Classes
+PoE 2 Stash Tabs Guide
+By
+Lolcohol
+LIVE
+∙
+Updated on
+Dec 16, 2026
+Beginner
+Beginner
+PoE 2 1.0 Campaign Checklist: Stats, Rewards & Skill Points
+By
+Mordarim
+∙
+Updated on
+Dec 15, 2026
+Beginner
+Beginner

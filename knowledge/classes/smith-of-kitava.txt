@@ -1,0 +1,160 @@
+Path of Exile 2
+Guides
+Smith of Kitava Ascendancy Class Guide: Tree & Passive Nodes
+PoE 2 
+Smith of Kitava Ascendancy Class Guide: Tree & Passive Nodes
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+8
+0
+Smith of Kitava Overview
+
+The Smith of Kitava is a Warrior ascendancy who forges his own power with fire-empowered weapons and enchanted armour. It arrived in patch 0.2.0 (Dawn of the Hunt, April 2025) and quickly became a popular pick. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Warrior.
+
+Smith of Kitava Attributes and Passive Tree Starting Position
+
+As a Warrior ascendancy, the Smith of Kitava is a pure Strength class starting with 15 Strength, 7 Dexterity and 7 Intelligence. It starts in the lower left of the passive tree in the Strength zone, near armour, life, fire and melee clusters.
+
+Smith of Kitava Signature Weapons and Skills
+
+Maces, plus his specially enchanted body armour. Common skills include fire slams such as 
+Forge Hammer
+, 
+Volcanic Fissure
+ and the new 1.0 skill 
+Molten Forge
+, plus 
+Infernal Cry
+ and fire totems. In 1.0, all skills that create Molten Fissures deal 70% less damage with Aftershocks, but those Aftershocks can now hit the same target several times when multiple fissures overlap.
+
+Smith of Kitava Playstyle
+
+A blacksmith of a fire god. You hammer out your own gear bonuses and wade into fights wreathed in flame and heavy plate.
+
+Smith of Kitava Ascendancy Mechanics and Key Notables
+
+Smith's Masterwork
+ enchants his body armour with chosen bonuses, empowers his weapons with fire, and gains notables that scale fire damage, fire resistance and armour.
+
+Smith of Kitava Strengths
+Flexible chest-armour enchantments.
+Very strong fire and armour scaling.
+Popular league starter.
+Smith of Kitava Weaknesses
+Build Diversity. Shield Wall generally makes up the large majority of Smith builds.
+Less mobile than other Strength options.
+Best Smith of Kitava Builds
+
+Popular builds are 
+Shield Wall
+, fire-converted slams, armour-stacking melee and fire totem builds. Shield Wall also got faster in 1.0, with a base attack time of 1 second (previously 1.25 seconds).
+
+Smith of Kitava Tree
+
+
+
+
+1.0 Updates
+The 
+Fire Spell on Hit
+ Skill granted by 
+Heat of the Forge
+ Ascendancy Passive Skill now grants socketed skills 20–400% increased Damage at levels 1-20. Quality now grants 0-30% increased Energy gained (previously 0-15%).
+Weapons manifested by 
+Manifest Weapon
+ from the 
+Living Weapon
+ Ascendancy Passive Skill have been forged anew, and now deal 50% more damage.
+Smith of Kitava Passives
+1. Heat of the Forge
+
+Heat of the Forge
+
+
+
+Grants Skill: 
+Fire Spell on Hit
+
+
+
+As of 1.0, Fire Spell on Hit grants its socketed skills 20-400% increased Damage at gem levels 1-20, and its Quality now grants up to 30% increased Energy gained (previously 15%).
+
+2. Against the Anvil
+
+Against the Anvil
+
+
+
+Grants Skill: 
+Temper Weapon
+
+
+
+3. Living Weapon
+
+Living Weapon
+
+
+
+Grants Skill: 
+Manifest Weapon
+
+
+
+As of 1.0, weapons created by Manifest Weapon deal 50% more damage.
+
+4a. Coal Stoker
+
+Coal Stoker
+
+
+
+Modifiers to Fire Resistance also grant Cold and Lightning Resistance at 50% of their value
+
+4b. Forged in Flame
+
+Forged in Flame
+
+
+
+Modifiers to Maximum Fire Resistance also grant Maximum Cold and Lightning Resistance
+
+5. Smith's Masterwork (free to allocate)
+
+Smith's Masterwork
+
+
+
+Can only use a Normal Body Armour
++200 to Armour for each Connected Notable Passive Skill Allocated
+
+The nodes below can only be allocated after Smith's Masterwork and each cost 1 Ascendancy Point
+
+Flowing Metal
+: Body Armour grants +50% of Armour also applies to Elemental Damage
+Molten Symbol
+: Body Armour grants 25% of Physical Damage from Hits taken as Fire Damage
+Internal Layer
+: Body Armour grants Hits against you have 100% reduced Critical Damage Bonus
+Leather Bindings
+: Body Armour grants regenerate 3% of Life per second
+Spiked Plates
+: Body Armour grants 100% increased Thorns Damage
+Support Straps
+: Body Armour grants 20% increased Strength
+Kitavan Engraving
+: Body Armour grants 15% increased maximum Life
+Tantalum Alloy
+: Body Armour grants +75% to Fire Resistance
+Heatproofing
+: Body Armour grants Unaffected by Damaging Ailments
+Kitavan Imprint
+: Body Armour grants 60% increased Glory Generation
+Tribute to Utula
+: Body Armour grants 30% increased Spirit
+Dedication to Kitava
+: Body Armour grants +100% of Armour also applies to Chaos Damage

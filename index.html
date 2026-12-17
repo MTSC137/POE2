@@ -3,296 +3,149 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Wraeclast Codex — Path of Exile 2 (1.0.0) Build &amp; Crafting Hub</title>
+  <title>Wraeclast Codex — Path of Exile 2 (1.0.0) Beginner Build Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Noto+Sans+Thai:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/hub.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Noto+Sans+Thai:wght@300;400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/hub.css?v=6">
 </head>
 <body>
-
 <canvas id="emberCanvas" aria-hidden="true"></canvas>
 
-<!-- TOPBAR -->
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="index.html">
       <div class="brand-mark">II</div>
-      <div>
-        <span class="brand-title">WRAECLAST CODEX</span>
-        <span class="brand-sub">Path of Exile 2 · Personal Build &amp; System Archive</span>
-      </div>
+      <span class="brand-title">WRAECLAST CODEX</span>
     </a>
-    <div class="topbar-meta">
-      <span class="patch-badge">Version 1.0.0 · Full Release</span>
-    </div>
+    <span class="patch-badge">Patch 1.0.0 · Beginner Friendly</span>
   </div>
 </header>
 
 <main class="wrapper">
-
-  <!-- HERO -->
   <section class="hero">
-    <div class="hero-inner">
-      <div class="hero-copy">
-        <div class="hero-eyebrow">⚔️ Path of Exile 2 · Build &amp; Guide Collection</div>
-        <h1>WRAECLAST CODEX</h1>
-        <p>
-          ศูนย์รวมไกด์บิลด์สายประชิด-เคออส-เลือดไหล ฐานข้อมูลคลาส และคู่มือการคราฟฉบับสมบูรณ์สำหรับ <strong>Path of Exile 2 (Patch 1.0.0)</strong>
-          เลือกเปิดอ่านแต่ละบิลด์ได้ทันที พร้อมตารางสกิล, ม็อดไอเทม และแนวทาง Passive Tree ครบทุกช่วงเลเวล
-        </p>
-      </div>
-      <div class="hero-stats">
-        <div class="stat-card">
-          <div class="stat-num">4</div>
-          <div class="stat-label">Custom Builds</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-num">2</div>
-          <div class="stat-label">Class &amp; Crafting</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-num">1.0</div>
-          <div class="stat-label">Patch Ready</div>
-        </div>
-      </div>
+    <div>
+      <h1>WRAECLAST CODEX</h1>
+      <p>รวมไกด์บิลด์ Path of Exile 2 แบบกระชับอ่านง่ายสำหรับมือใหม่ พร้อมไอคอนสกิล &amp; Support Gem (.png จาก Fextralife Wiki)</p>
+      <div class="hero-hint">💡 เอาเมาส์ชี้ที่ไอคอนสกิลหรือ Support Gem เพื่อดูคำอธิบายแบบสั้นๆ ได้เลย</div>
     </div>
   </section>
 
-  <!-- SEARCH & FILTER CONTROLS -->
   <div class="controls">
-    <div class="search-wrap">
-      <span class="search-icon">🔍</span>
-      <input type="text" id="guideSearch" class="search-input" placeholder="ค้นหาบิลด์, อาชีพ หรือสกิล (กด / เพื่อค้นหา)...">
-    </div>
+    <input type="text" id="guideSearch" class="search-input" placeholder="🔍 ค้นหาบิลด์ อาชีพ หรือสกิล (กด / เพื่อค้นหา)...">
     <div class="filter-pills" id="filterPills">
-      <button class="pill-btn active" data-filter="all">ทั้งหมด (6)</button>
-      <button class="pill-btn" data-filter="build">⚔️ Build Guides (4)</button>
-      <button class="pill-btn" data-filter="system">📚 Class &amp; Crafting (2)</button>
+      <button class="pill-btn active" data-filter="all">ทั้งหมด (8)</button>
+      <button class="pill-btn" data-filter="build">⚔️ Build Guides (6)</button>
+      <button class="pill-btn" data-filter="system">📚 คู่มือพื้นฐาน (2)</button>
       <button class="pill-btn" data-filter="chaos">🌑 สาย Chaos</button>
-      <button class="pill-btn" data-filter="bleed">🩸 สาย Bleed / Phys</button>
-      <button class="pill-btn" data-filter="sword">🗡️ สายดาบ</button>
+      <button class="pill-btn" data-filter="bleed">🩸 สายเลือดไหล / กายภาพ</button>
     </div>
   </div>
 
-  <!-- GROUP 1: BUILD GUIDES -->
   <section id="section-builds">
     <div class="group-header">
-      <h2>⚔️ Custom Build Guides</h2>
-      <span class="group-count" id="buildCount">4 Guides</span>
+      <h2>⚔️ Build Guides (อ่านจบไว เข้าใจง่าย)</h2>
+      <span class="group-count" id="buildCount">6 Guides</span>
     </div>
-
     <div class="cards-grid">
 
-      <!-- 1. TENNO HEIKA BANZAI -->
-      <a class="guide-card theme-crimson" href="guides/tenno-heika-banzai-duelist-guide.html" data-group="build" data-tags="build duelist knight sword 2h stun freeze oneshot worldcutter bleed phys">
-        <div class="card-top">
-          <div class="card-badges">
-            <span class="badge b-crimson">Duelist → The Knight</span>
-            <span class="badge b-frost">Heavy Stun + Freeze</span>
-            <span class="badge b-gold">2H Sword</span>
-          </div>
-          <div class="card-icon">💥</div>
-        </div>
+      <a class="guide-card theme-kirito" href="guides/black-swordsman-warbringer-dual-guide.html" data-group="build" data-tags="build warrior warbringer dual wield sword bleed kirito giant's blood berserk perforate haemorrhage intimidate">
+        <div class="card-badges"><span class="badge b-accent">Warrior → Warbringer</span><span class="badge">Dual 2H Sword</span><span class="badge">เลือดไหล · 5 ปุ่ม</span></div>
+        <h3 class="card-title">BLACK SWORDSMAN</h3>
+        <div class="card-sub">ดาบสองมือ 2 เล่มแบบ Kirito แทงรัวเลือดไหล</div>
+        <p class="card-desc">Giant's Blood ถือดาบสองมือมือละเล่ม แทง Starburst Stream ให้เลือดไหลซ้อน ระเบิดด้วย Vorpal Strike คำรามได้ไม่จำกัดจนศพระเบิดทั้งจอ</p>
+        <div class="card-icons"><span class="mini-skill skill-c-str-dex" data-tip-title="Perforate" data-tip-req="Gem Tier 5 · ตัวละคร Lv14+ (gem Lv20 ต้องตัวละคร Lv90)|Str 17–86 · Dex 17–86|อาวุธ: ดาบ|Mana 7–29 ต่อครั้ง" data-tip-type="ปุ่ม 2 · Starburst Stream · สีแดง+เขียว (STR/DEX)" data-tip-desc="แทงรัวด้วยดาบทั้งสองเล่ม ทำให้เลือดไหล"><img src="assets/icons/Perforate-skill-icon-mobalytics.png" alt="Perforate" width="26" height="26">Perforate</span><span class="mini-skill skill-c-str-dex" data-tip-title="Haemorrhage" data-tip-req="Gem Tier 3 · ตัวละคร Lv6+ (gem Lv20 ต้องตัวละคร Lv90)|Str 9–86 · Dex 9–86|อาวุธ: ดาบ|Mana 5–30 ต่อครั้ง" data-tip-type="ปุ่ม 3 · Vorpal Strike · สีแดง+เขียว (STR/DEX)" data-tip-desc="เร่งเลือดไหลของศัตรูให้ระเบิด"><img src="assets/icons/Haemorrhage-skill-icon-mobalytics.png" alt="Haemorrhage" width="26" height="26">Haemorrhage</span><span class="mini-skill skill-c-none" data-tip-title="Encase in Jade" data-tip-req="ได้จาก Ascendancy Warbringer (Jade Heritage) ไม่ต้องตัด gem|ได้ Jade 1 stack ทุกวินาที · กดแล้วใช้ Jade ทั้งหมดแลกเป็น Guard ตามเลือดสูงสุด|ระหว่างมี Guard จะไม่ได้ Jade เพิ่ม" data-tip-type="ปุ่ม 5 · Warbringer · ไม่มีสี (สกิลจาก Ascendancy)" data-tip-desc="แลก Jade ที่สะสมไว้เป็นโล่ Guard กันท่าบอส"><img src="assets/icons/Encase-in-jade-skill-icon-mobalytics.png" alt="Encase in Jade" width="26" height="26">Encase in Jade</span></div>
+        <div class="card-footer"><span class="card-meta">ระดับความยาก: ปานกลาง</span><span class="card-cta">เปิดอ่าน →</span></div>
+      </a>
+
+      <a class="guide-card theme-thunder" href="guides/thunder-breathing-master-at-arms-guide.html" data-group="build" data-tags="build duelist master-at-arms master at arms sword lightning shock zenitsu charged slash rending dash">
+        <div class="card-badges"><span class="badge b-accent">Duelist → Master-at-Arms</span><span class="badge">2H Lightning Sword</span><span class="badge">แค่ 4 ปุ่ม</span></div>
+        <h3 class="card-title">THUNDER BREATHING</h3>
+        <div class="card-sub">เก็บดาบ ชักฟันสายฟ้า พุ่งทะลุแบบ Zenitsu</div>
+        <p class="card-desc">เข้า Ready Stance แล้วปล่อย Charged Slash ยิงสายฟ้าเด้ง Shock ทั้งกลุ่ม พุ่งด้วย Rending Dash และเปิด Shock and Awe ตอนสู้บอส</p>
+        <div class="card-icons"><span class="mini-skill skill-c-str-dex" data-tip-title="Charged Slash" data-tip-req="Gem Tier 1 · ตัวละคร Lv1+ (gem Lv20 ต้องตัวละคร Lv90)|Str 4–86 · Dex 4–86 (เพิ่มตามเลเวล gem)|อาวุธ: ดาบ (ดาเมจลด 30% ถ้าถือดาบคู่)|Mana 4–33 ต่อครั้ง|ใช้จาก Ready Stance = หมุนฟัน + ยิงสายฟ้าเด้ง" data-tip-type="สกิลหลัก · ดาบ · สีแดง+เขียว (STR/DEX)" data-tip-desc="เปลี่ยนดาเมจ 75% เป็นสายฟ้า ใช้จาก Ready Stance จะหมุนฟันยิงสายฟ้าเด้ง"><img src="assets/icons/Charged-slash-skill-icon-mobalytics.png" alt="Charged Slash" width="26" height="26">Charged Slash</span><span class="mini-skill skill-c-str-dex" data-tip-title="Rending Dash" data-tip-req="Gem Tier 5 · ตัวละคร Lv14+ (gem Lv20 ต้องตัวละคร Lv90)|Str 17–86 · Dex 17–86|อาวุธ: ดาบ|Mana 23–92 ต่อครั้ง · มีคูลดาวน์|ใช้ใน Ready Stance ได้โดยไม่หลุดท่า" data-tip-type="พุ่ง · ดาบ · สีแดง+เขียว (STR/DEX)" data-tip-desc="พุ่งทะลุศัตรู ฆ่าทันทีถ้าเลือดน้อย (Cull) ไม่หลุด Ready Stance"><img src="assets/icons/Rending-dash-skill-icon-mobalytics.png" alt="Rending Dash" width="26" height="26">Rending Dash</span><span class="mini-skill skill-c-str-dex" data-tip-title="Shock and Awe" data-tip-req="Gem Tier 13 · ตัวละคร Lv52+ (gem Lv20 ต้องตัวละคร Lv90)|Str 51–86 · Dex 51–86|อาวุธ: ดาบ|ต้องมี 50 Glory (Shock ศัตรู 1 ครั้ง = 5 Glory)|Mana 43–65 · Cast Time 0.75 วิ · บัฟอยู่ 10 วิ" data-tip-type="บัฟ Glory · ดาบ · สีแดง+เขียว (STR/DEX)" data-tip-desc="Shock ศัตรูเพื่อเก็บ Glory ครบแล้วดาบติดสายฟ้า 10 วิ ยิง Charged Bolts"><img src="assets/icons/Shock-and-awe-skill-icon-mobalytics.png" alt="Shock and Awe" width="26" height="26">Shock and Awe</span></div>
+        <div class="card-footer"><span class="card-meta">ระดับความยาก: ง่าย–ปานกลาง</span><span class="card-cta">เปิดอ่าน →</span></div>
+      </a>
+
+      <a class="guide-card theme-crimson" href="guides/tenno-heika-banzai-duelist-guide.html" data-group="build" data-tags="build duelist knight sword stun freeze worldcutter bleed">
+        <div class="card-badges"><span class="badge b-accent">Duelist → Knight</span><span class="badge">2H Sword</span><span class="badge">One-Shot บอส</span></div>
         <h3 class="card-title">TENNO HEIKA BANZAI</h3>
-        <div class="card-subtitle">Worldcutter One-Shot Finisher · ล็อกบอส 2 ชั้นผ่าทีเดียวจบ</div>
-        <p class="card-desc">
-          บิลด์ดาบสองมือสายประจัญบาน ใช้รถศึก <strong>Liberator's Chariot</strong> สตันบอส 800% สลับการแช่แข็ง Freeze ล็อกตาย 2 ชั้น แล้วซ้อนตัวคูณ Squire (+60% more) + Intimidate + Echoing Strikes ผ่าปิดฉากด้วย Worldcutter
-        </p>
-        <div class="skill-chips">
-          <span class="chip">Worldcutter</span>
-          <span class="chip">Liberator's Chariot</span>
-          <span class="chip">Summon Squire</span>
-          <span class="chip">Echoing Strikes</span>
-        </div>
-        <div class="card-footer">
-          <span class="card-meta">Act 1–6 &amp; Endgame · 6 หัวข้อครบ</span>
-          <span class="card-cta">เปิดอ่านไกด์ →</span>
-        </div>
+        <div class="card-sub">สตัน &amp; แช่แข็งล็อกบอส แล้วผ่าทีเดียวจบ</div>
+        <p class="card-desc">พุ่งรถศึกชนบอสติดสตันสลับแช่แข็งให้นิ่ง แล้วชาร์จ Worldcutter ผ่าทีเดียวจบ</p>
+        <div class="card-icons"><span class="mini-skill skill-c-str-dex" data-tip-title="Worldcutter" data-tip-req="Gem Tier 11 · ตัวละคร Lv41+ (gem Lv20 ต้องตัวละคร Lv90)|Str 41–86 · Dex 41–86|อาวุธ: ดาบ|Mana 1.1–2.3 ต่อครั้ง" data-tip-type="สกิลหลัก · ดาบ 2 มือ · สีแดง+เขียว (STR/DEX)" data-tip-desc="กดค้างชาร์จแล้วฟันผ่าหน้าจอ ดาเมจแรงที่สุดในสายดาบ"><img src="assets/icons/Worldcutter-skill-icon-mobalytics.png" alt="Worldcutter" width="26" height="26">Worldcutter</span><span class="mini-skill skill-c-none" data-tip-title="Liberator&#x27;s Chariot" data-tip-req="ได้จาก Ascendancy Knight (Glorious Entrance) ไม่ต้องตัด gem|ต้องมี Glory เต็มก่อน (ได้ Glory จากการโจมตีศัตรู)|Mana 7.2 ต่อครั้ง · กดค้าง (Channelling) เพื่อขี่รถศึก" data-tip-type="สกิล Knight · รถศึก · ไม่มีสี (สกิลจาก Ascendancy)" data-tip-desc="ขี่รถศึกพุ่งชน ทำศัตรูและบอสติดสตันง่ายขึ้น 800% + ปักธงให้ฟรี"><img src="assets/icons/Liberators-chariot-skill-icon-mobalytics.png" alt="Liberator&#x27;s Chariot" width="26" height="26">Liberator&#x27;s Chariot</span><span class="mini-skill skill-c-none" data-tip-title="Summon Squire" data-tip-req="ได้จาก Ascendancy Knight (Esteemed Mentor) ไม่ต้องตัด gem|ใส่อุปกรณ์และสกิลให้ Squire ได้ในหน้า Skills|Cast Time 1 วิ" data-tip-type="สกิล Knight · คู่หู · ไม่มีสี (สกิลจาก Ascendancy)" data-tip-desc="เรียกคู่หูช่วยสู้ ยิ่งคู่หูใช้สกิลหลากหลาย เรายิ่งตีแรงขึ้นสูงสุด +60%"><img src="assets/icons/Summon-squire-skill-icon-mobalytics.png" alt="Summon Squire" width="26" height="26">Summon Squire</span></div>
+        <div class="card-footer"><span class="card-meta">ระดับความยาก: ปานกลาง</span><span class="card-cta">เปิดอ่าน →</span></div>
       </a>
 
-      <!-- 2. KOKUTO YORU -->
-      <a class="guide-card theme-chaos" href="guides/kokuto-yoru-monk-chayula-guide.html" data-group="build" data-tags="build monk chayula chaos sword 2h cyclone worldcutter es hp">
-        <div class="card-top">
-          <div class="card-badges">
-            <span class="badge b-chaos">Monk → Acolyte of Chayula</span>
-            <span class="badge b-gold">2H Chaos Sword</span>
-            <span class="badge b-frost">ES + HP Tank</span>
-          </div>
-          <div class="card-icon">🌑</div>
-        </div>
+      <a class="guide-card theme-chaos" href="guides/kokuto-yoru-monk-chayula-guide.html" data-group="build" data-tags="build monk chayula chaos sword cyclone worldcutter">
+        <div class="card-badges"><span class="badge b-accent">Monk → Chayula</span><span class="badge">2H Chaos Sword</span><span class="badge">มือใหม่เล่นง่าย</span></div>
         <h3 class="card-title">KOKUTO YORU</h3>
-        <div class="card-subtitle">ดาบดำผ่ามิติ · Cyclone ดูดไฟ Chayula + Worldcutter Extra Chaos</div>
-        <p class="card-desc">
-          ผสานพลังความมืดแห่ง Chayula เข้ากับดาบสองมือ หมุน <strong>Cyclone</strong> ดูดเปลวไฟม่วงพร้อม Instant Mana Leech ฟื้นฟู Energy Shield ทันที ปั้นฐานป้องกัน <strong>Energy Shield + HP</strong> แล้วปิดบอสด้วย Worldcutter อัด Extra Chaos
-        </p>
-        <div class="skill-chips">
-          <span class="chip">Cyclone</span>
-          <span class="chip">Worldcutter</span>
-          <span class="chip">Reality Rending</span>
-          <span class="chip">Withering Presence</span>
-        </div>
-        <div class="card-footer">
-          <span class="card-meta">Act 1–6 &amp; Endgame · ES + HP Tree</span>
-          <span class="card-cta">เปิดอ่านไกด์ →</span>
-        </div>
+        <div class="card-sub">ปั่น Cyclone ดูดไฟเคออส + เกราะ ES เด้งเต็มตลอด</div>
+        <p class="card-desc">หมุน Cyclone เคลียร์แมปลื่นๆ พร้อมดูดมานาเด้งเกราะ ES ทันที ปิดบอสด้วย Worldcutter</p>
+        <div class="card-icons"><span class="mini-skill skill-c-str-dex" data-tip-title="Cyclone" data-tip-req="Gem Tier 7 · ตัวละคร Lv22+ (gem Lv20 ต้องตัวละคร Lv90)|Str 24–86 · Dex 24–86|อาวุธ: ดาบ|Mana 15.5–49.3 ต่อครั้ง" data-tip-type="สกิลหลัก · ดาบ 2 มือ / คู่ · สีแดง+เขียว (STR/DEX)" data-tip-desc="กดค้างหมุนตัวฟันขณะเดิน เคลียร์มอนรอบตัวลื่นมาก"><img src="assets/icons/Cyclone-skill-icon-mobalytics.png" alt="Cyclone" width="26" height="26">Cyclone</span><span class="mini-skill skill-c-str-dex" data-tip-title="Worldcutter" data-tip-req="Gem Tier 11 · ตัวละคร Lv41+ (gem Lv20 ต้องตัวละคร Lv90)|Str 41–86 · Dex 41–86|อาวุธ: ดาบ|Mana 1.1–2.3 ต่อครั้ง" data-tip-type="สกิลหลัก · ดาบ 2 มือ · สีแดง+เขียว (STR/DEX)" data-tip-desc="กดค้างชาร์จแล้วฟันผ่าหน้าจอ ดาเมจแรงที่สุดในสายดาบ"><img src="assets/icons/Worldcutter-skill-icon-mobalytics.png" alt="Worldcutter" width="26" height="26">Worldcutter</span><span class="mini-skill skill-c-int" data-tip-title="Withering Presence" data-tip-req="Gem Tier 4 · ตัวละคร Lv10+ (gem Lv20 ต้องตัวละคร Lv90)|Int 21–157|ใช้ Spirit 30 (เปิดค้างไว้) · Cast Time 1 วิ" data-tip-type="Spirit Buff · ออร่า · สีฟ้า (INT)" data-tip-desc="ออร่าแปะสถานะ Withered รอบตัว ทำให้ศัตรูรับดาเมจเคออสแรงขึ้นเรื่อยๆ"><img src="assets/icons/Withering-presence-skill-icon-poe2-wiki-guide.png" alt="Withering Presence" width="26" height="26">Withering Presence</span></div>
+        <div class="card-footer"><span class="card-meta">ระดับความยาก: ง่าย</span><span class="card-cta">เปิดอ่าน →</span></div>
       </a>
 
-      <!-- 3. SOULREAVER LICH -->
-      <a class="guide-card theme-soul" href="guides/soulreaver-lich-1h-sword-guide.html" data-group="build" data-tags="build witch lich chaos sword 1h focus midrange slicing winds earthrend">
-        <div class="card-top">
-          <div class="card-badges">
-            <span class="badge b-soul">Witch → Lich</span>
-            <span class="badge b-chaos">1H Sword + Focus</span>
-            <span class="badge b-muted">No Cyclone</span>
-          </div>
-          <div class="card-icon">💀</div>
-        </div>
+      <a class="guide-card theme-soul" href="guides/soulreaver-lich-1h-sword-guide.html" data-group="build" data-tags="build witch lich chaos sword 1h focus slicing winds earthrend">
+        <div class="card-badges"><span class="badge b-accent">Witch → Lich</span><span class="badge">1H Sword + Focus</span><span class="badge">ตีระยะกลาง</span></div>
         <h3 class="card-title">SOULREAVER LICH</h3>
-        <div class="card-subtitle">ดาบมือเดียวระยะกลาง–ไกล · Unholy Might + ระเบิดศพ Rupture the Soul</div>
-        <p class="card-desc">
-          ปั้น Lich ถือ <strong>1H Sword + Pure ES Focus</strong> โดยไม่ต้องเสี่ยงยืนปั่นประชิด เลือกเล่นได้ 2 สไตล์ (คมลม <em>Slicing Winds</em> หรือปักดาบช็อตสายฟ้า <em>Earthrend + Charged Slash</em>) พ่วง +30% Extra Chaos ระเบิดศพหายทั้งจอ
-        </p>
-        <div class="skill-chips">
-          <span class="chip">Slicing Winds</span>
-          <span class="chip">Earthrend</span>
-          <span class="chip">Unholy Might</span>
-          <span class="chip">Rupture the Soul</span>
-        </div>
-        <div class="card-footer">
-          <span class="card-meta">สลับดู Gem สไตล์ A / B ได้ในหน้า</span>
-          <span class="card-cta">เปิดอ่านไกด์ →</span>
-        </div>
+        <div class="card-sub">ดาบมือเดียวระยะกลาง ระเบิดศพเคออสหายทั้งจอ</div>
+        <p class="card-desc">ยืนสาดคมลมหรือปักดาบช็อตสายฟ้าจากระยะปลอดภัย ไม่ต้องเอาหน้าไปยืนปั่นชนบอส</p>
+        <div class="card-icons"><span class="mini-skill skill-c-str-dex" data-tip-title="Slicing Winds" data-tip-req="Gem Tier 7 · ตัวละคร Lv22+ (gem Lv20 ต้องตัวละคร Lv90)|Str 24–86 · Dex 24–86|อาวุธ: ดาบ|Mana 27–65 ต่อครั้ง · Cast Time 0.75 วิ" data-tip-type="สกิลระยะกลาง · 5 เมตร · สีแดง+เขียว (STR/DEX)" data-tip-desc="ฟันปล่อยคมลมระยะ 5 เมตร ตีจากระยะปลอดภัย ไม่ต้องยืนชน"><img src="assets/icons/Slicing-winds-skill-icon-mobalytics.png" alt="Slicing Winds" width="26" height="26">Slicing Winds</span><span class="mini-skill skill-c-str-dex" data-tip-title="Earthrend" data-tip-req="Gem Tier 3 · ตัวละคร Lv6+ (gem Lv20 ต้องตัวละคร Lv90)|Str 9–86 · Dex 9–86|อาวุธ: ดาบ|Mana 6–34 ต่อครั้ง" data-tip-type="สกิลระยะไกล · ปักดาบ · สีแดง+เขียว (STR/DEX)" data-tip-desc="กรีดพื้นปักดาบลงสนามรบ เป็นเสาล่อสายฟ้าให้สกิลอื่นมาช็อต"><img src="assets/icons/Earthrend-skill-icon-mobalytics.png" alt="Earthrend" width="26" height="26">Earthrend</span><span class="mini-skill skill-c-int" data-tip-title="Despair" data-tip-req="Gem Tier 9 · ตัวละคร Lv31+ (gem Lv20 ต้องตัวละคร Lv90)|Int 57–157|Mana 89–178 ต่อครั้ง · Cast Time 0.7 วิ" data-tip-type="คำสาป · สายเคออส · สีฟ้า (INT)" data-tip-desc="ลดค่าต้านทานเคออสของศัตรู ทำให้บอสโดนดาเมจเคออสแรงขึ้นมาก"><img src="assets/icons/Despair-skill-icon-poe2-wiki-guide.png" alt="Despair" width="26" height="26">Despair</span></div>
+        <div class="card-footer"><span class="card-meta">เลือกเล่นได้ 2 สไตล์ในหน้า</span><span class="card-cta">เปิดอ่าน →</span></div>
       </a>
 
-      <!-- 4. CRIMSON VALKYRIE (AMAZON) -->
-      <a class="guide-card theme-blood" href="guides/amazon-crit-bleed-sword-guide.html" data-group="build" data-tags="build huntress amazon bleed phys crit sword 2h 1h buckler rupture">
-        <div class="card-top">
-          <div class="card-badges">
-            <span class="badge b-blood">Huntress → Amazon</span>
-            <span class="badge b-gold">Crit Bleed &amp; Rupture</span>
-            <span class="badge b-muted">S-Tier Bossing</span>
-          </div>
-          <div class="card-icon">🩸</div>
-        </div>
+      <a class="guide-card theme-blood" href="guides/amazon-crit-bleed-sword-guide.html" data-group="build" data-tags="build huntress amazon bleed crit sword rupture">
+        <div class="card-badges"><span class="badge b-accent">Huntress → Amazon</span><span class="badge">Crit Bleed</span><span class="badge">⭐ แนะนำเริ่มลีก</span></div>
         <h3 class="card-title">CRIMSON VALKYRIE</h3>
-        <div class="card-subtitle">Amazon Crit Bleed Sword · แปลง Accuracy เป็น Crit ละลายบอส</div>
-        <p class="card-desc">
-          สายเลือดไหลตีบอสสุดโหดที่แปลง Accuracy ส่วนเกินเป็น Crit Chance คู่กับจุดอ่อน +50% more Damage แปะ Bleed ก้อนยักษ์แล้วเร่งด้วย <strong>Haemorrhage (Rupture)</strong> พร้อมตาราง <strong>ม็อดไอเทม Prefix / Suffix ครบทุกช่อง</strong>
-        </p>
-        <div class="skill-chips">
-          <span class="chip">Worldcutter / Perforate</span>
-          <span class="chip">Haemorrhage</span>
-          <span class="chip">Herald of Blood</span>
-          <span class="chip">Prefix/Suffix Mods</span>
-        </div>
-        <div class="card-footer">
-          <span class="card-meta">League Starter · ตารางม็อดครบ 10 ช่อง</span>
-          <span class="card-cta">เปิดอ่านไกด์ →</span>
-        </div>
+        <div class="card-sub">ดาบสายเลือดไหลติดคริ ตีบอสละลายไว ของไม่แพง</div>
+        <p class="card-desc">แปลงความแม่นยำเป็นคริติคอล ฟันโดนจุดอ่อนบอสแปะเลือดไหลก้อนยักษ์แล้วเร่งให้หมดหลอด</p>
+        <div class="card-icons"><span class="mini-skill skill-c-str-dex" data-tip-title="Perforate" data-tip-req="Gem Tier 5 · ตัวละคร Lv14+ (gem Lv20 ต้องตัวละคร Lv90)|Str 17–86 · Dex 17–86|อาวุธ: ดาบ|Mana 7–29 ต่อครั้ง" data-tip-type="สกิลโจมตี · เลือดไหล · สีแดง+เขียว (STR/DEX)" data-tip-desc="แทงรัวปิดท้ายติดเลือดไหล ใน Blood Stance จะระเบิดวงเลือดรอบตัว"><img src="assets/icons/Perforate-skill-icon-mobalytics.png" alt="Perforate" width="26" height="26">Perforate</span><span class="mini-skill skill-c-str-dex" data-tip-title="Haemorrhage" data-tip-req="Gem Tier 3 · ตัวละคร Lv6+ (gem Lv20 ต้องตัวละคร Lv90)|Str 9–86 · Dex 9–86|อาวุธ: ดาบ|Mana 5–30 ต่อครั้ง" data-tip-type="สกิลเร่งเลือดไหล · สีแดง+เขียว (STR/DEX)" data-tip-desc="ฟันกวาดทำให้เลือดไหลติด Rupture (เลือดศัตรูลดไวขึ้นมาก)"><img src="assets/icons/Haemorrhage-skill-icon-mobalytics.png" alt="Haemorrhage" width="26" height="26">Haemorrhage</span><span class="mini-skill skill-c-str-dex" data-tip-title="Herald of Blood" data-tip-req="Gem Tier 4 · ตัวละคร Lv10+ (gem Lv20 ต้องตัวละคร Lv90)|Str 13–86 · Dex 13–86|อาวุธ: หอก / ดาบ|ใช้ Spirit 30 (เปิดค้างไว้)" data-tip-type="Spirit Buff · ระเบิดเลือด · สีแดง+เขียว (STR/DEX)" data-tip-desc="เมื่อศัตรูที่ติดเลือดไหลตาย จะระเบิดเลือดลามใส่ตัวข้างๆ เคลียร์แมปไวมาก"><img src="assets/icons/Herald-of-blood-skill-icon-mobalytics.png" alt="Herald of Blood" width="26" height="26">Herald of Blood</span></div>
+        <div class="card-footer"><span class="card-meta">ระดับความยาก: ง่าย · งบน้อย</span><span class="card-cta">เปิดอ่าน →</span></div>
       </a>
 
     </div>
   </section>
 
-  <!-- GROUP 2: CLASS ENCYCLOPEDIA & CRAFTING -->
   <section id="section-systems">
     <div class="group-header">
-      <h2>📚 Class Encyclopedia &amp; Crafting Reference</h2>
+      <h2>📚 คู่มือพื้นฐาน (Class &amp; Crafting)</h2>
       <span class="group-count" id="systemCount">2 Guides</span>
     </div>
-
     <div class="cards-grid">
 
-      <!-- 5. THE DUELIST ENCYCLOPEDIA -->
-      <a class="guide-card theme-gold" href="guides/poe2-duelist-1.0-guide.html" data-group="system" data-tags="system duelist knight master at arms sword skills patch 1.0 wiki">
-        <div class="card-top">
-          <div class="card-badges">
-            <span class="badge b-gold">Class Encyclopedia</span>
-            <span class="badge b-crimson">Patch 1.0.0</span>
-            <span class="badge b-muted">24 Sword Skills</span>
-          </div>
-          <div class="card-icon">🛡️</div>
-        </div>
+      <a class="guide-card theme-gold" href="guides/poe2-duelist-1.0-guide.html" data-group="system" data-tags="system duelist knight sword skills">
+        <div class="card-badges"><span class="badge b-accent">Class Reference</span><span class="badge">17 สกิลดาบ + รูป</span></div>
         <h3 class="card-title">THE DUELIST 1.0 GUIDE</h3>
-        <div class="card-subtitle">สารานุกรม Duelist ฉบับเต็ม · สกิลดาบ, Stances, Knight &amp; 5 ธงจักรวรรดิ</div>
-        <p class="card-desc">
-          รวมข้อมูลคลาสใหม่ The Duelist ใน 1.0.0 ครบทุกมิติ: ระบบ Ready / Blood / Sand Stance, ตารางค้นหาสกิลดาบครบ 24 สกิล, โหนด Knight Ascendancy ทั้งหมด, เปรียบเทียบ 5 ธงจักรวรรดิ และ 4 แนวทางบิลด์ยอดนิยม
-        </p>
-        <div class="skill-chips">
-          <span class="chip">Dynamic Stances</span>
-          <span class="chip">24 Sword Skills</span>
-          <span class="chip">5 Empire Standards</span>
-          <span class="chip">Knight Tree</span>
-        </div>
-        <div class="card-footer">
-          <span class="card-meta">มีระบบค้นหา &amp; กรองสกิลในตัว</span>
-          <span class="card-cta">เปิดอ่านฐานข้อมูล →</span>
-        </div>
+        <div class="card-sub">สรุปคลาสใหม่ Duelist แบบสั้นเข้าใจง่าย</div>
+        <p class="card-desc">อธิบายระบบ 3 ท่วงท่า (Ready / Blood / Sand), รวมสกิลดาบพร้อมรูปและธงจักรวรรดิทั้ง 5 แบบ</p>
+        <div class="card-icons"><span class="mini-skill skill-c-str-dex" data-tip-title="Bloodied Blade" data-tip-req="Gem Tier 1 · ตัวละคร Lv1+ (gem Lv20 ต้องตัวละคร Lv90)|Str 4–86 · Dex 4–86|อาวุธ: ดาบ|Mana 0.2–1 ต่อครั้ง" data-tip-type="สกิลตั้งท่า · Blood Stance · สีแดง+เขียว (STR/DEX)" data-tip-desc="พุ่งฟันระเบิดเลือด กดค้างเมื่อศัตรูติดเลือดไหลเพื่อเข้า Blood Stance"><img src="assets/icons/Bloodied-blade-skill-icon-mobalytics.png" alt="Bloodied Blade" width="26" height="26">Bloodied Blade</span><span class="mini-skill skill-c-str-dex" data-tip-title="Sand Scour" data-tip-req="Gem Tier 1 · ตัวละคร Lv1+ (gem Lv20 ต้องตัวละคร Lv90)|Str 4–86 · Dex 4–86|อาวุธ: ดาบ|Mana 0.1–0.9 ต่อครั้ง" data-tip-type="สกิลตั้งท่า · Sand Stance · สีแดง+เขียว (STR/DEX)" data-tip-desc="ก้าวถอยฟันทำให้ศัตรูตาบอด กดค้างเพื่อเข้า Sand Stance ยิงกงจักรทราย"><img src="assets/icons/Sand-scour-skill-icon-mobalytics.png" alt="Sand Scour" width="26" height="26">Sand Scour</span><span class="mini-skill skill-c-str-dex" data-tip-title="Rain of Steel" data-tip-req="Gem Tier 13 · ตัวละคร Lv52+ (gem Lv20 ต้องตัวละคร Lv90)|Str 51–86 · Dex 51–86|อาวุธ: ดาบ|Mana 41–73 ต่อครั้ง" data-tip-type="สกิล Glory · ฝนดาบ · สีแดง+เขียว (STR/DEX)" data-tip-desc="เก็บเกจ Glory จากการสตัน เมื่อเต็มจะเรียกฝนดาบถล่มเต็มพื้นที่"><img src="assets/icons/Rain-of-steel-skill-icon-mobalytics.png" alt="Rain of Steel" width="26" height="26">Rain of Steel</span></div>
+        <div class="card-footer"><span class="card-meta">อ่านจบใน 2 นาที</span><span class="card-cta">เปิดอ่าน →</span></div>
       </a>
 
-      <!-- 6. POE2 CRAFTING CHEAT SHEET -->
-      <a class="guide-card theme-amber" href="guides/poe2-crafting-basics-ezmode-guide.html" data-group="system" data-tags="system crafting currency prefix suffix vaal omen essence market">
-        <div class="card-top">
-          <div class="card-badges">
-            <span class="badge b-gold">Crafting Cheat Sheet</span>
-            <span class="badge b-muted">สรุปจาก EZ MODE</span>
-          </div>
-          <div class="card-icon">⚒️</div>
-        </div>
-        <h3 class="card-title">POE2 CRAFTING GUIDE</h3>
-        <div class="card-subtitle">คู่มือการคราฟฉบับครบเข้าใจง่าย · Rarity, Currency, โต๊ะช่าง &amp; คีย์ลัดตลาด</div>
-        <p class="card-desc">
-          สรุปพื้นฐานการคราฟแบบกระชับอ่านจบไว ตั้งแต่ระดับสีไอเทม, Implicit/Explicit, Item Level, คู่มือ Currency ครบทุกเม็ด (รวม Omens, Essences, Abyssal, Aldur), การปิดงานด้วย Vaal Orb และคีย์ลัดเช็กราคาตลาด
-        </p>
-        <div class="skill-chips">
-          <span class="chip">Prefix / Suffix</span>
-          <span class="chip">Currency Tabs</span>
-          <span class="chip">Vaal &amp; Anoint</span>
-          <span class="chip">Alt+Shift Market</span>
-        </div>
-        <div class="card-footer">
-          <span class="card-meta">พร้อมปุ่ม Timestamp ข้ามไปดูคลิป</span>
-          <span class="card-cta">เปิดอ่านคู่มือคราฟ →</span>
-        </div>
+      <a class="guide-card theme-amber" href="guides/poe2-crafting-basics-ezmode-guide.html" data-group="system" data-tags="system crafting currency vaal market">
+        <div class="card-badges"><span class="badge b-accent">Crafting 101</span><span class="badge">สรุปจาก EZ MODE</span></div>
+        <h3 class="card-title">POE2 CRAFTING ฉบับมือใหม่</h3>
+        <div class="card-sub">สีไอเทม, หินคราฟหลัก, แต่งจบงาน &amp; คีย์ลัดตลาด</div>
+        <p class="card-desc">ตัดคำศัพท์ยากๆ ออก สรุปเฉพาะหินที่ใช้จริง ขั้นตอนเจาะรู และคีย์ลัดเช็กราคาตลาด</p>
+        <div class="card-footer"><span class="card-meta">อ่านจบใน 1 นาที</span><span class="card-cta">เปิดอ่าน →</span></div>
       </a>
 
     </div>
   </section>
 
-  <!-- EMPTY SEARCH STATE -->
-  <div id="emptyState" class="empty-state">
-    ไม่พบไกด์ที่ตรงกับคำค้นหา ลองลบคำค้นหรือกดเลือกตัวกรอง <strong>"ทั้งหมด"</strong> ครับ
+  <div id="emptyState" class="empty-state">ไม่พบไกด์ที่ตรงกับคำค้นหา ลองกดปุ่ม <strong>"ทั้งหมด"</strong> ครับ</div>
+
+  <div class="ref-grid">
+    <a class="ref-link" href="https://pathofexile2.wiki.fextralife.com/Skill_Gems" target="_blank" rel="noopener"><span class="ref-name">Fextralife — Skill Gems</span><span class="ref-sub">รูปและข้อมูล Skill Gems (.png)</span></a>
+    <a class="ref-link" href="https://pathofexile2.wiki.fextralife.com/Gems" target="_blank" rel="noopener"><span class="ref-name">Fextralife — All Gems</span><span class="ref-sub">ฐานข้อมูล Gem ทั้งหมด</span></a>
+    <a class="ref-link" href="https://poe2db.tw/us/Version_1.0.0" target="_blank" rel="noopener"><span class="ref-name">PoE2DB — Patch 1.0.0</span><span class="ref-sub">Patch Notes &amp; ฐานข้อมูลไอเทม</span></a>
+    <a class="ref-link" href="https://mobalytics.gg/poe-2/planner/builds" target="_blank" rel="noopener"><span class="ref-name">Mobalytics Planner</span><span class="ref-sub">เว็บวางแผน Passive Tree</span></a>
   </div>
 
-  <!-- EXTERNAL QUICK REFERENCES -->
-  <section class="ref-section">
-    <h3>🔗 แหล่งอ้างอิง &amp; เครื่องมือ Path of Exile 2</h3>
-    <div class="ref-grid">
-      <a class="ref-link" href="https://poe2db.tw/us/Version_1.0.0" target="_blank" rel="noopener">
-        <span class="ref-name">PoE2DB — Patch 1.0.0</span>
-        <span class="ref-sub">Patch Notes &amp; ฐานข้อมูลไอเทม</span>
-      </a>
-      <a class="ref-link" href="https://poe2db.tw/us/Modifiers" target="_blank" rel="noopener">
-        <span class="ref-name">PoE2DB — Modifiers</span>
-        <span class="ref-sub">เช็ก Prefix / Suffix &amp; โอกาสออกม็อด</span>
-      </a>
-      <a class="ref-link" href="https://mobalytics.gg/poe-2/planner/builds" target="_blank" rel="noopener">
-        <span class="ref-name">Mobalytics Build Planner</span>
-        <span class="ref-sub">วางแผน Passive Tree &amp; Skill</span>
-      </a>
-      <a class="ref-link" href="https://madcatgxg.github.io/poe2-patch1.0/" target="_blank" rel="noopener">
-        <span class="ref-name">PoE 2 Patch 1.0 Reference</span>
-        <span class="ref-sub">ลิงก์อ้างอิงแพตช์ 1.0.0</span>
-      </a>
-    </div>
-  </section>
-
-  <footer>
-    WRAECLAST CODEX · Path of Exile 2 (Version 1.0.0) Build &amp; Crafting Hub · Built for GitHub Pages
-  </footer>
+  <footer>WRAECLAST CODEX · Path of Exile 2 (Version 1.0.0) · PNG Icons via Fextralife Wiki</footer>
 </main>
 
+<script src="assets/js/tooltip.js?v=6"></script>
 <script src="assets/js/hub.js"></script>
 </body>
 </html>

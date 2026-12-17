@@ -1,0 +1,141 @@
+Path of Exile 2
+Guides
+Amazon Ascendancy Class Guide: Tree & Passive Nodes
+PoE 2 
+Amazon Ascendancy Class Guide: Tree & Passive Nodes
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+5
+0
+Amazon Overview
+
+The Amazon is the Huntress's precise, accuracy-driven ascendancy. It arrived with the Huntress in patch 0.2.0 (Dawn of the Hunt, April 2025). You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Huntress.
+
+Amazon Attributes and Passive Tree Starting Position
+
+As a Huntress ascendancy, the Amazon is a pure Dexterity class starting with 7 Strength, 15 Dexterity and 7 Intelligence. It starts in the lower right of the passive tree in the Dexterity zone, near evasion, accuracy, projectile and spear clusters.
+
+Amazon Signature Weapons and Skills
+
+Spears, often with a buckler or targe. Signature skills include 
+Lightning Spear
+, 
+Twister
+, 
+Explosive Spear
+ and elemental infusion combos.
+
+Amazon Playstyle
+
+A disciplined warrior-hunter. You strike with pinpoint accuracy, infuse your spear with the elements and cripple the toughest enemies.
+
+Amazon Ascendancy Mechanics and Key Notables
+
+Amazon notables infuse attacks with elemental power, convert accuracy into damage, add leech from elemental damage, and deal crippling blows to rare and unique monsters. Turning excess accuracy into Critical Hit Chance is worth more in 1.0, because almost all increased Critical Hit Chance was removed from the passive tree.
+
+Amazon Strengths
+Very strong single-target damage.
+Good sustain from leech.
+Proven popularity and strength since launch.
+Amazon Weaknesses
+Needs heavy accuracy investment.
+Fewer defensive tools than other ascendancies.
+Best Amazon Builds
+
+Popular builds are Lightning Spear, Twister, Explosive Spear and elemental infusion builds. In 1.0, Explosive Spear's Frenzy Charged variant hits harder (200-817% damage, up from 200-724%) and gains 25% of damage as Extra Fire, while Twister was toned down (65-171% Attack Damage, down from 80-232%).
+
+Amazon Tree
+
+
+
+
+Amazon Passives
+1. Critical Strike
+
+Critical Strike
+
+
+
+Chance to Hit with Attacks can exceed 100%
+Gain additional Critical Hit Chance equal to 25% of excess chance to hit with Attacks
+
+This node is more valuable in 1.0, because almost all increased Critical Hit Chance was removed from the passive tree. Excess accuracy is now one of the few reliable ways to raise your crit chance.
+
+2. Penetrate
+
+Penetrate
+
+
+
+Attacks using your Weapons have Added Physical Damage equal to 25% of the Accuracy Rating on the Weapon
+
+3. Predatory Instinct
+
+Predatory Instinct
+
+
+
+Reveal Weaknesses against Rare and Unique enemies
+50% more damage against enemies with an Open Weakness
+
+4. In for the Kill
+
+In for the Kill
+
+
+
+20% increased Movement Speed while an enemy with an Open Weakness is in your Presence
+40% increased Skill Speed while an enemy with an Open Weakness is in your Presence
+
+5. Elemental Surge
+
+Elemental Surge
+
+
+
+Grants Skill: 
+Elemental Surge
+
+
+
+When you consume a Charge Trigger Elemental Surge to gain 3 Lightning Surges
+
+6. Surging Avatar
+
+Surging Avatar
+
+
+
+When you Consume a Charge, Trigger Elemental Surge to gain 2 Cold Surges
+When you Consume a Charge, Trigger Elemental Surge to gain 2 Fire Surges
+Gain 1 fewer Lightning Surge from Triggering Elemental Surge
+
+7. Mystic Harvest
+
+Mystic Harvest
+
+
+
+Life Leech recovers based on your Elemental damage as well as Physical damage
+
+8. Stalking Panther
+
+Stalking Panther
+
+
+
+Evasion Rating from Equipped Helmet, Gloves, and Boots is doubled
+Evasion Rating from Equipped Body Armour is halved
+
+9. Azmeri Brew
+
+Azmeri Brew
+
+
+
+Life Flasks also recover Mana
+Mana Flasks also recover Life

@@ -1,0 +1,200 @@
+Path of Exile 2
+Guides
+Huntress Guide - Overview, Skills, and Ascendancies
+PoE 2 
+Huntress Guide - Overview, Skills, and Ascendancies
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+10
+0
+Huntress Overview
+
+The Huntress is Path of Exile 2's Azmeri spear fighter, striking up close and throwing from mid-range. She arrived in patch 0.2.0 (Dawn of the Hunt, April 2025) and gained her third and final ascendancy, the Spirit Walker, in 0.5.0. The 1.0 full release adds 31 new Huntress-themed passives to the tree and a new spear skill, 
+Blood Rage
+.
+
+Huntress Attributes and Passive Tree Starting Position
+
+The Huntress is a pure Dexterity class, starting with 7 Strength, 15 Dexterity and 7 Intelligence. She starts in the lower right of the passive tree in the Dexterity zone, sharing the region with the Ranger but with her own starting nodes. Nearby clusters favour evasion, projectile and melee damage and movement speed. Bleeding sources were removed from the passive tree in 1.0, but Bleeding's base Magnitude doubled to 30% of the Hit's Physical damage and it now lasts 8 seconds on monsters. The new Arcane Archery keystone, east of the Ranger/Huntress start, lets you equip a Wand while wielding a Bow (with 50% reduced bonuses from the Wand).
+
+Huntress Signature Weapons and Skills
+
+Spears, often paired with a buckler or targe for parrying. Signature skills include 
+Lightning Spear
+, 
+Twister
+, 
+Whirling Slash
+, 
+Explosive Spear
+, 
+Rake
+, 
+Thunderous Leap
+, 
+Blood Hunt
+ and 
+Spear of Solaris
+.
+
+Huntress Playstyle
+
+Agile, aggressive and combo-heavy. You stab a nearby target, disengage, throw your spear, then leap back in to detonate it. Skills flow into each other, such as firing Twister through a Whirling Slash whirlwind to spawn extra tornadoes. In 1.0, Lightning Spear, Twister, Glacial Lance, Explosive Spear, Whirlwind Lance and Storm Lance slow you less while in use (a 50% movement speed penalty, down from 70%), so spears play even more like a mobile ranged weapon.
+
+Huntress Strengths
+Spears work at both melee and range, giving great flexibility.
+High mobility and evasion, plus parry from bucklers or targes. Targes grant Parry as of 1.0, and Parry damage now scales with gem level and your shield's Armour and Evasion.
+Strong elemental and bleed combo damage.
+Huntress Weaknesses
+Low armour and life; mistakes in melee range hurt.
+Combo-reliant damage takes practice to execute.
+Bucklers and targes need active parry timing to get full value.
+Best Huntress Builds
+
+Popular archetypes are lightning spear projectile builds, Twister and whirlwind combos, bleed builds and companion or spirit builds. Bleed builds now get their Bleeding from skills and gear, since 1.0 removed Bleeding sources from the passive tree and took the 100% more Bleeding Magnitude off Rake.
+
+Huntress Ascendancy Classes
+
+The Huntress has three ascendancies: the Amazon, a precise accuracy-driven fighter; the Ritualist, who gains power through sacrifice; and the Spirit Walker, who calls on Azmeri animal spirits and tames beasts. You choose one after completing your first Ascendancy Trial.
+
+The Ritualist
+
+
+
+
+The Ritualist draws power from rituals as the name implies, sacrificing mana, spirit or resistances in return for a third ring slot with empowered bonuses from all equipped rings and amulets!
+
+Go to Ascendancy Page
+
+The Amazon
+
+
+
+
+The Amazon can spot weaknesses in their prey, allowing for much more Damage output. They can also make use of excess accuracy rating to improve their critical hit chance, and even use the stat directly on weapons for a base Damage boost!
+
+Go to Ascendancy Page
+
+The Spirit Walker
+
+
+
+
+The Spirit Walker has the exclusive ability to tame a unique beast boss to keep as a pet! This minion can be powered up to demolish your foes, or alternatively you may wish to specialise into nature wisps to improve your projectile skills amongst other effects.
+
+Go to Ascendancy Page
+
+Huntress Skill Gems
+Tier 1
+Twister
+
+
+Explosive Spear
+
+
+Disengage
+
+
+Whirling Slash
+
+
+Tier 3
+Lightning Spear
+
+
+Cull The Weak
+
+
+Fangs of Frost
+
+
+Rake
+
+
+Tier 5
+Rapid Assault
+
+
+Spearfield
+
+
+Storm Lance
+
+
+Barrage
+
+
+Tier 7
+Blood Hunt
+
+
+Glacial Lance
+
+
+Tame Beast
+
+
+Blood Rage
+
+
+Tier 9
+Thunderous Leap
+
+
+Primal Strikes
+
+
+Bloodhound's Mark
+
+
+Tier 11
+Whirlwind Lance
+
+
+Elemental Sundering
+
+
+Tier 13
+Wind Serpent's Fury
+
+
+Spear of Solaris
+
+
+Spirit Gems
+Tier 4
+Herald of Thunder
+
+
+Wind Dancer
+
+
+Alchemist's Boon
+
+
+Herald of Blood
+
+
+Tier 8
+Projected Mirage
+
+
+Combat Frenzy
+
+
+Trail of Caltrops
+
+
+Tier 14
+Rhoa Mount
+
+
+Trinity
+
+
+
+1.0 gem changes: Blood Rage is a new spear skill (Tier 7) that costs Life, consumes Rage to grant Frenzy Charges and boosts Attack Speed and Life Leech. Alchemist's Boon is now a Spirit gem available at Tier 4, and Mirage Archer was renamed to Projected Mirage (now 20% increased Reservation Efficiency, down from 40%).

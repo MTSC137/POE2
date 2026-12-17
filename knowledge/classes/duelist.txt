@@ -1,0 +1,252 @@
+Path of Exile 2
+Guides
+Duelist - Overview, Skills and Ascendancies
+PoE 2 
+Duelist - Overview, Skills and Ascendancies
+Classes
+By
+Dreamcore
+Follow
+Updated on
+Dec 11, 2026
+14
+2
+Duelist Overview
+
+The Duelist is one of two Classes added in Path of Exile 2's 1.0 Full Release, which launched on December 11 2026. Raised in the slums of Oriath and trained in its arenas, he is a skilled swordsman who relies on speed, precision and well-timed Strikes to overwhelm his opponents.
+
+This is the second hybrid Strength/Dexterity Class, originating at the bottom-middle of the Passive Skill Tree at the same location as the Mercenary.
+
+Starting Attributes
+Strength: 11
+Intelligence: 7
+Dexterity: 11
+
+The starting location on the Passive Skill Tree enables the Duelist to specialise into nodes that boost Armour, Evasion, Melee, Projectile and more, allowing for a lot of freedom in buildcrafting.
+
+In 1.0, 140 new Duelist-themed Passive Skills were added to the Duelist and Mercenary section of the Passive Skill Tree, along with two new Keystones to the south-east of the shared starting location:
+
+Emergency Aid
+: Your Companions use your Life Flasks when reaching Low Life.
+Trarthan Ingenuity
+: You can use Grenade Skills with any Main Hand Martial Weapon, and Grenade Skills require consuming 10 Mana Flask charges.
+Swords
+
+The iconic weapon class for the Duelist is the Sword, and 1.0 added over 20 One Hand Sword and over 20 Two Hand Sword base types. One-handed Swords are available for dual-wielding or use alongside a Shield or Sceptre, or alternatively you may choose to use a two-handed Sword instead for a higher damage option.
+
+The theme of the Sword weapon class in Path of Exile 2 is one of stance-switching and combat flow. Sword Skills move you between Ready Stance, Blood Stance and Sand Stance, and many Skills gain extra effects when used from a Stance, so you can weave them together into chaining, synergistic combos.
+
+Duelist Skill Gems
+
+Every Class in Path of Exile 2 is designed with a weapon type and tailored Skill Gems, and the Duelist is no different, offering an array of Sword-specific Skill options. Remember that any Class can use any weapon and/or Skill Gems in Path of Exile 2, so the Sword is simply a recommendation for use on the Duelist.
+
+1.0 Duelist Skill Gems
+
+1.0 added 23 new Skills with the Duelist. These are the Duelist's Sword Skill Gems by Gemcutting tier:
+
+Tier 1: 
+Bloodied Blade
+, 
+Sand Scour
+, 
+Engage
+, 
+Charged Slash
+
+
+Tier 3: 
+Haemorrhage
+, 
+Earthrend
+, 
+Intimidate
+
+
+Tier 5: 
+Blade Plunge
+, 
+Rending Dash
+, 
+Perforate
+
+
+Tier 7: 
+Skewer
+, 
+Cyclone
+, 
+Slicing Winds
+
+
+Tier 9: 
+Echoing Strikes
+, 
+Gladiator's Prowess
+, 
+Blade Conduit
+, 
+Bloodhound's Mark
+
+
+Tier 11: 
+Eviscerate
+, 
+Worldcutter
+
+
+Tier 13: 
+Rain of Steel
+, 
+Shock and Awe
+, 
+Sandblast
+
+
+
+Spirit Skill Gems:
+
+Tier 4: 
+Arcane Parry
+, 
+War Banner
+, 
+Herald of Blood
+, 
+Seething Metal
+
+
+Tier 8: 
+Defiance Banner
+, 
+Overwhelming Presence
+, 
+Combat Frenzy
+
+
+Tier 14: 
+Dread Banner
+, 
+Berserk
+
+
+Signature Skills
+Bloodied Blade
+
+Bloodied Blade
+ whirls forward and performs two slashing Strikes. Hitting a Parried target Consumes the Debuff to cause an explosion of gore that inflicts Bleeding. Holding the Skill places you in Ready Stance, or Blood Stance if it Consumed Parried or expended a Frenzy Charge, unlocking stronger versions of the Skills you use next.
+
+
+
+
+Perforate
+
+Perforate
+ stabs forward three times in rapid succession, and the Final Strike drills forward with rapid additional Hits that inflict Bleeding. Using it from Ready Stance skips straight to the Final Strike, and the drill's first Hit against each enemy then releases a Blood Nova in Blood Stance or Sand Disks in Sand Stance.
+
+
+
+
+Blade Conduit
+
+Blade Conduit
+ (Tier 9) uses your Sword as a conduit for Lightning, calling down a Nova around you that leaves Shocked Ground. It converts 100% of Physical damage to Lightning damage and has a 6 second cooldown.
+
+
+
+
+Cyclone
+
+Cyclone
+ is a Tier 7 channelled Strike that requires Dual Swords or a Two Hand Sword. Spin rapidly to damage enemies around you while moving forward; overlapping Elemental Ground makes it take on that Element and apply the Ground's Debuff. Used from Blood Stance it sends out blood waves, and from Sand Stance it fires Sand Disks, for the first few seconds of Channelling.
+
+
+
+
+
+
+
+Duelist Ascendancy Classes
+
+The Duelist has two Ascendancy Classes: the Knight and the Master-at-Arms.
+
+
+
+
+The Knight
+
+
+
+
+Esteemed Mentor
+
+Esteemed Mentor
+ grants Summon Squire, a Reviving Companion that can be given equipment in the Skills Panel and uses its socketed Skills, letting you create two-player combos in a single player setting.
+
+
+
+
+Honourbound
+
+Honourbound
+ grants Honourbound Blade. You gain Valour while a Rare or Unique monster is in your Presence and when you consume Glory; at maximum Valour you become Honourbound, and your Strikes consume Valour to launch Waves of Justice.
+
+
+
+
+
+
+
+Bannerlord
+
+
+
+
+Bannerlord
+ lets you choose one of five Standards: Maraketh, Karui, Vaal, Ezomyte or Kalguuran. Each adds an effect to your placed Banners that empowers nearby Allies, including your Squire. The Vaal Standard, for example, periodically forms fields of Blood Ground that damage enemies and Buff Allies who enter them.
+
+
+
+
+Glorious Entrance
+
+
+
+
+Glorious Entrance
+ grants Liberator's Chariot. Once you have maximum Glory, Channel to ride the Chariot into battle, pushing through enemies and exploding when you crash into obstacles.
+
+
+
+
+The Knight also has 
+Oathsworn
+, 
+Lead the Crusade
+ and 
+Righteous Bastion
+. See our Knight guide for every node.
+
+Master-at-Arms
+
+The Master-at-Arms gains an extra Weapon Set through 
+Manifold Master
+, with a free Weapon Mastery for each set. Its other notables draw on a life spent fighting: 
+Lessons in War
+ grants a thrown-weapon Skill from the Redblade (Fire), Mutewind (Cold) or Brinerot (Lightning) Warbands, while 
+Formative Years
+, 
+Traditions of Combat
+ and 
+Defensive Styles
+ each offer a choice of bonuses.
+
+Additional Reading
+
+If you're looking for more details on the Duelist, or if you want to learn Path of Exile 2 now that 1.0 is live, check out some of our articles here:
+
+Dreamcore's First Impressions on the Duelist (pre-release demo)
+PoE 2 1.0 Release Date
+Beginner Guides
+Mechanics Guides
+Endgame Guides
+Build Guides

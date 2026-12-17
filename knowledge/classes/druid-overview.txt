@@ -1,0 +1,193 @@
+Path of Exile 2
+Guides
+Druid - Overview, Skills, and Ascendancies
+PoE 2 
+Druid - Overview, Skills, and Ascendancies
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+9
+0
+Druid Overview
+
+The Druid is Path of Exile 2's shapeshifter, swapping between a human-form elemental caster and Bear, Wolf or Wyvern forms. He arrived in patch 0.4.0 (The Last of the Druids, December 2025).
+
+Druid Attributes and Passive Tree Starting Position
+
+The Druid is a Strength/Intelligence hybrid, starting with 11 Strength, 7 Dexterity and 11 Intelligence. He starts in the upper left of the passive tree, between the Strength and Intelligence zones, with early access to armour, life and melee nodes on one side and spell, energy shield and elemental nodes on the other. Patch 1.0 added 37 new Totem passives to the Warrior and Druid section and 5 new Recoup Speed passives to the Druid section, and small Recoup passives now grant 4% (previously 3%).
+
+Druid Signature Weapons and Skills
+
+The Druid's signature weapon is the Talisman, a two-handed item that sets your animal form and its basic attack: Maul for Bear, Rake for Wolf and Rend for Wyvern. Many Druids keep a staff on the second weapon set for human-form casting. Key skills include 
+Volcano
+, 
+Thunderstorm
+, 
+Tornado
+, plant spells, 
+Rampage
+, 
+Wolf Pack
+, and 
+Oil Barrage
+.
+
+Druid Playstyle and Vibe
+
+Primal, earthy and hands-on. You set up persistent nature spells like Volcano or Thunderstorm in human form, then shift into a beast to maul whatever walks into them. Each form runs on its own resource: Rage for the Bear, Moon energy for the Wolf and Power Charges for the Wyvern. Since 1.0, most sources of maximum Power Charges have been removed from the passive tree, and Empowered 
+Oil Barrage
+ stops you from gaining Power Charges while you use it.
+
+Druid Strengths
+Genuine melee-caster hybrid: spells for setup and area, forms for burst and survival.
+Strength/Intelligence start pairs armour and life with energy shield for sturdy defences.
+Persistent spells keep doing damage while you fight in beast form.
+Druid Weaknesses
+High complexity: three forms, three resources and form-switching to learn.
+Two-handed Talismans mean no shield and a heavy reliance on a strong weapon craft.
+Gear-hungry, since many builds want both a strong Talisman and a strong staff.
+Best Druid Builds
+
+Popular archetypes are Rampage Bear, Cold Werewolf, Wyvern Oil Barrage and plant- or storm-based casters. Bear is the usual recommendation for a first Druid. Totem Druids also gained a lot in 1.0: 
+Spell Totem
+ now grants 20% more damage per Power Charge consumed (previously 10%), 
+Shockwave Totem
+ costs 70% less mana, and 37 new Totem passives were added to the tree. Keep in mind that totems now spend your resources: skill costs are paid by you each time a totem uses a skill, and totems share your skills' cooldowns and charges.
+
+Druid Ascendancy Classes
+
+The Druid has two ascendancies: the Shaman, which turns Rage into spell power, and the Oracle, which unlocks hidden passive nodes and bends fate with guaranteed critical hits and totem support. You choose one after completing your first Ascendancy Trial.
+
+Shaman
+
+
+
+
+Go to Ascendancy Page
+
+The Shaman is all about elemental destruction, similar to the Stormweaver for Sorceress or the Invoker for Monk.
+
+Pick this class if you want to scale the effects of your Elements to massacre the screen.
+
+Oracle
+
+
+
+
+Go to Ascendancy Page
+
+The Oracle is all about seeing the future and alternate paths. With the Oracle, the Druid can unlock a special Passive Tree, opening up new passive nodes that aren't available regularly.
+
+Druid Skill Gems
+Tier 1
+Lunar Assault
+
+
+Entangle
+
+
+Volcano
+
+
+Furious Slam
+
+
+Tier 3
+Rolling Magma
+
+
+Shockwave Totem
+
+
+Wing Blast
+
+
+Pounce
+
+
+Tier 5
+Thunderstorm
+
+
+Devour
+
+
+Arctic Howl
+
+
+Fury of the Mountain
+
+
+Tier 7
+Ferocious Roar
+
+
+Spell Totem
+
+
+Cross Slash
+
+
+Tier 9
+Thrashing Vines
+
+
+Oil Barrage
+
+
+Tier 11
+Rampage
+
+
+Tornado
+
+
+Tier 13
+Flame Breath
+
+
+Lunar Blessing
+
+
+Walking Calamity
+
+
+Spirit Gems
+Tier 4
+Herald of Ash
+
+
+Herald of Ice
+
+
+Briarpatch
+
+
+Savage Fury
+
+
+Tier 8
+Wolf Pack
+
+
+Time of Need
+
+
+Overwhelming Presence
+
+
+Barkskin
+
+
+Tier 14
+Trinity
+
+
+Eternal Rage
+
+
+Feral Invocation
+

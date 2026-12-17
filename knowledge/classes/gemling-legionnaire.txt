@@ -1,0 +1,150 @@
+Path of Exile 2
+Guides
+Gemling Legionnaire Ascendancy Class Guide: Tree & Passives
+PoE 2 
+Gemling Legionnaire Ascendancy Class Guide: Tree & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+3
+1
+Gemling Legionnaire Overview
+
+The Gemling Legionnaire is the Mercenary's skill gem specialist, boosting almost any skill with extra supports and higher gem quality. It has been in the game since early access launched in December 2024. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Mercenary.
+
+Gemling Legionnaire Attributes and Passive Tree Starting Position
+
+As a Mercenary ascendancy, the Gemling Legionnaire is a Strength/Dexterity hybrid starting with 11 Strength, 11 Dexterity and 7 Intelligence. It starts at the bottom of the passive tree, between the Strength and Dexterity zones, near armour, evasion, projectile and crossbow clusters. In 1.0 this area is shared with the new Duelist, which added 140 Duelist-themed passives nearby.
+
+Gemling Legionnaire Signature Weapons and Skills
+
+Crossbows and grenades by default, though the ascendancy works with almost any weapon. Common skills include 
+Galvanic Rounds
+, 
+Explosive Shot
+ and grenades. In 1.0, Galvanic Shards was renamed to Shockburst Shards and no longer Shocks or Chains, while the old Shockburst Rounds became Galvanic Rounds, which Shocks and fires chaining lightning beams. Explosive Shot no longer Ignites and instead explodes when it hits Ignited enemies.
+
+Gemling Legionnaire Playstyle
+
+A soldier with gems fused into his body. You build an arsenal of heavily supported skills and let the extra links do the work.
+
+Gemling Legionnaire Ascendancy Mechanics and Key Notables
+
+Gemling notables add extra support gem sockets to your skills, raise gem quality across the board, and let your highest attribute satisfy the requirements of other gems. In 1.0 the extra quality effects from Advanced Thaumaturgy were rebalanced for many skills. The item quality hard cap rose to 50% (previously 40%), and it does not limit quality granted by Gemling nodes.
+
+Gemling Legionnaire Strengths
+Very flexible; boosts almost any skill.
+Strong at every budget.
+Makes off-attribute skills easy to use.
+Gemling Legionnaire Weaknesses
+Less unique flavour than other ascendancies.
+Damage gains come from gems rather than new mechanics.
+Best Gemling Legionnaire Builds
+
+Popular builds are Galvanic Rounds and Stormblast Bolts, Explosive Shot with Ignite grenades, and multi-skill crossbow builds.
+
+Gemling Legionnaire Tree
+
+
+
+
+1.0 Updates
+The additional Quality effects granted by the 
+Advanced Thaumaturgy
+ Ascendancy Passive Skill have been updated for the following skills (values listed at 20 quality). Crossbow skills:
+Cluster Grenade
+: Now has Gains 10% of damage as Cold damage and Gains 10% of Damage as Lightning damage (previously 40% reduced Detonation Time).
+Glacial Bolt
+: Now has 20% more Area of Effect (previously +1m to Radius).
+Hailstorm Rounds
+: Now has 40% more duration of Freeze (previously Penetrates 60% Cold Resistance).
+Rapid Shot
+: Now has 20% more Attack Speed (previously +30 to Maximum Heat).
+The hard cap on item quality is now 50% (previously 40%). Note for worried Gemlings: this cap only applies to quality on the item itself, not quality granted to the item by another source.
+
+Around 70 other skills also had their Advanced Thaumaturgy quality effect changed; see the full 1.0 patch notes for the complete list.
+
+Gemling Legionnaire Passives
+1. Essence of Virtue
+
+Essence of Virtue
+
+
+
+Grants Skill: 
+Virtuous Barrier
+
+
+
+
+
+
+2. Implanted Gems
+
+Implanted Gems
+
+
+
+Multichoice Passive - Select One
+
+Bolstering Implants: +2 to Level of all Skills with a Strength requirement
+Motoric Implants: +2 to Level of all Skills with a Dexterity requirement
+Neurological Implants: +2 to Level of all Skills with an Intelligence requirement
+3. Advanced Thaumaturgy
+
+Advanced Thaumaturgy
+
+
+
+Gem Quality grants Socketed Skills an additional Effect
+
+1.0 changed the additional quality effect for around 75 skills. For crossbow builds: Cluster Grenade now gains 10% of damage as Cold and 10% as Lightning, Glacial Bolt gets 20% more Area of Effect, Hailstorm Rounds gets 40% more Freeze duration, and Rapid Shot gets 20% more Attack Speed. See 1.0 Updates above.
+
+4. Gem Studded
+
+Gem Studded
+
+
+
+For each colour of Socketed Support Gem that is most numerous, gain:
+
+Red: Hits against you have no Critical Damage Bonus
+Blue: Skills have 30% less cost
+Green: 40% less Movement Speed Penalty from using Skills while Moving
+5. Integrated Efficiency
+
+Integrated Efficiency
+
+
+
+Skills deal 20% increased Damage per Connected Red Support Gem
+Skills have 6% increased Skill Speed per Connected Green Support Gem
+Skills have 20% increased Critical Hit Chance per Connected Blue Support Gem
+6. Thaumaturgical Infusion
+
+Thaumaturgical Infusion
+
+
+
++1% to Maximum Cold Resistance per 3 Blue Support Gems Socketed
++1% to Maximum Fire Resistance per 3 Red Support Gems Socketed
++1% to Maximum Lightning Resistance per 3 Green Support Gems Socketed
+7. Adaptive Capability
+
+Adaptive Capability
+
+
+
+Attribute Requirements of Gems can be satisfied by your highest Attribute
+
+8. Enhanced Effectiveness
+
+Enhanced Effectiveness
+
+
+
+20% less Attributes 
+Inherent bonuses from Intelligence, Strength, and Dexterity are doubled

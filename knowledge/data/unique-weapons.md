@@ -1,0 +1,994 @@
+# Unique weapons (Mobalytics, PoE2 1.0, captured 2026-12-17)
+
+Source: mobalytics.gg/poe-2/database/uniques → weapons. Raw: `raw/mobalytics-unique-weapons.json` (has icon URLs).
+
+## Bows
+
+- **Widowhail** (Crude Bow) — req level:1 — slug `widowhail`
+  - implicit: 
+  - (150-250)% increased bonuses gained from Equipped Quiver
+- **Quill Rain** (Shortbow) — req level:5,dex:12 — slug `quill-rain`
+  - implicit: 
+  - 100% increased Attack Speed
+  - +(10-20) to Dexterity
+  - (50-100)% increased Arrow Speed
+  - 40% less Attack Damage
+- **Ironbound** (Warden Bow) — req level:11,dex:23 — slug `ironbound`
+  - implicit: Projectile Attacks have (25-35)% chance to Chain
+  - (20-30)% chance to Chain an additional time
+  - +119 to Armour
+  - 9% increased Attack Speed
+  - +12% to Block chance
+  - 5% increased Block chance per 100 total Item Armour on Equipped Armour Items
+  - 1 to 4 Added Physical Damage per 1% Block Chance
+  - Arrows Return if they have Pierced a target which had Fully Broken Armour
+- **Splinterheart** (Recurve Bow) — req level:16,dex:31 — slug `splinterheart`
+  - implicit: 
+  - (120-160)% increased Physical Damage
+  - +(50-70) to Accuracy Rating
+  - (20-30)% increased Projectile Speed
+  - Projectiles Split towards +2 targets
+- **Doomfletch** (Composite Bow) — req level:22,dex:41 — slug `doomfletch`
+  - implicit: 
+  - Adds (5-7) to (10-12) Physical Damage
+  - +10 to Dexterity
+  - (30-50)% increased Mana Regeneration Rate
+  - Attacks with this Weapon Gain 100% of Physical damage as extra damage of each Element
+- **Death's Harp** (Dualstring Bow) — req level:28,dex:52 — slug `deaths-harp`
+  - implicit: Bow Attacks have +50% Surpassing chance to fire an additional Projectile
+  - +50% Surpassing chance to fire an additional Arrow
+  - +(20-25)% to Critical Damage Bonus
+  - Bow Attacks fire 3 additional Arrows
+  - Gain (20-30) Life per enemy killed
+  - Gain (12-18) Mana per enemy killed
+- **Slivertongue** (Zealot Bow) — req level:39,dex:70 — slug `slivertongue`
+  - implicit: 
+  - Adds (40-48) to (65-72) Physical Damage
+  - +(4-6)% to Critical Hit Chance
+  - Leeches (5-8)% of Physical Damage as Life
+  - Leeches (4-7)% of Physical Damage as Mana
+  - Arrows Fork
+  - Arrows Pierce all targets after Forking
+- **Fairgraves' Curse** (Artillery Bow) — req level:45,dex:80 — slug `fairgraves-curse`
+  - implicit: Bow Rain Skills fire 50% increased number of Projectiles
+  - Grants Skill: Level 11 Phantasmal Arrow
+  - Adds (76-98) to (126-193) Fire Damage
+  - (200-300)% increased Flammability Magnitude
+  - (75-100)% increased Ignite Magnitude
+  - 30% reduced Life Recovery rate
+  - -30 Physical Damage taken from Hits
+  - Attack Hits inflict Spectral Fire for 8 seconds
+- **The Flame of Hope** (Tribal Bow) — req level:50,dex:89 — slug `the-flame-of-hope`
+  - implicit: Targets can be affected by +1 of your Poisons at the same time
+  - Grants Skill: Level 12 Blazing Vortex
+  - Adds (152-195) to (449-517) Fire Damage
+  - (13-18)% increased Attack Speed
+  - Ignites inflicted with this Weapon Spread to other
+  - Enemies that stay within 2 metres for 0.5 seconds
+  - Modifiers which make Ignite deal damage faster also affect how quickly it Spreads
+  - Ignites you inflict deal Damage (50-100)% faster
+  - Avatar of Fire
+- **Windripper** (Greatbow) — req level:58,str:66,dex:66 — slug `windripper`
+  - implicit: 50% reduced Projectile Range
+  - implicit: +20% to Maximum Quality
+  - Grants Skill: Level 14 Perfect Squall
+  - (80-120)% increased Physical Damage
+  - Gain (20-30)% of Damage as Extra Lightning Damage
+  - Gain (20-30)% of Damage as Extra Cold Damage
+  - (12-18)% increased Attack Speed
+  - Hits with this weapon Penetrate infinite Lightning Resistance of Shocked monsters
+  - Hits with this weapon Penetrate infinite Cold Resistance of Chilled monsters
+  - (30-50)% increased Magnitude of Non-Damaging Ailments you inflict
+- **Lioneye's Glare** (Heavy Bow) — req level:61,dex:108 — slug `lioneyes-glare`
+  - implicit: Mark Skills have +1 to Limit
+  - (150-240)% increased Physical Damage
+  - +(300-500) to Accuracy Rating
+  - 10% increased Attack Speed
+  - +(20-30) to Dexterity
+  - +2 metres to Dodge Roll distance if you haven't Dodge Rolled Recently
+  - -1 metre to Dodge Roll distance if you've Dodge Rolled Recently
+  - Repeatable Attacks with this Bow Repeat +2 times if no enemies are in your Presence
+- **Periphery** (Heartwood Shortbow) — req level:67,dex:134 — slug `periphery`
+  - implicit: 
+  - Grants Skill: Level 17 Azmerian Swarms
+  - Adds (49-90) Fire Damage
+  - Adds (38-70) Cold Damage
+  - Adds (1-135) Lightning Damage
+  - 12% increased Attack Speed
+  - Elemental Damage from Hits Contributes to Flammability, Ignite, and Chill Magnitudes, Freeze Buildup, and Shock Chance
+- **Voltaxic Rift** (Fanatic Bow) — req level:79,dex:163 — slug `voltaxic-rift`
+  - implicit: 
+  - local weapon implicit hidden added maximum chaos damage [64]
+  - local weapon implicit hidden added minimum chaos damage [28]
+  - Adds 1 to (300-500) Lightning Damage
+  - 100% of Lightning Damage Converted to Chaos Damage
+  - (10-15)% increased Attack Speed
+  - Chaos Damage from Hits also Contributes to Shock Chance
+
+## Crossbows
+
+- **Mist Whisper** (Makeshift Crossbow) — req level:1 — slug `mist-whisper`
+  - implicit: 
+  - Adds (8-10) to (13-15) Cold Damage
+  - Gain 5 Mana per enemy killed
+  - (30-50)% increased Freeze Buildup
+  - 30% increased Chill Duration on Enemies
+  - Attacks Chain 2 additional times
+- **Rampart Raptor** (Tense Crossbow) — req level:5,str:9,dex:9 — slug `rampart-raptor`
+  - implicit: (20-30)% increased Bolt Speed
+  - (40-60)% increased Physical Damage
+  - (30-40)% increased Attack Speed
+  - 30% reduced Reload speed
+  - Bolts fired by Crossbow Attacks have 100% chance to not
+  - expend Ammunition if you've Reloaded Recently
+- **Double Vision** (Dyad Crossbow) — req level:20,str:22,dex:22 — slug `double-vision`
+  - implicit: Rain Skills fire an additional Projectile
+  - Grants Skill: Level 6 Gemini Surge
+  - Rain Skills fire 1 additional Projectiles
+  - Adds (14-21) to (25-37) Physical Damage
+  - +5% to Critical Hit Chance
+  - (15-25)% increased Reload speed
+  - When you Reload, triggers Gemini Surge to alternately
+  - gain (2-6) Cold Surges or (2-6) Fire Surges
+- **Ancestral Arbalest** (Piercing Crossbow) — req level:50,str:49,dex:49 — slug `ancestral-arbalest`
+  - implicit: Bolts Pierce 1 additional target
+  - Bolts Pierce 1 additional targets
+  - (75-110)% increased Physical Damage
+  - +(30-50) to Spirit
+  - (25-50)% increased Totem Life
+  - Hits with this weapon have (1-2) to (3-4) Added Physical Damage per 10 Spirit
+  - 100% increased Reservation Efficiency of Totem Skills
+  - Place up to your Totem Limit when placing a Ballista Totem
+  - Ancestral Bond
+- **Penance** (Conscripted Instrument) — req level:65,str:89,dex:89 — slug `penance`
+  - implicit: 
+  - Grants Skill: Graven Stakes
+  - (250-300)% increased Physical Damage
+  - (30-50)% increased Projectile Speed
+  - (20-30)% reduced Attack Speed
+  - You can apply +(10-15) Maximum Impales on targets
+  - Inactive Ammunition Skills Overload a bolt every second
+  - Enemies killed with this Weapon explode, dealing 1% of their maximum Life as Physical Damage per Impale on them to targets within 2 metres
+- **Redemption** (Trarthan Cannon) — req level:65,str:104,dex:52 — slug `redemption`
+  - implicit: Cannot load or fire Ammunition
+  - implicit: (25-35)% increased Cooldown Recovery Rate for Grenade Skills
+  - 382% increased Physical Damage
+  - Hits with this Weapon have no Critical Damage Bonus
+  - 22% reduced Cooldown Recovery Rate
+  - Gain 1 Explosive Rhythm every 2 times you use a Grenade Skill
+  - Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 seconds
+- **The Last Lament** (Desolate Crossbow) — req level:75,str:89,dex:89 — slug `the-last-lament`
+  - implicit: (15-25)% increased Cooldown Recovery Rate
+  - Grants Skill: Level 17 Requiem
+  - (250-300)% increased Physical Damage
+  - (10-20)% increased Attack Speed
+  - (40-60)% reduced Reload speed
+  - Leeches (5-10)% of Physical Damage as Life
+  - (10-20)% chance to load a bolt into all Crossbow skills on Kill
+  - Sacrifice 300 Life to not consume the last bolt when firing
+
+## Daggers
+
+- **Winter's Bite** (Glass Shank) — req level:1 — slug `winters-bite`
+  - implicit: 
+  - No Physical Damage
+  - Adds (8-10) to (15-18) Cold Damage
+  - Hits with this Weapon Impale Frozen Enemies 5 times
+  - Treat Cold Damage as though it was Physical for determining Impale Magnitude
+  - Freezes targets with Opening Blows
+  - (40-50)% less Freeze Duration on Enemies
+- **Seske's Spoon** (Crone Knife) — req level:5,int:8,dex:9 — slug `seskes-spoon`
+  - implicit: 
+  - Adds (6-9) to (11-16) Physical Damage
+  - +8% to Critical Hit Chance
+  - 100% increased Critical Hit chance with Ambushing Skills
+  - Hits Daze enemies that are on full life
+  - Recover (22-33) Mana when you Kill an Enemy with a Critical Hit
+- **Viper's Pledge** (Bloodletting Dagger) — req level:39,int:33,dex:46 — slug `vipers-pledge`
+  - implicit: Ambushing Hits with this Weapon inflict Corrupted Blood on
+Hit equal to (21-37)% of Damage dealt
+  - Grants Skill: Level 10 Blood Sacrifice
+  - Ambushing Hits with this Weapon inflict Corrupted Blood on
+  - Hit equal to (21-37)% of Damage dealt
+  - (120-140)% increased Physical Damage
+  - (30-60)% increased Presence Area of Effect
+  - +(3-6)% to Critical Hit Chance
+  - Regenerate 0.33 Life per second per 10 Corrupted Blood removed by your Hits Recently
+  - 50% chance to inflict Bleeding on Hit
+  - Projectiles from Dagger Skills can Chain from any number of Bleeding targets
+- **Belmund's Bane** (Winged Dagger) — req level:61,int:49,dex:69 — slug `belmunds-bane`
+  - implicit: Projectile Attacks Chain an additional time
+  - Grants Skill: Level 14 Batwing Brume
+  - (200-300)% increased Physical Damage
+  - +(5-7.5)% to Critical Hit Chance
+  - Hits with this Weapon Impale 5 times
+  - Extracting Impales causes you to recover 1% of Extracted damage as life over 4 seconds
+  - Targets you have Extracted Impale from cannot ever recover life
+
+## One Hand Maces
+
+- **Brynhand's Mark** (Wooden Club) — req level:1 — slug `brynhands-mark`
+  - implicit: 
+  - Adds (10-14) to (16-20) Physical Damage
+  - +(30-50) to Accuracy Rating
+  - 20% reduced Attack Speed
+  - +(10-20) to Strength
+  - Causes Double Stun Buildup
+- **Wylund's Stake** (Smithing Hammer) — req level:4,str:11 — slug `wylunds-stake`
+  - implicit: 
+  - Adds (4-6) to (8-10) Physical Damage
+  - Adds (4-6) to (8-10) Fire Damage
+  - +(10-20) to Strength
+  - +(20-30)% to Fire Resistance
+  - Hits Break (30-50) Armour
+  - Inflicts Fire Exposure when this Weapon Fully Breaks Armour
+- **Frostbreath** (Slim Mace) — req level:10,str:21 — slug `frostbreath`
+  - implicit: 
+  - Adds (8-12) to (16-20) Physical Damage
+  - Adds (8-12) to (16-20) Cold Damage
+  - +5% to Critical Hit Chance
+  - Culling Strike against Frozen Enemies
+  - All Damage from Hits with this Weapon Contributes to Freeze Buildup
+- **Trenchtimbre** (Spiked Club) — req level:16,str:31 — slug `trenchtimbre`
+  - implicit: 25% increased Melee Strike Range with this weapon
+  - Adds (13-15) to (22-25) Physical Damage
+  - (20-30)% increased Attack Speed
+  - +(1-2) to Level of all Minion Skills
+  - Increases and Reductions to Minion Attack Speed also affect you
+- **Sculpted Suffering** (Warpick) — req level:22,str:41 — slug `sculpted-suffering`
+  - implicit: +(5-10)% to Critical Damage Bonus
+  - Adds (21-26) to (25-31) Physical Damage
+  - (10-15)% increased Attack Speed
+  - Breaks Armour equal to 40% of damage from Hits with this weapon
+  - Fully Armour Broken enemies you kill with Hits Shatter
+- **Brutus' Lead Sprinkler** (Morning Star) — req level:45,str:80 — slug `brutus-lead-sprinkler`
+  - implicit: (15-20)% chance to Sunder Fully Broken Armour on hit
+  - Grants Skill: Level 18 Molten Shower
+  - Hits with this Weapon have 5% chance to Trigger Molten Shower per 25 Strength
+  - 102% increased Physical Damage
+  - 7% increased Attack Speed
+  - +23 to Strength
+  - 5 to 10 Added Attack Fire Damage per 25 Strength
+- **Serle's Grit** (Kalguuran Forgehammer) — req level:47 — slug `serles-grit`
+  - implicit: Has 3 Sockets
+  - Grants Skill: Level 12 Runic Tempering
+  - Adds 30 to 35 Physical Damage
+  - +31 to Strength
+  - Skills which Empower an Attack have 14% chance to not count that Attack
+  - 113 to Physical Thorns damage per active Protective Rune
+  - Maximum Quality is 40%
+- **Seeing Stars** (Marching Mace) — req level:54,str:96 — slug `seeing-stars`
+  - implicit: (20-25)% Surpassing chance for Empowered Slams to cause an Aftershock
+  - Adds (24-31) to (36-46) Cold Damage
+  - Adds (1-5) to (66-90) Lightning Damage
+  - (10-20)% increased Attack Speed
+  - Energy Generation is doubled
+- **Nebuloch** (Execratus Hammer) — req level:57,str:101 — slug `nebuloch`
+  - implicit: Gain 1 Reckoning when Hit by an Enemy
+  - Adds (39-48) to (69-79) Physical Damage
+  - +(20-30)% to Critical Damage Bonus
+  - Adds (25-36) to (44-55) Chaos damage
+  - (40-75)% increased Critical Hit Chance
+  - Damaging Attacks which do not already consume Endurance Charges consume an Endurance Charges if able to Gain 150% of damage as Chaos damage
+  - Take 100 Chaos damage per second per Endurance Charge
+- **Mjölner** (Torment Club) — req level:61,str:108 — slug `mjolner`
+  - implicit: 
+  - Grants Skill: Level 14 Thundergod's Wrath
+  - +200 Intelligence Requirement
+  - +100 Strength Requirement
+  - (250-350)% increased Physical Damage
+  - (10-20)% increased Attack Speed
+  - +(2-4) to Level of all Lightning Skills
+- **Olrovasara** (Torment Club) — req level:61,str:108 — slug `olrovasara`
+  - implicit: 
+  - Adds 1 to (60-80) Lightning Damage
+  - +(300-400) to Accuracy Rating
+  - (5-30)% increased Attack Speed
+  - On Hitting an enemy, gains maximum added Lightning damage equal to
+  - the enemy's Power for 20 seconds, up to a total of 500
+- **Sadist's Mercy** (Flanged Mace) — req level:67,str:134 — slug `sadists-mercy`
+  - implicit: 
+  - (240-300)% increased Physical Damage
+  - +(5-8)% to Critical Hit Chance
+  - (14-22)% increased Attack Speed
+  - Hits with this Weapon inflict (2-5) Gruelling Madness
+  - Enemies in your Presence have additional Power equal to their Gruelling Madness
+
+## One Hand Swords
+
+- **Bluetongue** (Shortsword) — req level:1 — slug `bluetongue`
+  - implicit: 
+  - Grants Skill: Parry
+  - Adds (6-8) to (10-12) Physical Damage
+  - +10% to Critical Hit Chance
+  - 10% increased Attack Speed
+  - Insufficient Mana doesn't prevent your Sword Skills
+  - 100% increased Damage while on Low Mana
+- **Redbeak** (Shortsword) — req level:1 — slug `redbeak`
+  - implicit: 
+  - Grants Skill: Parry
+  - Adds (13-16) to (21-24) Physical Damage
+  - +5% to Critical Hit Chance
+  - 10% increased Attack Speed
+  - You count as on Low Life if you reached Low Life in the past 20 seconds
+  - 100% increased Damage while on Low Life
+- **Silver Wolves Heirloom** (Shortsword) — req level:1 — slug `silver-wolves-heirloom`
+  - implicit: 
+- **Greentusk** (Sanctuary Sword) — req level:10,str:11,dex:15 — slug `greentusk`
+  - implicit: Parried Debuff lasts for an additional +1 second
+  - Grants Skill: Parry
+  - Adds (8-12) to (14-20) Physical Damage
+  - (10-15)% increased Attack Speed
+  - +(10-20) to Dexterity
+  - Engage applies Parried on Hit while in Off-hand
+  - Hits do not remove the Parried Debuff while in your Main Hand
+  - All Hits count as Consuming the Parried Debuff while in your Main Hand
+- **Elysium** (Sickle Sword) — req level:27,str:24,dex:33 — slug `elysium`
+  - implicit: 25% increased Melee Strike Range with this weapon
+  - Grants Skill: Parry
+  - Grants Skill: Level 8 Siege of Sands
+  - Adds (26-32) to (40-48) Physical Damage
+  - +(200-300) to Accuracy Rating
+  - (10-15)% increased Attack Speed
+  - (20-30)% increased Area of Effect
+  - Gain Sand-Ingrained after using a Skill from Ready Stance
+  - Breaks (100-150) Armour on Hit
+- **Benevolence** (Commander Sword) — req level:54,str:44,dex:62 — slug `benevolence`
+  - implicit: Rallies for (10-12)% of Weapon Damage
+  - Grants Skill: Parry
+  - Grants Skill: Level 13 Tear Through Reality
+  - +(10-15)% to Critical Hit Chance
+  - Adds (73-157) to (271-367) Chaos damage
+  - (200-300)% increased Magnitude of Ignite inflicted with this weapon
+  - Chaos Incarnate
+- **Requiem** (Dark Blade) — req level:63,str:51,dex:72 — slug `requiem`
+  - implicit: Grants (2-3) Rage on Hit
+  - implicit: Gains 1 to 2 Added Chaos damage per Rage
+
+## Quarterstaves
+
+- **The Blood Thorn** (Wrapped Quarterstaff) — req level:1 — slug `the-blood-thorn`
+  - implicit: 
+  - Adds (8-12) to (16-18) Physical Damage
+  - +(10-15) to Strength
+  - Inflicts Bleeding on Hit
+  - (4-5) to (8-10) Physical Thorns damage
+- **Pillar of the Caged God** (Long Quarterstaff) — req level:4,dex:9 — slug `pillar-of-the-caged-god`
+  - implicit: 16% increased Melee Strike Range with this weapon
+  - 1% increased Area of Effect for Attacks per 10 Intelligence
+  - 1% increased Attack Speed per 10 Dexterity
+  - 10% increased Weapon Damage per 10 Strength
+- **The Sentry** (Gothic Quarterstaff) — req level:11,int:9,dex:18 — slug `the-sentry`
+  - implicit: 
+  - No Physical Damage
+  - Adds (25-32) to (40-50) Fire Damage
+  - 100% increased Flammability Magnitude
+  - +(20-30)% to Fire Resistance
+  - 30% increased Light Radius
+  - Ignites you inflict deal Damage 10% faster per Ignite you
+  - have inflicted Recently, up to a maximum of 200%
+- **Matsya** (Crescent Quarterstaff) — req level:20,int:14,dex:30 — slug `matsya`
+  - implicit: Freeze you inflict can be Consumed +1 times before being removed
+  - Adds (6-9) to (10-15) Cold Damage
+  - Adds 1 to (19-29) Lightning Damage
+  - +(3-5)% to Critical Hit Chance
+  - (15-20)% increased Attack Speed
+  - (25-40)% increased Mana Regeneration Rate
+  - Skills reserve 50% less Spirit
+- **Nazir's Judgement** (Steelpoint Quarterstaff) — req level:28,int:18,dex:41 — slug `nazirs-judgement`
+  - implicit: 
+  - Adds (30-36) to (75-81) Physical Damage
+  - +(50-100) to Accuracy Rating
+  - (10-20)% increased Stun Duration
+  - Dazes on Hit
+  - (35-50)% increased Melee Damage against Heavy Stunned enemies
+- **Ako's Answer** (Barrier Quarterstaff) — req level:37,int:22,dex:52 — slug `akos-answer`
+  - implicit: +(12-18)% to Block chance
+  - (130-180)% increased Physical Damage
+  - 50% increased Stun Buildup
+  - +(1-3) to Level of all Melee Skills
+  - Strike skills which create Bells are Ancestrally Boosted
+  - Skills which create Bells have +2 to Limit
+  - Bells you create are Immune to Elemental Ailments
+  - Hits with this weapon do not count towards the number of Hits Bells take to destroy
+- **Collapsing Horizon** (Aeonic Quarterstaff) — req level:61,int:34,dex:84 — slug `collapsing-horizon`
+  - implicit: You can apply an additional Curse
+  - +(3-6)% to Critical Hit Chance
+  - +(2-4) to Level of all Elemental Skills
+  - 100% increased Elemental Damage
+  - Trigger skills refund half of Energy spent
+- **Duality** (Warding Quarterstaff) — req level:65,int:50,dex:127 — slug `duality`
+  - implicit: +(30-50) to maximum Runic Ward
+  - +48 to maximum Runic Ward
+  - 267% increased Physical Damage
+  - +22% to Critical Damage Bonus
+  - 14% increased Attack Speed
+  - Gain Finality for 0.5 seconds per Combo expended when using Skills
+  - Gain 680 Guard for 0.5 seconds per Combo expended when using Skills
+
+## Sceptres
+
+- **Hand of Weeping Black** (Rattling Sceptre) — req level:1 — slug `hand-of-weeping-black`
+  - implicit: Grants Skill: Skeletal Warrior
+  - Has No Spirit
+  - Allies in your Presence deal (6-10) to (12-17) added Attack Physical Damage
+  - Raise Zombie does not Consume a Corpse or Power Charge
+  - Take Physical Damage equal to 20% of your maximum Life plus maximum Energy Shield when you Raise a Zombie
+  - Raised Zombies are always empowered
+  - Raised Zombies have infinite Duration
+- **The Dark Defiler** (Rattling Sceptre) — req level:1 — slug `the-dark-defiler`
+  - implicit: Grants Skill: Skeletal Warrior
+  - Gain 5% of Damage as Chaos Damage per Undead Minion
+  - +(20-30) to maximum Mana
+  - +(5-10) to Intelligence
+  - (10-30)% increased Mana Regeneration Rate
+- **Sylvan's Effigy** (Stoic Sceptre) — req level:6,int:12 — slug `sylvans-effigy`
+  - implicit: Grants Skill: Discipline
+  - 54% increased Spirit
+  - Grants Skill: Level 18 Discipline
+  - Grants Skill: Level 18 Azmerian Wolf
+  - Allies in your Presence Regenerate 64 Life per second
+  - +9 to all Attributes
+  - Companions deal 85% increased damage to your Marked targets
+  - You can have any number of Companions of different types
+- **Font of Power** (Omen Sceptre) — req level:16,str:12,int:25 — slug `font-of-power`
+  - implicit: Grants Skill: Malice
+  - (30-50)% increased Spirit
+  - +(40-60) to maximum Mana
+  - (20-30)% increased Mana Regeneration Rate
+  - When a Party Member in your Presence Casts a Spell, you
+  - Sacrifice 20% of Mana and they Leech that Mana
+- **Guiding Palm of the Eye** (Shrine Sceptre) — req level:26,str:17,int:38 — slug `guiding-palm-of-the-eye`
+  - implicit: Grants Skill: Purity of Ice
+  - 50% reduced Spirit
+  - Allies in your Presence deal (15-23) to (28-35) added Attack Cold Damage
+  - Gain 25% of Damage as Extra Cold Damage
+  - 50% of your Base Life Regeneration is granted to Allies in your Presence
+  - +(20-30) to Intelligence
+  - 25% increased Light Radius
+  - Grants effect of Guided Freezing Shrine
+- **Guiding Palm of the Heart** (Shrine Sceptre) — req level:26,str:17,int:38 — slug `guiding-palm-of-the-heart`
+  - implicit: Grants Skill: Purity of Fire
+  - 50% reduced Spirit
+  - Gain 25% of Damage as Extra Fire Damage
+  - Allies in your Presence deal (15-23) to (28-35) added Attack Fire Damage
+  - 50% of your Base Life Regeneration is granted to Allies in your Presence
+  - +(20-30) to Strength
+  - 25% increased Light Radius
+  - Grants effect of Guided Meteoric Shrine
+- **Guiding Palm of the Mind** (Shrine Sceptre) — req level:26,str:17,int:38 — slug `guiding-palm-of-the-mind`
+  - implicit: Grants Skill: Purity of Lightning
+  - 50% reduced Spirit
+  - Gain 25% of Damage as Extra Lightning Damage
+  - Allies in your Presence deal 1 to (56-70) added Attack Lightning Damage
+  - 50% of your Base Life Regeneration is granted to Allies in your Presence
+  - +(20-30) to Dexterity
+  - 25% increased Light Radius
+  - Grants effect of Guided Tempest Shrine
+- **Palm of the Dreamer** (Shrine Sceptre) — req level:26,str:17,int:38 — slug `palm-of-the-dreamer`
+  - implicit: Grants Skill: Impurity
+  - 100% reduced Spirit
+  - Allies in your Presence deal (13-17) to (25-37) added Attack Chaos Damage
+  - Gain 27% of Damage as Extra Chaos Damage
+  - +(7-13) to all Attributes
+  - 23% reduced Light Radius
+  - (-13-13)% reduced Skill Effect Duration
+  - Grants effect of Dreaming Gloom Shrine
+- **Sacred Flame** (Shrine Sceptre) — req level:26,str:17,int:38 — slug `sacred-flame`
+  - implicit: Grants Skill: Purity of Fire
+  - 50% reduced Spirit
+  - Gain (40-60)% of Damage as Extra Fire Damage
+  - Allies in your Presence Regenerate (2-3)% of their Maximum Life per second
+  - Allies in your Presence Gain (20-30)% of Damage as Extra Fire Damage
+  - Enemies in your Presence Resist Elemental Damage based on their Lowest Resistance
+- **Death's Hand** (Clasped Sceptre) — req level:36,int:65 — slug `deaths-hand`
+  - implicit: Grants Skill: Heart of Ice
+  - (30-50)% increased Spirit
+  - Minions have (15-30)% reduced maximum Life
+  - Gain Unholy Might for 10 seconds when your Minions Revive
+  - Your Minions Gain Unholy Might for 10 seconds when they Revive
+  - Minions Revive (15-25)% faster
+  - All Damage dealt by Minions Contributes to Freeze Buildup
+- **The Sands of Time** (Chronal Sceptre) — req level:58,int:102 — slug `the-sands-of-time`
+  - implicit: Grants Skill: Transience
+  - Grants Skill: Level 14 Suspend in Time
+  - 70% reduced Spirit
+  - (4-6)% increased Cast Speed for each different Non-Instant Spell you've Cast Recently
+  - (3-4)% increased Mana Regeneration Rate per 10 Reserved Spirit
+  - 10% increased Spell Damage per 10 Unreserved Spirit
+  - Trigger Suspend in Time on casting a Spell
+
+## Spears
+
+- **Splinter of Lorrata** (Hardwood Spear) — req level:1 — slug `splinter-of-lorrata`
+  - implicit: 
+  - Grants Skill: Spear Throw
+  - Adds (2-3) to (6-8) Physical Damage
+  - Deal no Elemental Damage
+  - 20% increased Melee Strike Range with this weapon
+  - Any number of Poisons from this Weapon can affect a target at the same time
+  - Always Poison on Hit with this weapon
+- **Tyranny's Grip** (Ironhead Spear) — req level:5,dex:10 — slug `tyrannys-grip`
+  - implicit: 
+  - Grants Skill: Spear Throw
+  - (150-200)% increased Physical Damage
+  - (10-15)% reduced Attack Speed
+  - +(15-30) to Strength
+  - Strikes deal Splash Damage
+  - Knocks Back Enemies on Hit
+  - Cannot use Projectile Attacks
+- **Chainsting** (Hunting Spear) — req level:10,str:9,dex:17 — slug `chainsting`
+  - implicit: (15-25)% chance to Maim on Hit
+  - Grants Skill: Spear Throw
+  - Adds (13-17) to (22-28) Physical Damage
+  - +(100-150) to Accuracy Rating
+  - 10% increased Attack Speed
+  - (20-30)% increased Projectile Speed with this Weapon
+  - All Damage from Hits with this Weapon Contributes to Pin Buildup
+- **Skysliver** (Winged Spear) — req level:16,str:12,dex:25 — slug `skysliver`
+  - implicit: 
+  - Grants Skill: Spear Throw
+  - No Physical Damage
+  - Adds 1 to (80-120) Lightning Damage
+  - (50-100)% increased chance to Shock
+  - (15-30)% increased Attack Speed
+  - Rolls only the minimum or maximum Damage value for each Damage Type
+- **Daevata's Wind** (War Spear) — req level:21,str:14,dex:31 — slug `daevatas-wind`
+  - implicit: (25-35)% increased Projectile Speed with this Weapon
+  - Grants Skill: Spear Throw
+  - Adds (10-15) to (21-26) Physical Damage
+  - +100 to Evasion Rating
+  - (10-20)% increased Attack Speed
+  - (30-60)% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds
+  - (30-60)% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds
+- **Tangletongue** (Forked Spear) — req level:26,str:17,dex:38 — slug `tangletongue`
+  - implicit: Final Strikes can be performed twice in succession
+  - Grants Skill: Spear Throw
+  - Adds (14-18) to (30-36) Physical Damage
+  - +(4-6)% to Critical Hit Chance
+  - +(15-25) to Intelligence
+  - Bifurcates Critical Hits
+  - 10% of Skill Mana Costs Converted to Life Costs
+- **Saitha's Spear** (Barbed Spear) — req level:33,str:20,dex:47 — slug `saithas-spear`
+  - implicit: Bleeding you inflict deals damage (10-20)% faster
+  - Grants Skill: Spear Throw
+  - Adds (14-26) to (27-32) Physical Damage
+  - Adds (33-41) to (47-53) Fire Damage
+  - (15-25)% chance to inflict Bleeding on Hit
+  - Aggravating any Bleeding with this Weapon also Aggravates all Ignites on the target
+  - (25-40)% chance to Aggravate Bleeding on Hit
+- **Riptide** (Seaglass Spear) — req level:51,str:29,int:50,dex:71 — slug `riptide`
+  - implicit: Strikes are Ancestrally Boosted, no more than once every 6 seconds
+  - Grants Skill: Spear Throw
+  - Grants Skill: Level 15 Tasalio's Charge
+  - Adds (118-138) to (212-242) Cold Damage
+  - Gain (15-25)% of Damage as Extra Cold Damage against Frozen targets
+  - +(5-7)% to Critical Hit Chance
+  - +(20-30) to Dexterity
+  - (200-300)% increased Freeze Buildup inflicted on Parried targets
+- **Spire of Ire** (Helix Spear) — req level:61,str:34,dex:84 — slug `spire-of-ire`
+  - implicit: Physical Damage with Hits is Lucky
+  - Grants Skill: Spear Throw
+  - Grants Skill: Level 14 Chaotic Surge
+  - (15-20)% increased Attack Speed
+  - Leeches (10-20)% of Physical Damage as Life
+  - Adds (167-201) to (267-333) Chaos damage
+  - When you Consume a Charge Trigger Chaotic Surge to gain 2 Chaos Surges
+  - Life Leech recovers based on your Chaos damage instead of Physical damage
+- **Atziri's Contempt** (Pronged Spear) — req level:72,str:46,dex:115 — slug `atziris-contempt`
+  - implicit: Final Strikes can be performed twice in succession
+  - Grants Skill: Spear Throw
+  - Grants Skill: Level (17-20) Shattering Spite
+  - (100-120)% increased Physical Damage
+  - Adds (83-97) to (123-153) Fire Damage
+  - Adds 1 to (193-207) Lightning Damage
+  - (10-16)% increased Attack Speed
+  - (60-80)% increased Presence Area of Effect
+  - Spear Skills inflict a Bloodstone Lance on Hit, up to a maximum of 30 on each target
+- **The Ordained** (Grand Spear) — req level:79,str:68,dex:109 — slug `the-ordained`
+  - implicit: 25% increased Melee Strike Range with this weapon
+  - 243% increased Physical Damage
+  - Adds 1 to 209 Lightning Damage
+  - +6% to Critical Hit Chance
+  - Life Leech recovers based on your Lightning damage as well as Physical damage
+  - Create a Fragment of Divinity in your Presence every 4 seconds
+  - Grants Skill: Spear Throw
+  - Grants Skill: Level 18 Righteous Descent
+
+## Staves
+
+- **Dusk Vigil** (Ashen Staff) — req level:1 — slug `dusk-vigil`
+  - implicit: Grants Skill: Firebolt
+  - Grants Skill: Level 1 Ember Fusillade
+  - Gain (30-50)% of Damage as Extra Fire Damage
+  - (52-59)% more Spell Damage
+  - Gain (5-10) Life per enemy killed
+  - 25% increased Mana Regeneration Rate
+  - Trigger Ember Fusillade Skill on casting a Spell
+- **Earthbound** (Voltaic Staff) — req level:2 — slug `earthbound`
+  - implicit: Grants Skill: Lightning Bolt
+  - Grants Skill: Level 13 Lightning Bolt
+  - Grants Skill: Level 13 Spark
+  - (51-62)% more Spell Damage
+  - (20-40)% increased chance to Shock
+  - (10-20)% increased Cast Speed
+  - (20-30)% increased Mana Regeneration Rate
+  - Trigger Lightning Bolt Skill on Critical Hit
+  - Trigger Spark Skill on killing a Shocked Enemy
+- **Taryn's Shiver** (Gelid Staff) — req level:2 — slug `taryns-shiver`
+  - implicit: Grants Skill: Freezing Shards
+  - (53-59)% more Spell Damage
+  - (10-20)% increased Cast Speed
+  - 30% increased Freeze Buildup
+  - Enemies Frozen by you take 100% increased Damage
+- **Ervig's Cane** (Druidic Staff) — req level:11,int:23 — slug `ervigs-cane`
+  - implicit: Grants Skill: Crushing Earth
+  - Grants Skill: Level 4 Fungal Terrain
+  - +20 Strength Requirement
+  - (49-61)% more Spell Physical Damage
+  - (70-100)% increased Stun Buildup
+  - (5-10)% increased Cast Speed
+  - (10-20)% increased Area of Effect
+  - Cannot be Light Stunned while Channeling
+  - Enemies you Heavy Stun are permanently Crushed
+  - Enemies you Hinder are Dazed
+- **The Searing Touch** (Pyrophyte Staff) — req level:16,int:31 — slug `the-searing-touch`
+  - implicit: Grants Skill: Solar Orb
+  - (51-62)% more Spell Fire Damage
+  - 100% increased Flammability Magnitude
+  - (10-20)% increased Cast Speed
+  - 100% increased Ignite Magnitude
+  - Ignites you inflict spread to other Enemies that
+  - stay within 1.5 metres for 0.5 seconds
+- **Sire of Shards** (Chiming Staff) — req level:25,int:46 — slug `sire-of-shards`
+  - implicit: Grants Skill: Sigil of Power
+  - (50-60)% more Spell Damage
+  - (10-20)% increased Cast Speed
+  - +(5-10)% to all Elemental Resistances
+  - 20% increased Light Radius
+  - Spells fire 4 additional Projectiles
+  - Spells fire Projectiles in a circle
+- **The Burden of Shadows** (Chiming Staff) — req level:25,int:46 — slug `the-burden-of-shadows`
+  - implicit: Grants Skill: Sigil of Power
+  - Skills Gain 1% of Damage as Chaos Damage per 3 Life Cost
+  - (20-30)% increased Cast Speed
+  - Skill Mana Costs Converted to Life Costs
+- **Screamcatcher** (Roaring Staff) — req level:49,int:87 — slug `screamcatcher`
+  - implicit: Grants Skill: Unleash
+  - Grants Skill: Level 12 Eternal Screams
+  - (83-97)% more Spell Damage
+  - +30 to Intelligence
+  - +3 to Level of all Physical Spell Skills
+  - Debuffs you inflict have (20-30)% increased Slow Magnitude
+  - Deal no Elemental Damage
+  - Enemies Pinned by you are Pacified
+  - 50% increased Pin Buildup
+  - Trigger Eternal Screams when you Pin a target
+- **The Raven's Flock** (Perching Staff) — req level:65,int:114 — slug `the-ravens-flock`
+  - implicit: Grants Skill: Spiralling Conspiracy
+  - Grants Skill: Level 18 Spiraling Conspiracy
+  - 14% increased Cast Speed
+  - +24 to Intelligence
+  - Minions deal 111% increased Damage
+  - Minions have 12% chance to inflict Gruelling Madness on Hit
+  - 34% increased Spirit Reservation Efficiency of Skills
+- **The Unborn Lich** (Ravenous Staff) — req level:65,int:114 — slug `the-unborn-lich`
+  - implicit: Grants Skill: Feast of Flesh
+  - (60-80)% increased Desecrated Modifier magnitudes
+- **The Watcher in the Dark** (Rotwood Oar) — req level:65,int:114 — slug `the-watcher-in-the-dark`
+  - implicit: Grants Skill: Abyssal Pact
+  - Grants Skill: Level 15 Lightless Stalker
+  - +(100-150) to Spirit
+  - +1 to Level of all Minion Skills
+  - (10-20)% reduced Cast Speed
+  - Minions deal (80-120)% increased Damage
+  - Minions explode on death, dealing (8-12)% of their maximum
+  - life as Physical Damage to enemies within 2 metres
+- **Atziri's Rule** (Reflecting Staff) — req level:70,int:114 — slug `atziris-rule`
+  - implicit: Grants Skill: Mirror of Refraction
+  - Grants Skill: Level (16-20) Mirror of Refraction
+  - (10-20)% increased maximum Life
+  - (10-20)% increased Cast Speed
+  - +(20-30) to Intelligence
+  - +(3-5) to Level of all Corrupted Spell Skill Gems
+  - Spells which cost Life Gain (80-120)% of Damage as Extra Physical Damage
+- **The Whispering Ice** (Permafrost Staff) — req level:75,int:114 — slug `the-whispering-ice`
+  - implicit: Grants Skill: Heart of Ice
+  - Grants Skill: Level 17 Icestorm
+  - +(5-7) to Level of all Cold Spell Skills
+  - (10-20)% reduced Cast Speed
+  - (5-10)% increased Intelligence
+  - 2% increased Spell Damage per 10 Intelligence
+  - Inflict Elemental Exposure on Hit, lowering Total Elemental Resistances by (50-60)%
+
+## Talismans
+
+- **Amor Mandragora** (Changeling Talisman) — req level:1 — slug `amor-mandragora`
+  - implicit: 
+  - Adds (16-20) to (23-27) Physical Damage
+  - +(8-15) to Intelligence
+  - (10-15)% increased Skill Effect Duration
+  - Enemies in your Presence are Hindered
+  - Gain 1 Druidic Prowess for every 20 total Rage spent
+- **Spiteful Floret** (Nettle Talisman) — req level:5,str:9,int:8 — slug `spiteful-floret`
+  - implicit: 
+  - Grants Skill: Level 2 Sanguine Revelry
+  - (60-90)% increased Physical Damage
+  - (6-10)% increased Attack Speed
+  - +(7-14) to Strength
+  - (20-30)% chance to cause Bleeding on Hit
+  - Every 5 Rage also grants 5% of Damage taken Recouped as Life
+- **Hysseg's Claw** (Familial Talisman) — req level:16,str:21,int:16 — slug `hyssegs-claw`
+  - implicit: Minions deal (30-50)% increased Damage
+  - Grants Skill: Level (5-20) Cackling Companions
+  - (70-100)% increased Physical Damage
+  - 5% increased Movement Speed
+  - +(8-15) to Strength
+  - +(8-15) to Intelligence
+- **The Flesh Poppet** (Vicious Talisman) — req level:40,str:47,int:34 — slug `the-flesh-poppet`
+  - implicit: 
+  - (90-120)% increased Physical Damage
+  - (7-13)% increased Attack Speed
+  - +(7-13) to all Attributes
+  - (30-40)% reduced Presence Area of Effect
+  - Copy a random Modifier from each enemy in your Presence when you Shapeshift to an Animal form
+- **Surge of the Tide** (Lumbering Talisman) — req level:52,str:60,int:43 — slug `surge-of-the-tide`
+  - implicit: 
+  - (250-300)% increased Physical Damage
+  - (30-50)% increased Armour
+  - (10-15)% reduced Attack Speed
+  - +(20-30) to Strength
+  - Every second Slam Skill you use while Shapeshifted is Ancestrally Boosted
+  - Every second Strike Skill you use while Shapeshifted is Ancestrally Boosted
+- **Fury of the King** (Ashbark Talisman) — req level:72,str:94,int:67 — slug `fury-of-the-king`
+  - implicit: (50-80)% increased Flammability Magnitude
+  - Grants Skill: Level (16-20) Molten Crash
+  - Adds (503-589) to (647-713) Fire Damage
+  - (15-20)% reduced Attack Speed
+- **Zalatl's Ire** (Fang Talisman) — req level:77,str:89,int:68 — slug `zalatls-ire`
+  - implicit: Minions deal (30-50)% increased Damage
+
+## Two Hand Maces
+
+- **Hoghunt** (Felled Greatclub) — req level:1 — slug `hoghunt`
+  - implicit: 
+  - Adds (16-20) to (23-27) Physical Damage
+  - +15% to Critical Hit Chance
+  - 10% reduced Attack Speed
+  - +10 to Strength
+  - Maim on Critical Hit
+- **Hrimnor's Hymn** (Oak Greathammer) — req level:4,str:11 — slug `hrimnors-hymn`
+  - implicit: Causes (20-40)% increased Stun Buildup
+  - (80-120)% increased Physical Damage
+  - +(10-15) to Strength
+  - Gain (10-20) Life per enemy killed
+  - Slam Skills you use yourself cause an additional Aftershock
+- **Trephina** (Forge Maul) — req level:11,str:23 — slug `trephina`
+  - implicit: Crushes Enemies on Hit
+  - Adds (12-15) to (22-25) Physical Damage
+  - Causes (30-50)% increased Stun Buildup
+  - (10-15)% increased Attack Speed
+  - Always deals Critical Hits against Heavy Stunned Enemies
+- **Brain Rattler** (Studded Greatclub) — req level:16,str:31 — slug `brain-rattler`
+  - implicit: 
+  - Adds 1 to (110-115) Lightning Damage
+  - (10-15)% increased Attack Speed
+  - All damage with this Weapon causes Electrocution buildup
+- **The Empty Roar** (Cultist Greathammer) — req level:22,str:41 — slug `the-empty-roar`
+  - implicit: Strikes deal Splash Damage
+  - Adds (25-35) to (40-50) Physical Damage
+  - Leeches 10% of Physical Damage as Life
+  - (10-20)% chance to inflict Bleeding on Hit
+  - All Attacks count as Empowered Attacks
+  - Cannot use Warcries
+- **Shyaba** (Temple Maul) — req level:28,str:52 — slug `shyaba`
+  - implicit: 
+  - +50 Dexterity Requirement
+  - -15 Strength Requirement
+  - (80-120)% increased Physical Damage
+  - 50% increased Attack Speed
+  - (15-25)% increased Light Radius
+  - Always Hits
+- **Chober Chaber** (Leaden Greathammer) — req level:33,str:60 — slug `chober-chaber`
+  - implicit: 
+  - +100 Intelligence Requirement
+  - Adds (58-65) to (102-110) Physical Damage
+  - +(80-100) to maximum Mana
+  - +50 to Spirit
+  - +(2-3) to Level of all Minion Skills
+  - Increases and Reductions to Minion Damage also affect you
+- **Quecholli** (Crumbling Maul) — req level:38,str:68 — slug `quecholli`
+  - implicit: Causes Enemies to Explode on Critical kill, for 10% of their Life as Physical Damage
+  - (100-150)% increased Physical Damage
+  - +(10-15) to all Attributes
+  - Gain 30 Life per enemy killed
+  - Hits with this Weapon have no Critical Damage Bonus
+  - This Weapon's Critical Hit Chance is 100%
+- **Tidebreaker** (Pointed Maul) — req level:45,str:80 — slug `tidebreaker`
+  - implicit: 
+  - Grants Skill: Level 11 Anchor Drop
+  - (140-180)% increased Physical Damage
+  - Causes (150-200)% increased Stun Buildup
+  - +(2-3) to Level of all Melee Skills
+  - +(20-30) to Intelligence
+  - All Damage from Hits with this Weapon Contributes to Chill Magnitude
+  - Trigger Anchor Drop Skill when you Heavy Stun Rare and Unique Enemies
+- **Marohi Erqi** (Totemic Greatclub) — req level:50,str:89 — slug `marohi-erqi`
+  - implicit: Warcries Empower an additional Attack
+  - Warcries Empower 1 additional Attacks
+  - +150 Strength Requirement
+  - (600-700)% increased Physical Damage
+  - (-300--200) to Accuracy Rating
+  - Causes (40-60)% increased Stun Buildup
+  - 35% reduced Attack Speed
+  - Heavy Stuns targets with Opening Blows
+- **The Hammer of Faith** (Giant Maul) — req level:61,str:108 — slug `the-hammer-of-faith`
+  - implicit: 
+  - (300-350)% increased Physical Damage
+  - 10% reduced Attack Speed
+  - +10% to all Elemental Resistances
+  - 50% increased Mana Regeneration Rate
+  - Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds
+- **Twisted Empyrean** (Aberrant Sledge) — req level:70,str:163 — slug `twisted-empyrean`
+  - implicit: 
+  - Grants Skill: Level 18 Starborn Onslaught
+  - 94% increased Physical Damage
+  - Adds 166 to 372 Cold Damage
+  - +319 to maximum Mana
+  - +4% to Critical Hit Chance
+  - 10% of Damage is taken from Mana before Life
+  - Attacks with this Weapon have Added Cold Damage equal to 6% to 10% of maximum Mana
+  - Convert 100% of Fire Damage with Mace Skills to Cold Damage
+
+## Two Hand Swords
+
+- **Shiversting** (Bastard Sword) — req level:5,str:9,dex:8 — slug `shiversting`
+  - implicit: 
+  - Grants Skill: Level 2 Arctic Cyclone
+  - (60-90)% increased Physical Damage
+  - Adds (15-20) to (30-40) Cold Damage
+  - Leeches (8-10)% of Physical Damage as Mana
+  - 50% increased Freeze Buildup
+  - Cannot be Frozen
+- **Agnar** (Vampiric Longsword) — req level:9,str:14,dex:11 — slug `agnar`
+  - implicit: Leeches (8-12)% of Physical Damage as Life
+  - Grants Skill: Level 3 Fangs of Agnar
+  - Hits with this Weapon have (2-4) to (5-7) Added Cold Damage per Player Level
+  - +(5-8)% to Critical Hit Chance
+  - +(10-20)% to Critical Damage Bonus
+  - Hits with this Weapon Penetrate 50% Cold Resistance against Frozen Enemies
+  - (50-100)% increased Immobilisation Buildup
+  - Life Leech recovers based on your Cold damage as well as Physical damage
+- **Edge of Confluence** (Arced Blade) — req level:27,str:33,dex:24 — slug `edge-of-confluence`
+  - implicit: 
+  - (80-120)% increased Physical Damage
+  - (10-20)% increased Attack Speed
+  - Hits from your Sand Disks inflict 1 Wind Blades
+  - Hits which inflict Wind Blades on Unique targets inflict +1 Wind Blades
+  - Gain Sand-Ingrained after inflicting a total of 50 Wind Blades
+- **Hiltless** (Arced Blade) — req level:27,str:33,dex:24 — slug `hiltless`
+  - implicit: 
+  - (90-130)% increased Physical Damage
+  - (8-12)% increased Attack Speed
+  - You are Blood-Soaked
+  - Attacks that consume Blood-Soaked deal 3 to 6 Added Physical
+  - Damage per 10 Blood Loss on you
+  - Take Physical Damage equal to 8% of your maximum Life when you use an Attack
+  - Physical damage taken this way causes Blood Loss
+- **Oro's Sacrifice** (Twilight Longsword) — req level:54,str:62,dex:44 — slug `oros-sacrifice`
+  - implicit: Bejewelled
+  - Grants Skill: Level 13 Infernal Step
+  - No Physical Damage
+  - Adds (234-268) to (332-410) Fire Damage
+  - (14-22)% increased Attack Speed
+  - Hits with this Weapon always Ignite targets that are on Full Life
+  - Gain 12% of Damage as Extra Fire Damage per Sacrificial Flame
+  - Gain 1 Frenzy Charge every 1 second while at maximum Sacrificial Flame
+- **Echo of Kalandra** (Montante) — req level:56,str:64,dex:46 — slug `echo-of-kalandra`
+  - implicit: (15-20)% increased Area of Effect for Attacks
+- **Makoto** (Cursed Blade) — req level:65,str:79,dex:57 — slug `makoto`
+  - implicit: (10-20)% increased Parried Debuff Magnitude
+  - Grants Skill: Level 15 Perfect Draw
+  - (300-350)% increased Physical Damage
+  - (13-23)% increased Attack Speed
+  - Take 100 Chaos Damage per second per Entropic Wasting while not on Low Life
+  - Gain 1 Entropic Wasting every 1 seconds if you haven't Perfectly Timed a Skill Recently
+  - Lose all Entropic Wasting when you Perfectly Time a Skill
+  - Sword Skills Convert 73% of Physical Damage to Chaos Damage
+- **Sable Edge** (Covetous Blade) — req level:65,str:84,dex:59 — slug `sable-edge`
+  - implicit: Leeches (15-20)% of Physical Damage as Life
+  - Grants Skill: Level 15 Feasting Blade
+  - (250-350)% increased Physical Damage
+  - +(2-3) to Level of all Melee Skills
+  - +(20-30) to Strength and Dexterity
+  - Bleeding you inflict deals damage 100% faster
+  - 25% increased Attack Speed while Leeching
+  - Life Leech effects are not removed when Unreserved Life is Filled
+
+## Wands
+
+- **The Wicked Quill** (Withered Wand) — req level:1 — slug `the-wicked-quill`
+  - implicit: Grants Skill: Chaos Bolt
+  - (31-41)% more Spell Damage
+  - +(60-100) to maximum Mana
+  - +(7-13)% to Chaos Resistance
+  - Spells have a 25% chance to inflict Withered for 4 seconds on Hit
+- **Lifesprig** (Attuned Wand) — req level:2 — slug `lifesprig`
+  - implicit: Grants Skill: Mana Drain
+  - +(10-20) to maximum Mana
+  - +(1-3) to Level of all Spell Skills
+  - (5-10)% increased Cast Speed
+  - Regenerate (5-10) Life per second if you have cast a Spell Recently
+  - After spending 200 mana your next Plant skill will be Overgrown
+- **Sanguine Diviner** (Bone Wand) — req level:2 — slug `sanguine-diviner`
+  - implicit: Grants Skill: Bone Blast
+  - (35-45)% more Spell Damage
+  - Gain (10-15) Life per enemy killed
+  - 25% chance to inflict Bleeding
+  - 25% of Spell Mana Cost Converted to Life Cost
+- **Adonia's Ego** (Siphoning Wand) — req level:11,int:23 — slug `adonias-ego`
+  - implicit: Grants Skill: Power Siphon
+  - Grants Skill: Level 15 Pinnacle of Power
+  - +(100-150) to maximum Mana
+  - +3 to Level of all Spell Skills
+  - (15-30)% increased Cast Speed
+  - -10% to all Elemental Resistances per Power Charge
+- **Enezun's Charge** (Volatile Wand) — req level:16,int:31 — slug `enezuns-charge`
+  - implicit: Grants Skill: Volatile Dead
+  - (36-45)% more Spell Damage
+  - (30-50)% increased Critical Hit Chance for Spells
+  - Gain (10-15) Mana per enemy killed
+  - 25% chance to not destroy Corpses when Consuming them
+- **Grasp of Undeath** (Galvanic Wand) — req level:25,int:46 — slug `grasp-of-undeath`
+  - implicit: Grants Skill: Galvanic Field
+  - Grants Skill: Mana Drain
+  - Grants Skill: Level 7 Raise Husk
+  - +2 to Level of all Spell Skills
+  - 15% increased Cast Speed
+  - Minions have 50% reduced maximum Life
+  - Spells you cast remove 100% of your maximum Life from a nearby
+  - Minion to deal (40-60)% more Damage
+  - Trigger Raise Husk if a Minion is killed this way
+- **Cursecarver** (Acrid Wand) — req level:33,int:60 — slug `cursecarver`
+  - implicit: Grants Skill: Decompose
+  - (80-100)% increased Spell Damage
+  - (10-20)% increased Cast Speed
+  - Lose 10 Life per enemy killed
+  - (30-50)% increased Mana Regeneration Rate
+  - +4 to Level of [Random Curse] Skills
+- **Ashcaller** (Searing Wand) — req level:45,int:80 — slug `ashcaller`
+  - implicit: Grants Skill: Burning Effigy
+  - Grants Skill: Level 11 Spirit of Ngamahu
+  - Gain 50% of Damage as Extra Fire Damage
+  - (49-59)% more Spell Fire Damage
+  - The next (2-3) Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted
+  - Ancestral Boost has (15-25)% increased effect on your skills per summoned Spirit of Ngamahu
+  - +1 to maximum Fire Infusions
+- **Shattered Moon** (Frigid Wand) — req level:45,int:80 — slug `shattered-moon`
+  - implicit: Grants Skill: Shard of Winter
+  - Grants Skill: Arohongui's Bloodmoon
+  - Grants Skill: Level 11 Bloodmoon Crystals
+  - Trigger Blood Moon Crystals on Hitting a Bleeding and Frozen target
+  - (51-63)% more Spell Cold Damage
+  - (25-50)% chance to inflict Bleeding on Critical Hit with Spells
+  - Cold Damage also Contributes to Bleeding Magnitude
+  - Aggravate Bleeding on targets you Freeze
+- **Graveturn Bell** (Torture Wand) — req level:49,int:87 — slug `graveturn-bell`
+  - implicit: Grants Skill: Chaos Bolt
+- **Liminal Coil** (Twisted Wand) — req level:65,int:114 — slug `liminal-coil`
+  - implicit: Grants Skill: Coiling Bolts
+  - Grants Skill: Level 17 Coiling Bolts
+  - 71% increased Spell Damage
+  - 11% increased Cast Speed
+  - Magnitudes of Curses you inflict are zero
+  - Curses you inflict ignore Curse limit
+  - Spell Hits Gain 27% of Damage as Extra Chaos Damage per Curse on target
+  - Spell Hits Gain 27% of Damage as Extra Physical Damage per Curse on target
+- **Runeseeker's Call** (Runic Fork) — req level:65,int:114 — slug `runeseekers-call`
+  - implicit: 
+  - Grants Skill: Level 15 The Stars Answer
+  - (30-50)% chance for Spell Skills to fire 2 additional Projectiles
+  - (30-50)% increased Mana Regeneration Rate
+  - +300 to maximum Runic Ward
+  - Only Runes can be Socketed in this item
+  - 200% increased effect of Socketed Runes

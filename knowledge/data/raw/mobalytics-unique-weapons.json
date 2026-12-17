@@ -1,0 +1,4941 @@
+[
+{
+"slug": "adonias-ego",
+"name": "Adonia's Ego",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/CourtlyDiscord.webp",
+"base": "Siphoning Wand",
+"cls": "Wands",
+"tags": [
+"wand",
+"onehand"
+],
+"req": "level:11,int:23",
+"implicit": [
+"Grants Skill: Power Siphon"
+],
+"stats": [
+"Requires",
+"Level 11, 23 Int",
+"Implicit",
+"Grants Skill: Power Siphon",
+"U",
+"Grants Skill: Level 15 Pinnacle of Power",
+"U",
+"+(100-150) to maximum Mana",
+"U",
+"+3 to Level of all Spell Skills",
+"U",
+"(15-30)% increased Cast Speed",
+"U",
+"-10% to all Elemental Resistances per Power Charge",
+"Adonia rose with eyes afire, emanating a ghastly aura, and\nbroke off a carving from the wall of the Throne Room.\n\"You think me powerless without my wand? Insult me again!\""
+]
+},
+{
+"slug": "agnar",
+"name": "Agnar",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Unique/agnar.webp",
+"base": "Vampiric Longsword",
+"cls": "Two Hand Swords",
+"tags": [
+"weapon",
+"twohand",
+"sword",
+"two_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:9,str:14,dex:11",
+"implicit": [
+"Leeches (8-12)% of Physical Damage as Life"
+],
+"stats": [
+"Physical Damage",
+"15–25",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.25",
+"Requires",
+"Level 9, 14 Str, 11 Dex",
+"Implicit",
+"Leeches (8-12)% of Physical Damage as Life",
+"U",
+"Grants Skill: Level 3 Fangs of Agnar",
+"U",
+"Hits with this Weapon have (2-4) to (5-7) Added Cold Damage per Player Level",
+"U",
+"+(5-8)% to Critical Hit Chance",
+"U",
+"+(10-20)% to Critical Damage Bonus",
+"U",
+"Hits with this Weapon Penetrate 50% Cold Resistance against Frozen Enemies",
+"U",
+"(50-100)% increased Immobilisation Buildup",
+"U",
+"Life Leech recovers based on your Cold damage as well as Physical damage",
+"\"We unite under magicks older than man! Those of the First Ones,\nand those of the Stars. With the Greatwolf's strength, blessed by \nAgnar's runes, we will rend man's Corruption from the very earth!\"\n- Varric, the First Thane"
+]
+},
+{
+"slug": "akos-answer",
+"name": "Ako's Answer",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/AkosAnswer.webp",
+"base": "Barrier Quarterstaff",
+"cls": "Quarterstaves",
+"tags": [
+"weapon",
+"twohand",
+"warstaff",
+"two_hand_weapon",
+"vaal_basetype"
+],
+"req": "level:37,int:22,dex:52",
+"implicit": [
+"+(12-18)% to Block chance"
+],
+"stats": [
+"Physical Damage",
+"37–62",
+"Critical Hit Chance",
+"10.00%",
+"Attacks per Second",
+"1.30",
+"Requires",
+"Level 37, 22 Int, 52 Dex",
+"Implicit",
+"+(12-18)% to Block chance",
+"U",
+"(130-180)% increased Physical Damage",
+"U",
+"50% increased Stun Buildup",
+"U",
+"+(1-3) to Level of all Melee Skills",
+"U",
+"Strike skills which create Bells are Ancestrally Boosted",
+"U",
+"Skills which create Bells have +2 to Limit",
+"U",
+"Bells you create are Immune to Elemental Ailments",
+"U",
+"Hits with this weapon do not count towards the number of Hits Bells take to destroy",
+"At Atziri's behest, Ako created his singular instrument\nof war. A cascade of tuned bells, capable of carrying the \nsound of command farther than sense would deem possible."
+]
+},
+{
+"slug": "amor-mandragora",
+"name": "Amor Mandragora",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Offhand/Talismans/Uniques/amormandragora.webp",
+"base": "Changeling Talisman",
+"cls": "Talismans",
+"tags": [
+"weapon",
+"twohand",
+"talisman",
+"two_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:1",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"8–13",
+"Critical Hit Chance",
+"8.00%",
+"Attacks per Second",
+"1.25",
+"Requires",
+"Level 1",
+"U",
+"Adds (16-20) to (23-27) Physical Damage",
+"U",
+"+(8-15) to Intelligence",
+"U",
+"(10-15)% increased Skill Effect Duration",
+"U",
+"Enemies in your Presence are Hindered",
+"U",
+"Gain 1 Druidic Prowess for every 20 total Rage spent",
+"A sensitive few among the first settlers of Ezomyr\nfollowed the wisps by canoe. On a misty forested\nisland, Cirel of Tarth stood waiting to greet them."
+]
+},
+{
+"slug": "ancestral-arbalest",
+"name": "Ancestral Arbalest",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/Uniques/IronCommander.webp",
+"base": "Piercing Crossbow",
+"cls": "Crossbows",
+"tags": [
+"weapon",
+"twohand",
+"crossbow",
+"ranged",
+"two_hand_weapon",
+"karui_basetype"
+],
+"req": "level:50,str:49,dex:49",
+"implicit": [
+"Bolts Pierce 1 additional target"
+],
+"stats": [
+"Physical Damage",
+"17–78",
+"Critical Hit Chance",
+"8.50%",
+"Attacks per Second",
+"1.55",
+"Requires",
+"Level 50, 49 Str, 49 Dex",
+"Implicit",
+"Bolts Pierce 1 additional target",
+"U",
+"Bolts Pierce 1 additional targets",
+"U",
+"(75-110)% increased Physical Damage",
+"U",
+"+(30-50) to Spirit",
+"U",
+"(25-50)% increased Totem Life",
+"U",
+"Hits with this weapon have (1-2) to (3-4) Added Physical Damage per 10 Spirit",
+"U",
+"100% increased Reservation Efficiency of Totem Skills",
+"U",
+"Place up to your Totem Limit when placing a Ballista Totem",
+"U",
+"Ancestral Bond",
+"\"Hyrri's arrows broke tavukai, but also sealed Kaom's victory. The rules of men do \nnot sway my hand. With each bolt I draw, I call upon the ancestors themselves!\"\n- Akamui of the Ngamahu Tribe"
+]
+},
+{
+"slug": "ashcaller",
+"name": "Ashcaller",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/ashcaller.webp",
+"base": "Searing Wand",
+"cls": "Wands",
+"tags": [
+"wand",
+"onehand",
+"no_cold_spell_mods",
+"no_lightning_spell_mods",
+"no_chaos_spell_mods",
+"no_physical_spell_mods",
+"fire_implicit_skill"
+],
+"req": "level:45,int:80",
+"implicit": [
+"Grants Skill: Burning Effigy"
+],
+"stats": [
+"Requires",
+"Level 45, 80 Int",
+"Implicit",
+"Grants Skill: Burning Effigy",
+"U",
+"Grants Skill: Level 11 Spirit of Ngamahu",
+"U",
+"Gain 50% of Damage as Extra Fire Damage",
+"U",
+"(49-59)% more Spell Fire Damage",
+"U",
+"The next (2-3) Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted",
+"U",
+"Ancestral Boost has (15-25)% increased effect on your skills per summoned Spirit of Ngamahu",
+"U",
+"+1 to maximum Fire Infusions",
+"\"We do not command fire.\nNgamahu lends it, and Hinekora returns it.\"\n- Lavianga, Advisor to Kaom"
+]
+},
+{
+"slug": "atziris-contempt",
+"name": "Atziri's Contempt",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/AtziriStaffBlood.webp",
+"base": "Pronged Spear",
+"cls": "Spears",
+"tags": [
+"weapon",
+"onehand",
+"spear",
+"one_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:72,str:46,dex:115",
+"implicit": [
+"Final Strikes can be performed twice in succession"
+],
+"stats": [
+"Physical Damage",
+"24–71",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.55",
+"Requires",
+"Level 72, 46 Str, 115 Dex",
+"Implicit",
+"Final Strikes can be performed twice in succession",
+"U",
+"Grants Skill: Spear Throw",
+"U",
+"Grants Skill: Level (17-20) Shattering Spite",
+"U",
+"(100-120)% increased Physical Damage",
+"U",
+"Adds (83-97) to (123-153) Fire Damage",
+"U",
+"Adds 1 to (193-207) Lightning Damage",
+"U",
+"(10-16)% increased Attack Speed",
+"U",
+"(60-80)% increased Presence Area of Effect",
+"U",
+"Spear Skills inflict a Bloodstone Lance on Hit, up to a maximum of 30 on each target",
+"\"My people? I'm not doing this for them.\nThey belong to me. They want this for me.\nTheir sacrifice is a gift they give out of love\nand adoration... I deserve it. I am their Queen.\""
+]
+},
+{
+"slug": "atziris-rule",
+"name": "Atziri's Rule",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/AtziriStaff.webp",
+"base": "Reflecting Staff",
+"cls": "Staves",
+"tags": [
+"staff",
+"twohand"
+],
+"req": "level:70,int:114",
+"implicit": [
+"Grants Skill: Mirror of Refraction"
+],
+"stats": [
+"Requires",
+"Level 70, 114 Int",
+"Implicit",
+"Grants Skill: Mirror of Refraction",
+"U",
+"Grants Skill: Level (16-20) Mirror of Refraction",
+"U",
+"(10-20)% increased maximum Life",
+"U",
+"(10-20)% increased Cast Speed",
+"U",
+"+(20-30) to Intelligence",
+"U",
+"+(3-5) to Level of all Corrupted Spell Skill Gems",
+"U",
+"Spells which cost Life Gain (80-120)% of Damage as Extra Physical Damage",
+"Bow before her... or suffer the most gruelling death imaginable."
+]
+},
+{
+"slug": "belmunds-bane",
+"name": "Belmund's Bane",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Daggers/Uniques/BelmundsBane.webp",
+"base": "Winged Dagger",
+"cls": "Daggers",
+"tags": [
+"weapon",
+"onehand",
+"dagger",
+"one_hand_weapon"
+],
+"req": "level:61,int:49,dex:69",
+"implicit": [
+"Projectile Attacks Chain an additional time"
+],
+"stats": [
+"Physical Damage",
+"23–69",
+"Critical Hit Chance",
+"15.00%",
+"Attacks per Second",
+"1.40",
+"Requires",
+"Level 61, 49 Int, 69 Dex",
+"Implicit",
+"Projectile Attacks Chain an additional time",
+"U",
+"Grants Skill: Level 14 Batwing Brume",
+"U",
+"(200-300)% increased Physical Damage",
+"U",
+"+(5-7.5)% to Critical Hit Chance",
+"U",
+"Hits with this Weapon Impale 5 times",
+"U",
+"Extracting Impales causes you to recover 1% of Extracted damage as life over 4 seconds",
+"U",
+"Targets you have Extracted Impale from cannot ever recover life",
+"The Sanguar drew closer. The bloodied hunter was quick.\nHis sword flashed. Bats shrieked and scattered.\nThe Sovereign was gone. Belmund's corpse remained,\nher dagger in his heart."
+]
+},
+{
+"slug": "benevolence",
+"name": "Benevolence",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Uniques/ChayulasSword.webp",
+"base": "Commander Sword",
+"cls": "One Hand Swords",
+"tags": [
+"weapon",
+"onehand",
+"sword",
+"one_hand_weapon",
+"oriath_basetype"
+],
+"req": "level:54,str:44,dex:62",
+"implicit": [
+"Rallies for (10-12)% of Weapon Damage"
+],
+"stats": [
+"Physical Damage",
+"40–54",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.45",
+"Requires",
+"Level 54, 44 Str, 62 Dex",
+"Implicit",
+"Rallies for (10-12)% of Weapon Damage",
+"U",
+"Grants Skill: Parry",
+"U",
+"Grants Skill: Level 13 Tear Through Reality",
+"U",
+"+(10-15)% to Critical Hit Chance",
+"U",
+"Adds (73-157) to (271-367) Chaos damage",
+"U",
+"(200-300)% increased Magnitude of Ignite inflicted with this weapon",
+"U",
+"Chaos Incarnate",
+"The Keepers fashioned for their master\na symbol of their unerring devotion.\nThe Dreamer took the blade in hand,\nand rent a hole in reality itself."
+]
+},
+{
+"slug": "bluetongue",
+"name": "Bluetongue",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Uniques/bluetongue.webp",
+"base": "Shortsword",
+"cls": "One Hand Swords",
+"tags": [
+"weapon",
+"onehand",
+"sword",
+"one_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:1",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"6–9",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.55",
+"Requires",
+"Level 1",
+"U",
+"Grants Skill: Parry",
+"U",
+"Adds (6-8) to (10-12) Physical Damage",
+"U",
+"+10% to Critical Hit Chance",
+"U",
+"10% increased Attack Speed",
+"U",
+"Insufficient Mana doesn't prevent your Sword Skills",
+"U",
+"100% increased Damage while on Low Mana",
+"\"Do you know how many lives this blade\nhas claimed? All in the name of the First Ones,\nand all in defiance of those who would stand\nin our way of joining them in the Great Grove.\"\n- Varric, the First Thane"
+]
+},
+{
+"slug": "brain-rattler",
+"name": "Brain Rattler",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/brainrattler.webp",
+"base": "Studded Greatclub",
+"cls": "Two Hand Maces",
+"tags": [
+"weapon",
+"twohand",
+"mace",
+"two_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:16,str:31",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"28–42",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.15",
+"Requires",
+"Level 16, 31 Str",
+"U",
+"Adds 1 to (110-115) Lightning Damage",
+"U",
+"(10-15)% increased Attack Speed",
+"U",
+"All damage with this Weapon causes Electrocution buildup",
+"The mind may have no limits, but the skull sure does."
+]
+},
+{
+"slug": "brutus-lead-sprinkler",
+"name": "Brutus' Lead Sprinkler",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/BrutusLeadSprinkler.webp",
+"base": "Morning Star",
+"cls": "One Hand Maces",
+"tags": [
+"weapon",
+"onehand",
+"mace",
+"one_hand_weapon",
+"karui_basetype"
+],
+"req": "level:45,str:80",
+"implicit": [
+"(15-20)% chance to Sunder Fully Broken Armour on hit"
+],
+"stats": [
+"Physical Damage",
+"34–51",
+"Critical Hit Chance",
+"6.50%",
+"Attacks per Second",
+"1.35",
+"Requires",
+"Level 45, 80 Str",
+"Implicit",
+"(15-20)% chance to Sunder Fully Broken Armour on hit",
+"U",
+"Grants Skill: Level 18 Molten Shower",
+"U",
+"Hits with this Weapon have 5% chance to Trigger Molten Shower per 25 Strength",
+"U",
+"102% increased Physical Damage",
+"U",
+"7% increased Attack Speed",
+"U",
+"+23 to Strength",
+"U",
+"5 to 10 Added Attack Fire Damage per 25 Strength",
+"\"A sprinkle of liquid encouragement is often\nrequired to garnish the perfect confession.\"\n- Brutus, Warden of Axiom"
+]
+},
+{
+"slug": "brynhands-mark",
+"name": "Brynhand's Mark",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/BrynhandsMark.webp",
+"base": "Wooden Club",
+"cls": "One Hand Maces",
+"tags": [
+"weapon",
+"onehand",
+"mace",
+"one_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:1",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"6–10",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.45",
+"Requires",
+"Level 1",
+"U",
+"Adds (10-14) to (16-20) Physical Damage",
+"U",
+"+(30-50) to Accuracy Rating",
+"U",
+"20% reduced Attack Speed",
+"U",
+"+(10-20) to Strength",
+"U",
+"Causes Double Stun Buildup",
+"The mark of the smith was widely known."
+]
+},
+{
+"slug": "chainsting",
+"name": "Chainsting",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/chainsting.webp",
+"base": "Hunting Spear",
+"cls": "Spears",
+"tags": [
+"weapon",
+"onehand",
+"spear",
+"one_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:10,str:9,dex:17",
+"implicit": [
+"(15-25)% chance to Maim on Hit"
+],
+"stats": [
+"Physical Damage",
+"10–17",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.55",
+"Requires",
+"Level 10, 9 Str, 17 Dex",
+"Implicit",
+"(15-25)% chance to Maim on Hit",
+"U",
+"Grants Skill: Spear Throw",
+"U",
+"Adds (13-17) to (22-28) Physical Damage",
+"U",
+"+(100-150) to Accuracy Rating",
+"U",
+"10% increased Attack Speed",
+"U",
+"(20-30)% increased Projectile Speed with this Weapon",
+"U",
+"All Damage from Hits with this Weapon Contributes to Pin Buildup",
+"The Sacred Hunt ends with mercy."
+]
+},
+{
+"slug": "chober-chaber",
+"name": "Chober Chaber",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/choberchaber.webp",
+"base": "Leaden Greathammer",
+"cls": "Two Hand Maces",
+"tags": [
+"weapon",
+"twohand",
+"mace",
+"two_hand_weapon",
+"vaal_basetype"
+],
+"req": "level:33,str:60",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"53–72",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.10",
+"Requires",
+"Level 33, 60 Str",
+"U",
+"+100 Intelligence Requirement",
+"U",
+"Adds (58-65) to (102-110) Physical Damage",
+"U",
+"+(80-100) to maximum Mana",
+"U",
+"+50 to Spirit",
+"U",
+"+(2-3) to Level of all Minion Skills",
+"U",
+"Increases and Reductions to Minion Damage also affect you",
+"The faithful may continue to serve, even after death."
+]
+},
+{
+"slug": "collapsing-horizon",
+"name": "Collapsing Horizon",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/collapsinghorizon.webp",
+"base": "Aeonic Quarterstaff",
+"cls": "Quarterstaves",
+"tags": [
+"weapon",
+"twohand",
+"warstaff",
+"two_hand_weapon",
+"thebeast_basetype"
+],
+"req": "level:61,int:34,dex:84",
+"implicit": [
+"You can apply an additional Curse"
+],
+"stats": [
+"Physical Damage",
+"49–82",
+"Critical Hit Chance",
+"10.00%",
+"Attacks per Second",
+"1.30",
+"Requires",
+"Level 61, 34 Int, 84 Dex",
+"Implicit",
+"You can apply an additional Curse",
+"U",
+"+(3-6)% to Critical Hit Chance",
+"U",
+"+(2-4) to Level of all Elemental Skills",
+"U",
+"100% increased Elemental Damage",
+"U",
+"Trigger skills refund half of Energy spent",
+"The edges bend, the world flexes, the infinite spills into view."
+]
+},
+{
+"slug": "cursecarver",
+"name": "Cursecarver",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/Clawmark.webp",
+"base": "Acrid Wand",
+"cls": "Wands",
+"tags": [
+"wand",
+"onehand"
+],
+"req": "level:33,int:60",
+"implicit": [
+"Grants Skill: Decompose"
+],
+"stats": [
+"Requires",
+"Level 33, 60 Int",
+"Implicit",
+"Grants Skill: Decompose",
+"U",
+"(80-100)% increased Spell Damage",
+"U",
+"(10-20)% increased Cast Speed",
+"U",
+"Lose 10 Life per enemy killed",
+"U",
+"(30-50)% increased Mana Regeneration Rate",
+"U",
+"+4 to Level of [Random Curse] Skills"
+]
+},
+{
+"slug": "daevatas-wind",
+"name": "Daevata's Wind",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/DaevatasWind.webp",
+"base": "War Spear",
+"cls": "Spears",
+"tags": [
+"weapon",
+"onehand",
+"spear",
+"one_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:21,str:14,dex:31",
+"implicit": [
+"(25-35)% increased Projectile Speed with this Weapon"
+],
+"stats": [
+"Physical Damage",
+"16–27",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.55",
+"Requires",
+"Level 21, 14 Str, 31 Dex",
+"Implicit",
+"(25-35)% increased Projectile Speed with this Weapon",
+"U",
+"Grants Skill: Spear Throw",
+"U",
+"Adds (10-15) to (21-26) Physical Damage",
+"U",
+"+100 to Evasion Rating",
+"U",
+"(10-20)% increased Attack Speed",
+"U",
+"(30-60)% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds",
+"U",
+"(30-60)% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds",
+"\"You killed their Golden Sekhema. The Maraketh will think of nothing\nbut vengeance now.\" - Dimos, Advisor to General Titucius"
+]
+},
+{
+"slug": "deaths-hand",
+"name": "Death's Hand",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/DeathsHand.webp",
+"base": "Clasped Sceptre",
+"cls": "Sceptres",
+"tags": [
+"sceptre",
+"onehand",
+"cold_implicit_skill"
+],
+"req": "level:36,int:65",
+"implicit": [
+"Grants Skill: Heart of Ice"
+],
+"stats": [
+"Requires",
+"Level 36, 65 Int",
+"Implicit",
+"Grants Skill: Heart of Ice",
+"U",
+"(30-50)% increased Spirit",
+"U",
+"Minions have (15-30)% reduced maximum Life",
+"U",
+"Gain Unholy Might for 10 seconds when your Minions Revive",
+"U",
+"Your Minions Gain Unholy Might for 10 seconds when they Revive",
+"U",
+"Minions Revive (15-25)% faster",
+"U",
+"All Damage dealt by Minions Contributes to Freeze Buildup",
+"There are some whom even Hinekora spurns. Those wretched souls\nwho have long since hardened their hearts to all plights outside their own...\nthey are returned to the world of the living. Twisted. Tormented.\nLeft to wander forevermore."
+]
+},
+{
+"slug": "deaths-harp",
+"name": "Death's Harp",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/DeathsHarp.webp",
+"base": "Dualstring Bow",
+"cls": "Bows",
+"tags": [
+"weapon",
+"twohand",
+"bow",
+"ranged",
+"two_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:28,dex:52",
+"implicit": [
+"Bow Attacks have +50% Surpassing chance to fire an additional Projectile"
+],
+"stats": [
+"Physical Damage",
+"19–35",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.15",
+"Requires",
+"Level 28, 52 Dex",
+"Implicit",
+"Bow Attacks have +50% Surpassing chance to fire an additional Projectile",
+"U",
+"+50% Surpassing chance to fire an additional Arrow",
+"U",
+"+(20-25)% to Critical Damage Bonus",
+"U",
+"Bow Attacks fire 3 additional Arrows",
+"U",
+"Gain (20-30) Life per enemy killed",
+"U",
+"Gain (12-18) Mana per enemy killed",
+"\"Come, weary travellers, and lend me your ears!\nDrink, be merry — let my song allay your fears!\nAs the final chord is struck, let the requiem begin,\nand black wings descend upon all here within.\"\n- Saquin, the Nocturn Bard"
+]
+},
+{
+"slug": "doomfletch",
+"name": "Doomfletch",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/doomfletch.webp",
+"base": "Composite Bow",
+"cls": "Bows",
+"tags": [
+"weapon",
+"twohand",
+"bow",
+"ranged",
+"two_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:22,dex:41",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"19–31",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.20",
+"Requires",
+"Level 22, 41 Dex",
+"U",
+"Adds (5-7) to (10-12) Physical Damage",
+"U",
+"+10 to Dexterity",
+"U",
+"(30-50)% increased Mana Regeneration Rate",
+"U",
+"Attacks with this Weapon Gain 100% of Physical damage as extra damage of each Element",
+"\"Toasted or frozen\nOr twitching in the light\nI'm not fussy\nAnd neither is Death.\"\n- Koralus Doomfletch"
+]
+},
+{
+"slug": "double-vision",
+"name": "Double Vision",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/Uniques/doublevision.webp",
+"base": "Dyad Crossbow",
+"cls": "Crossbows",
+"tags": [
+"weapon",
+"twohand",
+"crossbow",
+"ranged",
+"two_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:20,str:22,dex:22",
+"implicit": [
+"Rain Skills fire an additional Projectile"
+],
+"stats": [
+"Physical Damage",
+"10–39",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.55",
+"Requires",
+"Level 20, 22 Str, 22 Dex",
+"Implicit",
+"Rain Skills fire an additional Projectile",
+"U",
+"Grants Skill: Level 6 Gemini Surge",
+"U",
+"Rain Skills fire 1 additional Projectiles",
+"U",
+"Adds (14-21) to (25-37) Physical Damage",
+"U",
+"+5% to Critical Hit Chance",
+"U",
+"(15-25)% increased Reload speed",
+"U",
+"When you Reload, triggers Gemini Surge to alternately",
+"U",
+"gain (2-6) Cold Surges or (2-6) Fire Surges",
+"For those without a home in the Vastiri, the\nhot day is harsh, but the chill night is far worse."
+]
+},
+{
+"slug": "duality",
+"name": "Duality",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/Stjorvar.webp",
+"base": "Warding Quarterstaff",
+"cls": "Quarterstaves",
+"tags": [
+"weapon",
+"twohand",
+"warstaff",
+"two_hand_weapon"
+],
+"req": "level:65,int:50,dex:127",
+"implicit": [
+"+(30-50) to maximum Runic Ward"
+],
+"stats": [
+"Physical Damage",
+"47–78",
+"Critical Hit Chance",
+"10.00%",
+"Attacks per Second",
+"1.40",
+"Requires",
+"Level 65, 50 Int, 127 Dex",
+"Implicit",
+"+(30-50) to maximum Runic Ward",
+"U",
+"+48 to maximum Runic Ward",
+"U",
+"267% increased Physical Damage",
+"U",
+"+22% to Critical Damage Bonus",
+"U",
+"14% increased Attack Speed",
+"U",
+"Gain Finality for 0.5 seconds per Combo expended when using Skills",
+"U",
+"Gain 680 Guard for 0.5 seconds per Combo expended when using Skills",
+"Dannig saw Seren in his mind's eye, a public ornament of\nextravagance. Until she bore Cadigan a son and vanished.\nDecadence covering brutality, like all Kalguuran customs."
+]
+},
+{
+"slug": "dusk-vigil",
+"name": "Dusk Vigil",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/duskvigil.webp",
+"base": "Ashen Staff",
+"cls": "Staves",
+"tags": [
+"staff",
+"twohand",
+"no_cold_spell_mods",
+"no_lightning_spell_mods",
+"no_chaos_spell_mods",
+"no_physical_spell_mods",
+"fire_implicit_skill"
+],
+"req": "level:1",
+"implicit": [
+"Grants Skill: Firebolt"
+],
+"stats": [
+"Requires",
+"Level 1",
+"Implicit",
+"Grants Skill: Firebolt",
+"U",
+"Grants Skill: Level 1 Ember Fusillade",
+"U",
+"Gain (30-50)% of Damage as Extra Fire Damage",
+"U",
+"(52-59)% more Spell Damage",
+"U",
+"Gain (5-10) Life per enemy killed",
+"U",
+"25% increased Mana Regeneration Rate",
+"U",
+"Trigger Ember Fusillade Skill on casting a Spell",
+"The candlemass tradition was born in a time of darkness and fear."
+]
+},
+{
+"slug": "earthbound",
+"name": "Earthbound",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/earthbound.webp",
+"base": "Voltaic Staff",
+"cls": "Staves",
+"tags": [
+"staff",
+"twohand",
+"no_fire_spell_mods",
+"no_cold_spell_mods",
+"no_chaos_spell_mods",
+"no_physical_spell_mods",
+"lightning_implicit_skill"
+],
+"req": "level:2",
+"implicit": [
+"Grants Skill: Lightning Bolt"
+],
+"stats": [
+"Requires",
+"Level 2",
+"Implicit",
+"Grants Skill: Lightning Bolt",
+"U",
+"Grants Skill: Level 13 Lightning Bolt",
+"U",
+"Grants Skill: Level 13 Spark",
+"U",
+"(51-62)% more Spell Damage",
+"U",
+"(20-40)% increased chance to Shock",
+"U",
+"(10-20)% increased Cast Speed",
+"U",
+"(20-30)% increased Mana Regeneration Rate",
+"U",
+"Trigger Lightning Bolt Skill on Critical Hit",
+"U",
+"Trigger Spark Skill on killing a Shocked Enemy",
+"An ancient Azmeri staff, overgrown by roots..."
+]
+},
+{
+"slug": "echo-of-kalandra",
+"name": "Echo of Kalandra",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Unique/IterExsilium.webp",
+"base": "Montante",
+"cls": "Two Hand Swords",
+"tags": [
+"weapon",
+"twohand",
+"sword",
+"two_hand_weapon"
+],
+"req": "level:56,str:64,dex:46",
+"implicit": [
+"(15-20)% increased Area of Effect for Attacks"
+],
+"stats": [
+"Physical Damage",
+"67–100",
+"Critical Hit Chance",
+"6.50%",
+"Attacks per Second",
+"1.15",
+"Requires",
+"Level 56, 64 Str, 46 Dex",
+"Implicit",
+"(15-20)% increased Area of Effect for Attacks",
+"\"You see in this blade an echo of the past: a time when my brothers\nand sisters still roamed. I see in it a radiant future: the shattering\nof glass, and my return to a world I have for so long only observed.\""
+]
+},
+{
+"slug": "edge-of-confluence",
+"name": "Edge of Confluence",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Unique/edgeofconfluence.webp",
+"base": "Arced Blade",
+"cls": "Two Hand Swords",
+"tags": [
+"weapon",
+"twohand",
+"sword",
+"two_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:27,str:33,dex:24",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"30–55",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.30",
+"Requires",
+"Level 27, 33 Str, 24 Dex",
+"U",
+"(80-120)% increased Physical Damage",
+"U",
+"(10-20)% increased Attack Speed",
+"U",
+"Hits from your Sand Disks inflict 1 Wind Blades",
+"U",
+"Hits which inflict Wind Blades on Unique targets inflict +1 Wind Blades",
+"U",
+"Gain Sand-Ingrained after inflicting a total of 50 Wind Blades",
+"Orbala was a shining jewel, moulded by the sands; a woman worthy of\nher ascension to Garukhan. Thereafter, the winds shaped her;\neach gust taking with it grains of who Orbala once was."
+]
+},
+{
+"slug": "elysium",
+"name": "Elysium",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Uniques/WarpedHorizon.webp",
+"base": "Sickle Sword",
+"cls": "One Hand Swords",
+"tags": [
+"weapon",
+"onehand",
+"sword",
+"one_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:27,str:24,dex:33",
+"implicit": [
+"25% increased Melee Strike Range with this weapon"
+],
+"stats": [
+"Physical Damage",
+"17–36",
+"Critical Hit Chance",
+"7.00%",
+"Attacks per Second",
+"1.40",
+"Requires",
+"Level 27, 24 Str, 33 Dex",
+"Implicit",
+"25% increased Melee Strike Range with this weapon",
+"U",
+"Grants Skill: Parry",
+"U",
+"Grants Skill: Level 8 Siege of Sands",
+"U",
+"Adds (26-32) to (40-48) Physical Damage",
+"U",
+"+(200-300) to Accuracy Rating",
+"U",
+"(10-15)% increased Attack Speed",
+"U",
+"(20-30)% increased Area of Effect",
+"U",
+"Gain Sand-Ingrained after using a Skill from Ready Stance",
+"U",
+"Breaks (100-150) Armour on Hit",
+"\"Like sands in the wind, time distorts beneath each strike.\nYou will carve glory for the Faridun into the fabric of destiny.\"\n- Zarokh, the Temporal"
+]
+},
+{
+"slug": "enezuns-charge",
+"name": "Enezun's Charge",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/EnezunsCharge.webp",
+"base": "Volatile Wand",
+"cls": "Wands",
+"tags": [
+"wand",
+"onehand",
+"no_cold_spell_mods",
+"no_lightning_spell_mods",
+"no_chaos_spell_mods",
+"no_physical_spell_mods",
+"fire_implicit_skill"
+],
+"req": "level:16,int:31",
+"implicit": [
+"Grants Skill: Volatile Dead"
+],
+"stats": [
+"Requires",
+"Level 16, 31 Int",
+"Implicit",
+"Grants Skill: Volatile Dead",
+"U",
+"(36-45)% more Spell Damage",
+"U",
+"(30-50)% increased Critical Hit Chance for Spells",
+"U",
+"Gain (10-15) Mana per enemy killed",
+"U",
+"25% chance to not destroy Corpses when Consuming them",
+"He alone was welcome in the sacred spaces of the Titans."
+]
+},
+{
+"slug": "ervigs-cane",
+"name": "Ervig's Cane",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/ErvigsRuin.webp",
+"base": "Druidic Staff",
+"cls": "Staves",
+"tags": [
+"staff",
+"twohand",
+"no_fire_spell_mods",
+"no_cold_spell_mods",
+"no_lightning_spell_mods",
+"no_chaos_spell_mods",
+"physical_implicit_skill"
+],
+"req": "level:11,int:23",
+"implicit": [
+"Grants Skill: Crushing Earth"
+],
+"stats": [
+"Requires",
+"Level 11, 23 Int",
+"Implicit",
+"Grants Skill: Crushing Earth",
+"U",
+"Grants Skill: Level 4 Fungal Terrain",
+"U",
+"+20 Strength Requirement",
+"U",
+"(49-61)% more Spell Physical Damage",
+"U",
+"(70-100)% increased Stun Buildup",
+"U",
+"(5-10)% increased Cast Speed",
+"U",
+"(10-20)% increased Area of Effect",
+"U",
+"Cannot be Light Stunned while Channeling",
+"U",
+"Enemies you Heavy Stun are permanently Crushed",
+"U",
+"Enemies you Hinder are Dazed",
+"For three centuries, the Wayward Druid returned each\nspring to bless the lands of Ogham. None knew from\nwhence he came, or where he went, but he was loved."
+]
+},
+{
+"slug": "fairgraves-curse",
+"name": "Fairgraves' Curse",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/DealersHand.webp",
+"base": "Artillery Bow",
+"cls": "Bows",
+"tags": [
+"weapon",
+"twohand",
+"bow",
+"ranged",
+"two_hand_weapon",
+"karui_basetype"
+],
+"req": "level:45,dex:80",
+"implicit": [
+"Bow Rain Skills fire 50% increased number of Projectiles"
+],
+"stats": [
+"Physical Damage",
+"31–57",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.15",
+"Requires",
+"Level 45, 80 Dex",
+"Implicit",
+"Bow Rain Skills fire 50% increased number of Projectiles",
+"U",
+"Grants Skill: Level 11 Phantasmal Arrow",
+"U",
+"Adds (76-98) to (126-193) Fire Damage",
+"U",
+"(200-300)% increased Flammability Magnitude",
+"U",
+"(75-100)% increased Ignite Magnitude",
+"U",
+"30% reduced Life Recovery rate",
+"U",
+"-30 Physical Damage taken from Hits",
+"U",
+"Attack Hits inflict Spectral Fire for 8 seconds",
+"The power of the Allflame rends\nsouls just as easily as flesh."
+]
+},
+{
+"slug": "font-of-power",
+"name": "Font of Power",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/fontofpower.webp",
+"base": "Omen Sceptre",
+"cls": "Sceptres",
+"tags": [
+"sceptre",
+"onehand"
+],
+"req": "level:16,str:12,int:25",
+"implicit": [
+"Grants Skill: Malice"
+],
+"stats": [
+"Requires",
+"Level 16, 12 Str, 25 Int",
+"Implicit",
+"Grants Skill: Malice",
+"U",
+"(30-50)% increased Spirit",
+"U",
+"+(40-60) to maximum Mana",
+"U",
+"(20-30)% increased Mana Regeneration Rate",
+"U",
+"When a Party Member in your Presence Casts a Spell, you",
+"U",
+"Sacrifice 20% of Mana and they Leech that Mana",
+"Tale-women may not fight directly,\nfor they have a much higher purpose."
+]
+},
+{
+"slug": "frostbreath",
+"name": "Frostbreath",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/frostbreath.webp",
+"base": "Slim Mace",
+"cls": "One Hand Maces",
+"tags": [
+"weapon",
+"onehand",
+"mace",
+"one_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:10,str:21",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"12–18",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.45",
+"Requires",
+"Level 10, 21 Str",
+"U",
+"Adds (8-12) to (16-20) Physical Damage",
+"U",
+"Adds (8-12) to (16-20) Cold Damage",
+"U",
+"+5% to Critical Hit Chance",
+"U",
+"Culling Strike against Frozen Enemies",
+"U",
+"All Damage from Hits with this Weapon Contributes to Freeze Buildup",
+"A merciful murderer swept through the streets of Sarn\nRobbing breath from the weak and worthless."
+]
+},
+{
+"slug": "fury-of-the-king",
+"name": "Fury of the King",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Offhand/Talismans/Uniques/VesselOfWrath.webp",
+"base": "Ashbark Talisman",
+"cls": "Talismans",
+"tags": [
+"weapon",
+"twohand",
+"talisman",
+"two_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:72,str:94,int:67",
+"implicit": [
+"(50-80)% increased Flammability Magnitude"
+],
+"stats": [
+"Physical Damage",
+"74–153",
+"Critical Hit Chance",
+"8.00%",
+"Attacks per Second",
+"1.20",
+"Requires",
+"Level 72, 94 Str, 67 Int",
+"Implicit",
+"(50-80)% increased Flammability Magnitude",
+"U",
+"Grants Skill: Level (16-20) Molten Crash",
+"U",
+"Adds (503-589) to (647-713) Fire Damage",
+"U",
+"(15-20)% reduced Attack Speed",
+"Gruthkul was the Mother of Despair...\nbut one day, the Father will return,\nand discover the fate of his children."
+]
+},
+{
+"slug": "grasp-of-undeath",
+"name": "Grasp of Undeath",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/RodOfEnervation.webp",
+"base": "Galvanic Wand",
+"cls": "Wands",
+"tags": [
+"wand",
+"onehand",
+"no_fire_spell_mods",
+"no_cold_spell_mods",
+"no_chaos_spell_mods",
+"no_physical_spell_mods",
+"lightning_implicit_skill"
+],
+"req": "level:25,int:46",
+"implicit": [
+"Grants Skill: Galvanic Field"
+],
+"stats": [
+"Requires",
+"Level 25, 46 Int",
+"Implicit",
+"Grants Skill: Galvanic Field",
+"U",
+"Grants Skill: Mana Drain",
+"U",
+"Grants Skill: Level 7 Raise Husk",
+"U",
+"+2 to Level of all Spell Skills",
+"U",
+"15% increased Cast Speed",
+"U",
+"Minions have 50% reduced maximum Life",
+"U",
+"Spells you cast remove 100% of your maximum Life from a nearby",
+"U",
+"Minion to deal (40-60)% more Damage",
+"U",
+"Trigger Raise Husk if a Minion is killed this way",
+"\"The dead deserve no rest. What foolishness to think\nthey are better given to the sky, or burned upon the pyre.\nWhy throw away what can still serve a purpose?\"\n- Saresh, Necromancer of Weeping Black"
+]
+},
+{
+"slug": "graveturn-bell",
+"name": "Graveturn Bell",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/DeadRinger.webp",
+"base": "Torture Wand",
+"cls": "Wands",
+"tags": [
+"wand",
+"onehand"
+],
+"req": "level:49,int:87",
+"implicit": [
+"Grants Skill: Chaos Bolt"
+],
+"stats": [
+"Requires",
+"Level 49, 87 Int",
+"Implicit",
+"Grants Skill: Chaos Bolt",
+"\"A proper necropolis flows. The plots are dug just so; \nthe corpses laid with care. My bell's call stirs the soil. \nA heartbeat toll. The faithful rise once more.\"\n- Balabus Arimor"
+]
+},
+{
+"slug": "greentusk",
+"name": "Greentusk",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Uniques/greentusk.webp",
+"base": "Sanctuary Sword",
+"cls": "One Hand Swords",
+"tags": [
+"weapon",
+"onehand",
+"sword",
+"one_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:10,str:11,dex:15",
+"implicit": [
+"Parried Debuff lasts for an additional +1 second"
+],
+"stats": [
+"Physical Damage",
+"10–17",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.45",
+"Requires",
+"Level 10, 11 Str, 15 Dex",
+"Implicit",
+"Parried Debuff lasts for an additional +1 second",
+"U",
+"Grants Skill: Parry",
+"U",
+"Adds (8-12) to (14-20) Physical Damage",
+"U",
+"(10-15)% increased Attack Speed",
+"U",
+"+(10-20) to Dexterity",
+"U",
+"Engage applies Parried on Hit while in Off-hand",
+"U",
+"Hits do not remove the Parried Debuff while in your Main Hand",
+"U",
+"All Hits count as Consuming the Parried Debuff while in your Main Hand",
+"\"By the green tusks of Gorthir were the Eternal dogs repelled,\nsent scurrying back to Sarn with their tails between their legs...\nor else left to feed the soil they dared sully with their conquest.\"\n- Thane Rigwald"
+]
+},
+{
+"slug": "guiding-palm-of-the-eye",
+"name": "Guiding Palm of the Eye",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/GuidingPalmCold.webp",
+"base": "Shrine Sceptre",
+"cls": "Sceptres",
+"tags": [
+"sceptre",
+"onehand",
+"cold_implicit_skill"
+],
+"req": "level:26,str:17,int:38",
+"implicit": [
+"Grants Skill: Purity of Ice"
+],
+"stats": [
+"Requires",
+"Level 26, 17 Str, 38 Int",
+"Implicit",
+"Grants Skill: Purity of Ice",
+"U",
+"50% reduced Spirit",
+"U",
+"Allies in your Presence deal (15-23) to (28-35) added Attack Cold Damage",
+"U",
+"Gain 25% of Damage as Extra Cold Damage",
+"U",
+"50% of your Base Life Regeneration is granted to Allies in your Presence",
+"U",
+"+(20-30) to Intelligence",
+"U",
+"25% increased Light Radius",
+"U",
+"Grants effect of Guided Freezing Shrine",
+"\"With piercing eyes, you saw through the Stillness.\nUndulating as one, you gloriously covered all in white. \nBut... I can bear you no longer.\"\nThe Dreamer whispered with fogging breath, ice creeping down his hand."
+]
+},
+{
+"slug": "guiding-palm-of-the-heart",
+"name": "Guiding Palm of the Heart",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/GuidingPalmFire.webp",
+"base": "Shrine Sceptre",
+"cls": "Sceptres",
+"tags": [
+"sceptre",
+"onehand",
+"fire_implicit_skill"
+],
+"req": "level:26,str:17,int:38",
+"implicit": [
+"Grants Skill: Purity of Fire"
+],
+"stats": [
+"Requires",
+"Level 26, 17 Str, 38 Int",
+"Implicit",
+"Grants Skill: Purity of Fire",
+"U",
+"50% reduced Spirit",
+"U",
+"Gain 25% of Damage as Extra Fire Damage",
+"U",
+"Allies in your Presence deal (15-23) to (28-35) added Attack Fire Damage",
+"U",
+"50% of your Base Life Regeneration is granted to Allies in your Presence",
+"U",
+"+(20-30) to Strength",
+"U",
+"25% increased Light Radius",
+"U",
+"Grants effect of Guided Meteoric Shrine",
+"\"Power of the Red Pyre! Flaming Heart of the Hive!\nI release your burning message to rest here, forevermore.\"\nThe Dreamer declared, casting out the lingering dark embers within him."
+]
+},
+{
+"slug": "guiding-palm-of-the-mind",
+"name": "Guiding Palm of the Mind",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/GuidingPalmLightning.webp",
+"base": "Shrine Sceptre",
+"cls": "Sceptres",
+"tags": [
+"sceptre",
+"onehand",
+"lightning_implicit_skill"
+],
+"req": "level:26,str:17,int:38",
+"implicit": [
+"Grants Skill: Purity of Lightning"
+],
+"stats": [
+"Requires",
+"Level 26, 17 Str, 38 Int",
+"Implicit",
+"Grants Skill: Purity of Lightning",
+"U",
+"50% reduced Spirit",
+"U",
+"Gain 25% of Damage as Extra Lightning Damage",
+"U",
+"Allies in your Presence deal 1 to (56-70) added Attack Lightning Damage",
+"U",
+"50% of your Base Life Regeneration is granted to Allies in your Presence",
+"U",
+"+(20-30) to Dexterity",
+"U",
+"25% increased Light Radius",
+"U",
+"Grants effect of Guided Tempest Shrine",
+"\"Deep in thought, you would tremble the very air before you.\nWreathed in light, you nurtured them all. \nAnd yet... Your nature became you.\"\nThe Dreamer mused with aching heart, as remnants of forking tendrils burst forth."
+]
+},
+{
+"slug": "hand-of-weeping-black",
+"name": "Hand of Weeping Black",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/ArmOfSaresh.webp",
+"base": "Rattling Sceptre",
+"cls": "Sceptres",
+"tags": [
+"sceptre",
+"onehand",
+"physical_implicit_skill"
+],
+"req": "level:1",
+"implicit": [
+"Grants Skill: Skeletal Warrior"
+],
+"stats": [
+"Requires",
+"Level 1",
+"Implicit",
+"Grants Skill: Skeletal Warrior",
+"U",
+"Has No Spirit",
+"U",
+"Allies in your Presence deal (6-10) to (12-17) added Attack Physical Damage",
+"U",
+"Raise Zombie does not Consume a Corpse or Power Charge",
+"U",
+"Take Physical Damage equal to 20% of your maximum Life plus maximum Energy Shield when you Raise a Zombie",
+"U",
+"Raised Zombies are always empowered",
+"U",
+"Raised Zombies have infinite Duration",
+"\"I have defied death, bent it to my command.\nYou think me cursed? No. It is you who are plagued\nby a pathetic impermanence that will one day betray you.\"\n- Saresh"
+]
+},
+{
+"slug": "hiltless",
+"name": "Hiltless",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Unique/hiltless.webp",
+"base": "Arced Blade",
+"cls": "Two Hand Swords",
+"tags": [
+"weapon",
+"twohand",
+"sword",
+"two_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:27,str:33,dex:24",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"30–55",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.30",
+"Requires",
+"Level 27, 33 Str, 24 Dex",
+"U",
+"(90-130)% increased Physical Damage",
+"U",
+"(8-12)% increased Attack Speed",
+"U",
+"You are Blood-Soaked",
+"U",
+"Attacks that consume Blood-Soaked deal 3 to 6 Added Physical",
+"U",
+"Damage per 10 Blood Loss on you",
+"U",
+"Take Physical Damage equal to 8% of your maximum Life when you use an Attack",
+"U",
+"Physical damage taken this way causes Blood Loss",
+"Death marched on Highgate. The Black Sekhema watched,\ntearing blade from hilt. Blood oozed between white\nknuckles. She'd pay any price to stay time's hand."
+]
+},
+{
+"slug": "hoghunt",
+"name": "Hoghunt",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/hoghunt.webp",
+"base": "Felled Greatclub",
+"cls": "Two Hand Maces",
+"tags": [
+"weapon",
+"twohand",
+"mace",
+"two_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:1",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"11–15",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.20",
+"Requires",
+"Level 1",
+"U",
+"Adds (16-20) to (23-27) Physical Damage",
+"U",
+"+15% to Critical Hit Chance",
+"U",
+"10% reduced Attack Speed",
+"U",
+"+10 to Strength",
+"U",
+"Maim on Critical Hit",
+"There was a very clear and delicious\nreason why the Ezomytes chose to\nstop their flight and settle in Phaaryl."
+]
+},
+{
+"slug": "hrimnors-hymn",
+"name": "Hrimnor's Hymn",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/HrimnorsHymn.webp",
+"base": "Oak Greathammer",
+"cls": "Two Hand Maces",
+"tags": [
+"weapon",
+"twohand",
+"mace",
+"two_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:4,str:11",
+"implicit": [
+"Causes (20-40)% increased Stun Buildup"
+],
+"stats": [
+"Physical Damage",
+"14–25",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.05",
+"Requires",
+"Level 4, 11 Str",
+"Implicit",
+"Causes (20-40)% increased Stun Buildup",
+"U",
+"(80-120)% increased Physical Damage",
+"U",
+"+(10-15) to Strength",
+"U",
+"Gain (10-20) Life per enemy killed",
+"U",
+"Slam Skills you use yourself cause an additional Aftershock",
+"\"The crack of bone, the spray of blood.\nIs there sweeter music?\"\n- Hrimnor of the Ezomytes."
+]
+},
+{
+"slug": "hyssegs-claw",
+"name": "Hysseg's Claw",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Offhand/Talismans/Uniques/HandOfTheClan.webp",
+"base": "Familial Talisman",
+"cls": "Talismans",
+"tags": [
+"weapon",
+"twohand",
+"talisman",
+"two_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:16,str:21,int:16",
+"implicit": [
+"Minions deal (30-50)% increased Damage"
+],
+"stats": [
+"Physical Damage",
+"22–37",
+"Critical Hit Chance",
+"8.00%",
+"Attacks per Second",
+"1.20",
+"Requires",
+"Level 16, 21 Str, 16 Int",
+"Implicit",
+"Minions deal (30-50)% increased Damage",
+"U",
+"Grants Skill: Level (5-20) Cackling Companions",
+"U",
+"(70-100)% increased Physical Damage",
+"U",
+"5% increased Movement Speed",
+"U",
+"+(8-15) to Strength",
+"U",
+"+(8-15) to Intelligence",
+"In a time of great need, surrounded by Abyssals,\nthe Wayward Druid came to the Sun Clan's aid.\nIt is a debt they have never forgotten."
+]
+},
+{
+"slug": "ironbound",
+"name": "Ironbound",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/ironbound.webp",
+"base": "Warden Bow",
+"cls": "Bows",
+"tags": [
+"weapon",
+"twohand",
+"bow",
+"ranged",
+"two_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:11,dex:23",
+"implicit": [
+"Projectile Attacks have (25-35)% chance to Chain"
+],
+"stats": [
+"Physical Damage",
+"12–20",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.15",
+"Requires",
+"Level 11, 23 Dex",
+"Implicit",
+"Projectile Attacks have (25-35)% chance to Chain",
+"U",
+"(20-30)% chance to Chain an additional time",
+"U",
+"+119 to Armour",
+"U",
+"9% increased Attack Speed",
+"U",
+"+12% to Block chance",
+"U",
+"5% increased Block chance per 100 total Item Armour on Equipped Armour Items",
+"U",
+"1 to 4 Added Physical Damage per 1% Block Chance",
+"U",
+"Arrows Return if they have Pierced a target which had Fully Broken Armour",
+"Each crest was a Thane's word, bolted to Ivor's bow.\nThey would join the Count's side, or die by his hands."
+]
+},
+{
+"slug": "lifesprig",
+"name": "Lifesprig",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/lifesprig.webp",
+"base": "Attuned Wand",
+"cls": "Wands",
+"tags": [
+"wand",
+"onehand"
+],
+"req": "level:2",
+"implicit": [
+"Grants Skill: Mana Drain"
+],
+"stats": [
+"Requires",
+"Level 2",
+"Implicit",
+"Grants Skill: Mana Drain",
+"U",
+"+(10-20) to maximum Mana",
+"U",
+"+(1-3) to Level of all Spell Skills",
+"U",
+"(5-10)% increased Cast Speed",
+"U",
+"Regenerate (5-10) Life per second if you have cast a Spell Recently",
+"U",
+"After spending 200 mana your next Plant skill will be Overgrown",
+"From the smallest seeds\nTo the tallest redwoods,\nLife endures in Wraeclast."
+]
+},
+{
+"slug": "liminal-coil",
+"name": "Liminal Coil",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/CoilOfUndoing.webp",
+"base": "Twisted Wand",
+"cls": "Wands",
+"tags": [
+"wand",
+"onehand"
+],
+"req": "level:65,int:114",
+"implicit": [
+"Grants Skill: Coiling Bolts"
+],
+"stats": [
+"Requires",
+"Level 65, 114 Int",
+"Implicit",
+"Grants Skill: Coiling Bolts",
+"U",
+"Grants Skill: Level 17 Coiling Bolts",
+"U",
+"71% increased Spell Damage",
+"U",
+"11% increased Cast Speed",
+"U",
+"Magnitudes of Curses you inflict are zero",
+"U",
+"Curses you inflict ignore Curse limit",
+"U",
+"Spell Hits Gain 27% of Damage as Extra Chaos Damage per Curse on target",
+"U",
+"Spell Hits Gain 27% of Damage as Extra Physical Damage per Curse on target",
+"In that moment, Viridi's bones became \nbranches, weaving over the Darkness. \nShe coiled around the nothing, \ntrapping it within her everything."
+]
+},
+{
+"slug": "lioneyes-glare",
+"name": "Lioneye's Glare",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/LioneyesGlare.webp",
+"base": "Heavy Bow",
+"cls": "Bows",
+"tags": [
+"weapon",
+"twohand",
+"bow",
+"ranged",
+"two_hand_weapon"
+],
+"req": "level:61,dex:108",
+"implicit": [
+"Mark Skills have +1 to Limit"
+],
+"stats": [
+"Physical Damage",
+"45–75",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.15",
+"Requires",
+"Level 61, 108 Dex",
+"Implicit",
+"Mark Skills have +1 to Limit",
+"U",
+"(150-240)% increased Physical Damage",
+"U",
+"+(300-500) to Accuracy Rating",
+"U",
+"10% increased Attack Speed",
+"U",
+"+(20-30) to Dexterity",
+"U",
+"+2 metres to Dodge Roll distance if you haven't Dodge Rolled Recently",
+"U",
+"-1 metre to Dodge Roll distance if you've Dodge Rolled Recently",
+"U",
+"Repeatable Attacks with this Bow Repeat +2 times if no enemies are in your Presence",
+"\"Kinslayer, you dishonour your own traditions to turn the tide of battle! \nLet us see which is stronger... Karui savagery or the might of the Empire!\"\n- General Marceus Lioneye"
+]
+},
+{
+"slug": "makoto",
+"name": "Makoto",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Unique/makoto.webp",
+"base": "Cursed Blade",
+"cls": "Two Hand Swords",
+"tags": [
+"weapon",
+"twohand",
+"sword",
+"two_hand_weapon"
+],
+"req": "level:65,str:79,dex:57",
+"implicit": [
+"(10-20)% increased Parried Debuff Magnitude"
+],
+"stats": [
+"Physical Damage",
+"62–104",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.25",
+"Requires",
+"Level 65, 79 Str, 57 Dex",
+"Implicit",
+"(10-20)% increased Parried Debuff Magnitude",
+"U",
+"Grants Skill: Level 15 Perfect Draw",
+"U",
+"(300-350)% increased Physical Damage",
+"U",
+"(13-23)% increased Attack Speed",
+"U",
+"Take 100 Chaos Damage per second per Entropic Wasting while not on Low Life",
+"U",
+"Gain 1 Entropic Wasting every 1 seconds if you haven't Perfectly Timed a Skill Recently",
+"U",
+"Lose all Entropic Wasting when you Perfectly Time a Skill",
+"U",
+"Sword Skills Convert 73% of Physical Damage to Chaos Damage",
+"A deal was struck. From its unearthly domain, the entity wrapped\ntheir bargain around her blade. But death did not take Aukuna\nthat day. Her blade is restored, its promise yet unfulfilled."
+]
+},
+{
+"slug": "marohi-erqi",
+"name": "Marohi Erqi",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/marohierqi.webp",
+"base": "Totemic Greatclub",
+"cls": "Two Hand Maces",
+"tags": [
+"weapon",
+"twohand",
+"mace",
+"two_hand_weapon",
+"karui_basetype"
+],
+"req": "level:50,str:89",
+"implicit": [
+"Warcries Empower an additional Attack"
+],
+"stats": [
+"Physical Damage",
+"71–96",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.10",
+"Requires",
+"Level 50, 89 Str",
+"Implicit",
+"Warcries Empower an additional Attack",
+"U",
+"Warcries Empower 1 additional Attacks",
+"U",
+"+150 Strength Requirement",
+"U",
+"(600-700)% increased Physical Damage",
+"U",
+"(-300--200) to Accuracy Rating",
+"U",
+"Causes (40-60)% increased Stun Buildup",
+"U",
+"35% reduced Attack Speed",
+"U",
+"Heavy Stuns targets with Opening Blows",
+"\"Drunken Erqi boasted to Tukohama; the God of War\nchallenged him to a clash of strength. Woe to the\nDivine - he should have made it a test of skill!\""
+]
+},
+{
+"slug": "matsya",
+"name": "Matsya",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/matsya.webp",
+"base": "Crescent Quarterstaff",
+"cls": "Quarterstaves",
+"tags": [
+"weapon",
+"twohand",
+"warstaff",
+"two_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:20,int:14,dex:30",
+"implicit": [
+"Freeze you inflict can be Consumed +1 times before being removed"
+],
+"stats": [
+"Physical Damage",
+"18–38",
+"Critical Hit Chance",
+"10.00%",
+"Attacks per Second",
+"1.40",
+"Requires",
+"Level 20, 14 Int, 30 Dex",
+"Implicit",
+"Freeze you inflict can be Consumed +1 times before being removed",
+"U",
+"Adds (6-9) to (10-15) Cold Damage",
+"U",
+"Adds 1 to (19-29) Lightning Damage",
+"U",
+"+(3-5)% to Critical Hit Chance",
+"U",
+"(15-20)% increased Attack Speed",
+"U",
+"(25-40)% increased Mana Regeneration Rate",
+"U",
+"Skills reserve 50% less Spirit",
+"In our tales, and in our hearts, the rivers still flow."
+]
+},
+{
+"slug": "mist-whisper",
+"name": "Mist Whisper",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/Uniques/mistwhisper.webp",
+"base": "Makeshift Crossbow",
+"cls": "Crossbows",
+"tags": [
+"weapon",
+"twohand",
+"crossbow",
+"ranged",
+"two_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:1",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"6–11",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.60",
+"Requires",
+"Level 1",
+"U",
+"Adds (8-10) to (13-15) Cold Damage",
+"U",
+"Gain 5 Mana per enemy killed",
+"U",
+"(30-50)% increased Freeze Buildup",
+"U",
+"30% increased Chill Duration on Enemies",
+"U",
+"Attacks Chain 2 additional times",
+"Sibilant promises surrounded them in the night.\nAll the travellers had to give him was their devotion..."
+]
+},
+{
+"slug": "mjolner",
+"name": "Mjölner",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/Mjolner.webp",
+"base": "Torment Club",
+"cls": "One Hand Maces",
+"tags": [
+"weapon",
+"onehand",
+"mace",
+"one_hand_weapon",
+"thebeast_basetype"
+],
+"req": "level:61,str:108",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"41–69",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.45",
+"Requires",
+"Level 61, 108 Str",
+"U",
+"Grants Skill: Level 14 Thundergod's Wrath",
+"U",
+"+200 Intelligence Requirement",
+"U",
+"+100 Strength Requirement",
+"U",
+"(250-350)% increased Physical Damage",
+"U",
+"(10-20)% increased Attack Speed",
+"U",
+"+(2-4) to Level of all Lightning Skills",
+"Look the storm in the eye and you will have its respect."
+]
+},
+{
+"slug": "nazirs-judgement",
+"name": "Nazir's Judgement",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/NazirsJudgement.webp",
+"base": "Steelpoint Quarterstaff",
+"cls": "Quarterstaves",
+"tags": [
+"weapon",
+"twohand",
+"warstaff",
+"two_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:28,int:18,dex:41",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"27–49",
+"Critical Hit Chance",
+"10.00%",
+"Attacks per Second",
+"1.35",
+"Requires",
+"Level 28, 18 Int, 41 Dex",
+"U",
+"Adds (30-36) to (75-81) Physical Damage",
+"U",
+"+(50-100) to Accuracy Rating",
+"U",
+"(10-20)% increased Stun Duration",
+"U",
+"Dazes on Hit",
+"U",
+"(35-50)% increased Melee Damage against Heavy Stunned enemies",
+"The first witch hunter knew one critical tactic:\nnever let your enemy have a clear moment."
+]
+},
+{
+"slug": "nebuloch",
+"name": "Nebuloch",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/nebuloch.webp",
+"base": "Execratus Hammer",
+"cls": "One Hand Maces",
+"tags": [
+"weapon",
+"onehand",
+"mace",
+"one_hand_weapon",
+"oriath_basetype"
+],
+"req": "level:57,str:101",
+"implicit": [
+"Gain 1 Reckoning when Hit by an Enemy"
+],
+"stats": [
+"Physical Damage",
+"41–62",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.45",
+"Requires",
+"Level 57, 101 Str",
+"Implicit",
+"Gain 1 Reckoning when Hit by an Enemy",
+"U",
+"Adds (39-48) to (69-79) Physical Damage",
+"U",
+"+(20-30)% to Critical Damage Bonus",
+"U",
+"Adds (25-36) to (44-55) Chaos damage",
+"U",
+"(40-75)% increased Critical Hit Chance",
+"U",
+"Damaging Attacks which do not already consume Endurance Charges consume an Endurance Charges if able to Gain 150% of damage as Chaos damage",
+"U",
+"Take 100 Chaos damage per second per Endurance Charge",
+"They hoped that, trapped in its prison,\nthe creature would age and perish.\nBut time would not touch the fiend."
+]
+},
+{
+"slug": "olrovasara",
+"name": "Olrovasara",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/olrovasara.webp",
+"base": "Torment Club",
+"cls": "One Hand Maces",
+"tags": [
+"weapon",
+"onehand",
+"mace",
+"one_hand_weapon",
+"thebeast_basetype"
+],
+"req": "level:61,str:108",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"41–69",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.45",
+"Requires",
+"Level 61, 108 Str",
+"U",
+"Adds 1 to (60-80) Lightning Damage",
+"U",
+"+(300-400) to Accuracy Rating",
+"U",
+"(5-30)% increased Attack Speed",
+"U",
+"On Hitting an enemy, gains maximum added Lightning damage equal to",
+"U",
+"the enemy's Power for 20 seconds, up to a total of 500",
+"\"True heroes grow stronger in the face of adversity.\"\n- Fourth Tenet of the Knights of the Sun"
+]
+},
+{
+"slug": "oros-sacrifice",
+"name": "Oro's Sacrifice",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Unique/OrosSacrifice.webp",
+"base": "Twilight Longsword",
+"cls": "Two Hand Swords",
+"tags": [
+"weapon",
+"twohand",
+"sword",
+"two_hand_weapon",
+"oriath_basetype"
+],
+"req": "level:54,str:62,dex:44",
+"implicit": [
+"Bejewelled"
+],
+"stats": [
+"Physical Damage",
+"48–101",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.25",
+"Requires",
+"Level 54, 62 Str, 44 Dex",
+"Implicit",
+"Bejewelled",
+"U",
+"Grants Skill: Level 13 Infernal Step",
+"U",
+"No Physical Damage",
+"U",
+"Adds (234-268) to (332-410) Fire Damage",
+"U",
+"(14-22)% increased Attack Speed",
+"U",
+"Hits with this Weapon always Ignite targets that are on Full Life",
+"U",
+"Gain 12% of Damage as Extra Fire Damage per Sacrificial Flame",
+"U",
+"Gain 1 Frenzy Charge every 1 second while at maximum Sacrificial Flame",
+"Oro stepped forward. The field ahead shifted into a roiling caldera.\nHe took another step. Now, a dozen men lay charred at his feet. \nHe smiled. The stolen flame searing his palms would serve him well."
+]
+},
+{
+"slug": "palm-of-the-dreamer",
+"name": "Palm of the Dreamer",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/OpenPalmOfTheDreamer.webp",
+"base": "Shrine Sceptre",
+"cls": "Sceptres",
+"tags": [
+"sceptre",
+"onehand"
+],
+"req": "level:26,str:17,int:38",
+"implicit": [
+"Grants Skill: Impurity"
+],
+"stats": [
+"Requires",
+"Level 26, 17 Str, 38 Int",
+"Implicit",
+"Grants Skill: Impurity",
+"U",
+"100% reduced Spirit",
+"U",
+"Allies in your Presence deal (13-17) to (25-37) added Attack Chaos Damage",
+"U",
+"Gain 27% of Damage as Extra Chaos Damage",
+"U",
+"+(7-13) to all Attributes",
+"U",
+"23% reduced Light Radius",
+"U",
+"(-13-13)% reduced Skill Effect Duration",
+"U",
+"Grants effect of Dreaming Gloom Shrine",
+"\"We sometimes fail. We sometimes succeed. Who determines one from the other?\nI now know we can never be made One, if we are bore of differing desires.\nAnd yet, I have hope for a new truth. And I will see it... made real.\"\n- The Benevolent Dreamer"
+]
+},
+{
+"slug": "penance",
+"name": "Penance",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/Uniques/VampiricCrossbow.webp",
+"base": "Conscripted Instrument",
+"cls": "Crossbows",
+"tags": [
+"weapon",
+"twohand",
+"crossbow",
+"ranged",
+"two_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:65,str:89,dex:89",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"28–96",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.65",
+"Requires",
+"Level 65, 89 Str, 89 Dex",
+"U",
+"Grants Skill: Graven Stakes",
+"U",
+"(250-300)% increased Physical Damage",
+"U",
+"(30-50)% increased Projectile Speed",
+"U",
+"(20-30)% reduced Attack Speed",
+"U",
+"You can apply +(10-15) Maximum Impales on targets",
+"U",
+"Inactive Ammunition Skills Overload a bolt every second",
+"U",
+"Enemies killed with this Weapon explode, dealing 1% of their maximum Life as Physical Damage per Impale on them to targets within 2 metres",
+"\"In the name of Avella, Martyr of Dawn, I wield your sin against you!\nMine own soul be damned! I will do whatever it takes to find her.\"\n- Emile of the Dawn Crusade"
+]
+},
+{
+"slug": "periphery",
+"name": "Periphery",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/Fluttermoth.webp",
+"base": "Heartwood Shortbow",
+"cls": "Bows",
+"tags": [
+"weapon",
+"twohand",
+"bow",
+"ranged",
+"two_hand_weapon"
+],
+"req": "level:67,dex:134",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"41–76",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.25",
+"Requires",
+"Level 67, 134 Dex",
+"U",
+"Grants Skill: Level 17 Azmerian Swarms",
+"U",
+"Adds (49-90) Fire Damage",
+"U",
+"Adds (38-70) Cold Damage",
+"U",
+"Adds (1-135) Lightning Damage",
+"U",
+"12% increased Attack Speed",
+"U",
+"Elemental Damage from Hits Contributes to Flammability, Ignite, and Chill Magnitudes, Freeze Buildup, and Shock Chance",
+"As the Maji approached the edge of Nothingness, she strung \nfragments of the Wildwood's carcass together. When she \nnocked her arrow, she pulled upon the elements of life itself."
+]
+},
+{
+"slug": "pillar-of-the-caged-god",
+"name": "Pillar of the Caged God",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/pillarofthecagedgod.webp",
+"base": "Long Quarterstaff",
+"cls": "Quarterstaves",
+"tags": [
+"weapon",
+"twohand",
+"warstaff",
+"two_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:4,dex:9",
+"implicit": [
+"16% increased Melee Strike Range with this weapon"
+],
+"stats": [
+"Physical Damage",
+"8–17",
+"Critical Hit Chance",
+"10.00%",
+"Attacks per Second",
+"1.35",
+"Requires",
+"Level 4, 9 Dex",
+"Implicit",
+"16% increased Melee Strike Range with this weapon",
+"U",
+"1% increased Area of Effect for Attacks per 10 Intelligence",
+"U",
+"1% increased Attack Speed per 10 Dexterity",
+"U",
+"10% increased Weapon Damage per 10 Strength",
+"Forged to rule the waves and tide\nDestined to serve the monkey's paw\nStrong as a tower of iron\nDeft as the needle doubt"
+]
+},
+{
+"slug": "quecholli",
+"name": "Quecholli",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/quecholli.webp",
+"base": "Crumbling Maul",
+"cls": "Two Hand Maces",
+"tags": [
+"weapon",
+"twohand",
+"mace",
+"two_hand_weapon",
+"vaal_basetype"
+],
+"req": "level:38,str:68",
+"implicit": [
+"Causes Enemies to Explode on Critical kill, for 10% of their Life as Physical Damage"
+],
+"stats": [
+"Physical Damage",
+"56–69",
+"Critical Hit Chance",
+"8.00%",
+"Attacks per Second",
+"1.10",
+"Requires",
+"Level 38, 68 Str",
+"Implicit",
+"Causes Enemies to Explode on Critical kill, for 10% of their Life as Physical Damage",
+"U",
+"(100-150)% increased Physical Damage",
+"U",
+"+(10-15) to all Attributes",
+"U",
+"Gain 30 Life per enemy killed",
+"U",
+"Hits with this Weapon have no Critical Damage Bonus",
+"U",
+"This Weapon's Critical Hit Chance is 100%",
+"\"The finest prosperity grows from the direst\ncarnage. Such is the nature of progress.\"\n- Doryani of the Vaal"
+]
+},
+{
+"slug": "quill-rain",
+"name": "Quill Rain",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/quillrain.webp",
+"base": "Shortbow",
+"cls": "Bows",
+"tags": [
+"weapon",
+"twohand",
+"bow",
+"ranged",
+"two_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:5,dex:12",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"7–14",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.25",
+"Requires",
+"Level 5, 12 Dex",
+"U",
+"100% increased Attack Speed",
+"U",
+"+(10-20) to Dexterity",
+"U",
+"(50-100)% increased Arrow Speed",
+"U",
+"40% less Attack Damage",
+"\"The rain of a thousand quills that whittle\npresent into past, life into death.\"\n- Rigwald of the Ezomytes"
+]
+},
+{
+"slug": "rampart-raptor",
+"name": "Rampart Raptor",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/Uniques/rampartraptor.webp",
+"base": "Tense Crossbow",
+"cls": "Crossbows",
+"tags": [
+"weapon",
+"twohand",
+"crossbow",
+"ranged",
+"two_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:5,str:9,dex:9",
+"implicit": [
+"(20-30)% increased Bolt Speed"
+],
+"stats": [
+"Physical Damage",
+"9–16",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.60",
+"Requires",
+"Level 5, 9 Str, 9 Dex",
+"Implicit",
+"(20-30)% increased Bolt Speed",
+"U",
+"(40-60)% increased Physical Damage",
+"U",
+"(30-40)% increased Attack Speed",
+"U",
+"30% reduced Reload speed",
+"U",
+"Bolts fired by Crossbow Attacks have 100% chance to not",
+"U",
+"expend Ammunition if you've Reloaded Recently",
+"\"His approach to the gate was met with sounding trumpets\nand an unfurling of banners. He never saw it coming.\"\n- anonymous Brotherhood of Silence report"
+]
+},
+{
+"slug": "redbeak",
+"name": "Redbeak",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Uniques/redbeak.webp",
+"base": "Shortsword",
+"cls": "One Hand Swords",
+"tags": [
+"weapon",
+"onehand",
+"sword",
+"one_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:1",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"6–9",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.55",
+"Requires",
+"Level 1",
+"U",
+"Grants Skill: Parry",
+"U",
+"Adds (13-16) to (21-24) Physical Damage",
+"U",
+"+5% to Critical Hit Chance",
+"U",
+"10% increased Attack Speed",
+"U",
+"You count as on Low Life if you reached Low Life in the past 20 seconds",
+"U",
+"100% increased Damage while on Low Life",
+"\"Hear me, great Saqawal! Your skies blacken with the smoke\nof conquest. Lend us the strength to cast off our oppressors,\nso that we warriors of Ezomyr might fly free once more!\"\n- Count Lachlann"
+]
+},
+{
+"slug": "redemption",
+"name": "Redemption",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/Uniques/TheRedemption.webp",
+"base": "Trarthan Cannon",
+"cls": "Crossbows",
+"tags": [
+"weapon",
+"twohand",
+"crossbow",
+"ranged",
+"two_hand_weapon",
+"cannon"
+],
+"req": "level:65,str:104,dex:52",
+"implicit": [
+"Cannot load or fire Ammunition",
+"(25-35)% increased Cooldown Recovery Rate for Grenade Skills"
+],
+"stats": [
+"Physical Damage",
+"53–123",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.40",
+"Requires",
+"Level 65, 104 Str, 52 Dex",
+"Implicit",
+"Cannot load or fire Ammunition",
+"Implicit",
+"(25-35)% increased Cooldown Recovery Rate for Grenade Skills",
+"U",
+"382% increased Physical Damage",
+"U",
+"Hits with this Weapon have no Critical Damage Bonus",
+"U",
+"22% reduced Cooldown Recovery Rate",
+"U",
+"Gain 1 Explosive Rhythm every 2 times you use a Grenade Skill",
+"U",
+"Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 seconds",
+"\"The time has passed for diplomacy!\nIf they will not respect House Azadi, \nthen let them die gloriously... and loudly.\nWe are the masters of the Death Trades!\"\n- Ratha Azadi"
+]
+},
+{
+"slug": "requiem",
+"name": "Requiem",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Uniques/WarpedHorizon.webp",
+"base": "Dark Blade",
+"cls": "One Hand Swords",
+"tags": [
+"weapon",
+"onehand",
+"sword",
+"one_hand_weapon",
+"thebeast_basetype"
+],
+"req": "level:63,str:51,dex:72",
+"implicit": [
+"Grants (2-3) Rage on Hit",
+"Gains 1 to 2 Added Chaos damage per Rage"
+],
+"stats": [
+"Physical Damage",
+"33–69",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.45",
+"Requires",
+"Level 63, 51 Str, 72 Dex",
+"Implicit",
+"Grants (2-3) Rage on Hit",
+"Implicit",
+"Gains 1 to 2 Added Chaos damage per Rage",
+"\"There is no true death for one such as myself.\nTime ebbs and flows in the direction of my choosing.\nI will sever all that will be from all that has been.\"\n- Zarokh, the Temporal"
+]
+},
+{
+"slug": "riptide",
+"name": "Riptide",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/Depthcharge.webp",
+"base": "Seaglass Spear",
+"cls": "Spears",
+"tags": [
+"weapon",
+"onehand",
+"spear",
+"one_hand_weapon",
+"karui_basetype"
+],
+"req": "level:51,str:29,int:50,dex:71",
+"implicit": [
+"Strikes are Ancestrally Boosted, no more than once every 6 seconds"
+],
+"stats": [
+"Physical Damage",
+"26–49",
+"Critical Hit Chance",
+"7.50%",
+"Attacks per Second",
+"1.55",
+"Requires",
+"Level 51, 29 Str, 50 Int, 71 Dex",
+"Implicit",
+"Strikes are Ancestrally Boosted, no more than once every 6 seconds",
+"U",
+"Grants Skill: Spear Throw",
+"U",
+"Grants Skill: Level 15 Tasalio's Charge",
+"U",
+"Adds (118-138) to (212-242) Cold Damage",
+"U",
+"Gain (15-25)% of Damage as Extra Cold Damage against Frozen targets",
+"U",
+"+(5-7)% to Critical Hit Chance",
+"U",
+"+(20-30) to Dexterity",
+"U",
+"(200-300)% increased Freeze Buildup inflicted on Parried targets",
+"Pierce the surface. Charge into the depths.\nLet the waters crest and break over you.\nEmerge anew, one with the unstoppable Flow."
+]
+},
+{
+"slug": "runeseekers-call",
+"name": "Runeseeker's Call",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/RunicDiviner.webp",
+"base": "Runic Fork",
+"cls": "Wands",
+"tags": [
+"wand",
+"onehand"
+],
+"req": "level:65,int:114",
+"implicit": [
+""
+],
+"stats": [
+"Requires",
+"Level 65, 114 Int",
+"U",
+"Grants Skill: Level 15 The Stars Answer",
+"U",
+"(30-50)% chance for Spell Skills to fire 2 additional Projectiles",
+"U",
+"(30-50)% increased Mana Regeneration Rate",
+"U",
+"+300 to maximum Runic Ward",
+"U",
+"Only Runes can be Socketed in this item",
+"U",
+"200% increased effect of Socketed Runes"
+]
+},
+{
+"slug": "sable-edge",
+"name": "Sable Edge",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Unique/ReachOfNight.webp",
+"base": "Covetous Blade",
+"cls": "Two Hand Swords",
+"tags": [
+"weapon",
+"twohand",
+"sword",
+"two_hand_weapon"
+],
+"req": "level:65,str:84,dex:59",
+"implicit": [
+"Leeches (15-20)% of Physical Damage as Life"
+],
+"stats": [
+"Physical Damage",
+"62–104",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.25",
+"Requires",
+"Level 65, 84 Str, 59 Dex",
+"Implicit",
+"Leeches (15-20)% of Physical Damage as Life",
+"U",
+"Grants Skill: Level 15 Feasting Blade",
+"U",
+"(250-350)% increased Physical Damage",
+"U",
+"+(2-3) to Level of all Melee Skills",
+"U",
+"+(20-30) to Strength and Dexterity",
+"U",
+"Bleeding you inflict deals damage 100% faster",
+"U",
+"25% increased Attack Speed while Leeching",
+"U",
+"Life Leech effects are not removed when Unreserved Life is Filled",
+"\"The slightest caress ruptures the skin, so sharp is its bite.\nSuch wounds should elicit sanguine fountains... but the blade is greedy.\"\n- Rencliffe, Pale Sovereign"
+]
+},
+{
+"slug": "sacred-flame",
+"name": "Sacred Flame",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/sacredflame.webp",
+"base": "Shrine Sceptre",
+"cls": "Sceptres",
+"tags": [
+"sceptre",
+"onehand",
+"fire_implicit_skill"
+],
+"req": "level:26,str:17,int:38",
+"implicit": [
+"Grants Skill: Purity of Fire"
+],
+"stats": [
+"Requires",
+"Level 26, 17 Str, 38 Int",
+"Implicit",
+"Grants Skill: Purity of Fire",
+"U",
+"50% reduced Spirit",
+"U",
+"Gain (40-60)% of Damage as Extra Fire Damage",
+"U",
+"Allies in your Presence Regenerate (2-3)% of their Maximum Life per second",
+"U",
+"Allies in your Presence Gain (20-30)% of Damage as Extra Fire Damage",
+"U",
+"Enemies in your Presence Resist Elemental Damage based on their Lowest Resistance",
+"Fire destroys, but fire also purifies.\nLife always springs anew."
+]
+},
+{
+"slug": "sadists-mercy",
+"name": "Sadist's Mercy",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/Murkmaw.webp",
+"base": "Flanged Mace",
+"cls": "One Hand Maces",
+"tags": [
+"weapon",
+"onehand",
+"mace",
+"one_hand_weapon"
+],
+"req": "level:67,str:134",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"48–72",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.45",
+"Requires",
+"Level 67, 134 Str",
+"U",
+"(240-300)% increased Physical Damage",
+"U",
+"+(5-8)% to Critical Hit Chance",
+"U",
+"(14-22)% increased Attack Speed",
+"U",
+"Hits with this Weapon inflict (2-5) Gruelling Madness",
+"U",
+"Enemies in your Presence have additional Power equal to their Gruelling Madness",
+"\"You mortals are insidious. You repress your\nevil, or deny it exists. Liars! When I open\nyour heads, that violence floods out.\"\n- The Raven Trickster"
+]
+},
+{
+"slug": "saithas-spear",
+"name": "Saitha's Spear",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/SaithasSpear.webp",
+"base": "Barbed Spear",
+"cls": "Spears",
+"tags": [
+"weapon",
+"onehand",
+"spear",
+"one_hand_weapon",
+"vaal_basetype"
+],
+"req": "level:33,str:20,dex:47",
+"implicit": [
+"Bleeding you inflict deals damage (10-20)% faster"
+],
+"stats": [
+"Physical Damage",
+"20–38",
+"Critical Hit Chance",
+"6.00%",
+"Attacks per Second",
+"1.50",
+"Requires",
+"Level 33, 20 Str, 47 Dex",
+"Implicit",
+"Bleeding you inflict deals damage (10-20)% faster",
+"U",
+"Grants Skill: Spear Throw",
+"U",
+"Adds (14-26) to (27-32) Physical Damage",
+"U",
+"Adds (33-41) to (47-53) Fire Damage",
+"U",
+"(15-25)% chance to inflict Bleeding on Hit",
+"U",
+"Aggravating any Bleeding with this Weapon also Aggravates all Ignites on the target",
+"U",
+"(25-40)% chance to Aggravate Bleeding on Hit",
+"Born in a star of man's own make,\nfused to her hand by her last mistake."
+]
+},
+{
+"slug": "sanguine-diviner",
+"name": "Sanguine Diviner",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/sanguinediviner.webp",
+"base": "Bone Wand",
+"cls": "Wands",
+"tags": [
+"wand",
+"onehand",
+"no_fire_spell_mods",
+"no_cold_spell_mods",
+"no_lightning_spell_mods",
+"no_chaos_spell_mods",
+"physical_implicit_skill"
+],
+"req": "level:2",
+"implicit": [
+"Grants Skill: Bone Blast"
+],
+"stats": [
+"Requires",
+"Level 2",
+"Implicit",
+"Grants Skill: Bone Blast",
+"U",
+"(35-45)% more Spell Damage",
+"U",
+"Gain (10-15) Life per enemy killed",
+"U",
+"25% chance to inflict Bleeding",
+"U",
+"25% of Spell Mana Cost Converted to Life Cost",
+"One way or another, it will find what it seeks."
+]
+},
+{
+"slug": "screamcatcher",
+"name": "Screamcatcher",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/screamcatcher.webp",
+"base": "Roaring Staff",
+"cls": "Staves",
+"tags": [
+"staff",
+"twohand"
+],
+"req": "level:49,int:87",
+"implicit": [
+"Grants Skill: Unleash"
+],
+"stats": [
+"Requires",
+"Level 49, 87 Int",
+"Implicit",
+"Grants Skill: Unleash",
+"U",
+"Grants Skill: Level 12 Eternal Screams",
+"U",
+"(83-97)% more Spell Damage",
+"U",
+"+30 to Intelligence",
+"U",
+"+3 to Level of all Physical Spell Skills",
+"U",
+"Debuffs you inflict have (20-30)% increased Slow Magnitude",
+"U",
+"Deal no Elemental Damage",
+"U",
+"Enemies Pinned by you are Pacified",
+"U",
+"50% increased Pin Buildup",
+"U",
+"Trigger Eternal Screams when you Pin a target",
+"\"Capture their fear, their agony... their screams. No method is forbidden.\nWe are to forge a weapon without equal for his Gemling Legion.\nWhatever it takes, Sabine, we must appease Emperor Chitus.\nLest we find ourselves in their stead.\"\n- Inquisitor Maligaro"
+]
+},
+{
+"slug": "sculpted-suffering",
+"name": "Sculpted Suffering",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/sculptedsuffering.webp",
+"base": "Warpick",
+"cls": "One Hand Maces",
+"tags": [
+"weapon",
+"onehand",
+"mace",
+"one_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:22,str:41",
+"implicit": [
+"+(5-10)% to Critical Damage Bonus"
+],
+"stats": [
+"Physical Damage",
+"19–25",
+"Critical Hit Chance",
+"7.00%",
+"Attacks per Second",
+"1.40",
+"Requires",
+"Level 22, 41 Str",
+"Implicit",
+"+(5-10)% to Critical Damage Bonus",
+"U",
+"Adds (21-26) to (25-31) Physical Damage",
+"U",
+"(10-15)% increased Attack Speed",
+"U",
+"Breaks Armour equal to 40% of damage from Hits with this weapon",
+"U",
+"Fully Armour Broken enemies you kill with Hits Shatter",
+"The Abyssals were created, not born,\nand every moment in the light was agony."
+]
+},
+{
+"slug": "seeing-stars",
+"name": "Seeing Stars",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/seeingstars.webp",
+"base": "Marching Mace",
+"cls": "One Hand Maces",
+"tags": [
+"weapon",
+"onehand",
+"mace",
+"one_hand_weapon"
+],
+"req": "level:54,str:96",
+"implicit": [
+"(20-25)% Surpassing chance for Empowered Slams to cause an Aftershock"
+],
+"stats": [
+"Physical Damage",
+"35–73",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.35",
+"Requires",
+"Level 54, 96 Str",
+"Implicit",
+"(20-25)% Surpassing chance for Empowered Slams to cause an Aftershock",
+"U",
+"Adds (24-31) to (36-46) Cold Damage",
+"U",
+"Adds (1-5) to (66-90) Lightning Damage",
+"U",
+"(10-20)% increased Attack Speed",
+"U",
+"Energy Generation is doubled",
+"Within lies a window."
+]
+},
+{
+"slug": "serles-grit",
+"name": "Serle's Grit",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/SerlesMasterwork.webp",
+"base": "Kalguuran Forgehammer",
+"cls": "One Hand Maces",
+"tags": [
+"weapon",
+"onehand",
+"mace",
+"one_hand_weapon"
+],
+"req": "level:47",
+"implicit": [
+"Has 3 Sockets"
+],
+"stats": [
+"Physical Damage",
+"33–55",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.45",
+"Requires",
+"Level 47",
+"Implicit",
+"Has 3 Sockets",
+"U",
+"Grants Skill: Level 12 Runic Tempering",
+"U",
+"Adds 30 to 35 Physical Damage",
+"U",
+"+31 to Strength",
+"U",
+"Skills which Empower an Attack have 14% chance to not count that Attack",
+"U",
+"113 to Physical Thorns damage per active Protective Rune",
+"U",
+"Maximum Quality is 40%",
+"A common soldier from a common family kept hammering into the night\nafter each grueling march, his eyes afire with starlight and determination.\nFew suspected that he would one day become the greatest among them."
+]
+},
+{
+"slug": "seskes-spoon",
+"name": "Seske's Spoon",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Daggers/Uniques/Headscrambler.webp",
+"base": "Crone Knife",
+"cls": "Daggers",
+"tags": [
+"weapon",
+"onehand",
+"dagger",
+"one_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:5,int:8,dex:9",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"6–13",
+"Critical Hit Chance",
+"17.00%",
+"Attacks per Second",
+"1.80",
+"Requires",
+"Level 5, 8 Int, 9 Dex",
+"U",
+"Adds (6-9) to (11-16) Physical Damage",
+"U",
+"+8% to Critical Hit Chance",
+"U",
+"100% increased Critical Hit chance with Ambushing Skills",
+"U",
+"Hits Daze enemies that are on full life",
+"U",
+"Recover (22-33) Mana when you Kill an Enemy with a Critical Hit",
+"An eye peered up at Countess Seske from her soup.\nShe drove her spoon through the waiting girl's hand.\nA wicked curse escaped the girl's tongue. Then she\nand her kind were banished to the Grelwood forevermore."
+]
+},
+{
+"slug": "shattered-moon",
+"name": "Shattered Moon",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/shatteredmoon.webp",
+"base": "Frigid Wand",
+"cls": "Wands",
+"tags": [
+"wand",
+"onehand",
+"no_fire_spell_mods",
+"no_lightning_spell_mods",
+"no_chaos_spell_mods",
+"no_physical_spell_mods",
+"cold_implicit_skill"
+],
+"req": "level:45,int:80",
+"implicit": [
+"Grants Skill: Shard of Winter"
+],
+"stats": [
+"Requires",
+"Level 45, 80 Int",
+"Implicit",
+"Grants Skill: Shard of Winter",
+"U",
+"Grants Skill: Arohongui's Bloodmoon",
+"U",
+"Grants Skill: Level 11 Bloodmoon Crystals",
+"U",
+"Trigger Blood Moon Crystals on Hitting a Bleeding and Frozen target",
+"U",
+"(51-63)% more Spell Cold Damage",
+"U",
+"(25-50)% chance to inflict Bleeding on Critical Hit with Spells",
+"U",
+"Cold Damage also Contributes to Bleeding Magnitude",
+"U",
+"Aggravate Bleeding on targets you Freeze",
+"The sky itself was streaked with blood as Arohongui\ngazed up at the moon that was her birthright. \nWhere once she found comfort, now there was grief...\na roaring absence in her heart that would not heal."
+]
+},
+{
+"slug": "shiversting",
+"name": "Shiversting",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Unique/shiversting.webp",
+"base": "Bastard Sword",
+"cls": "Two Hand Swords",
+"tags": [
+"weapon",
+"twohand",
+"sword",
+"two_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:5,str:9,dex:8",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"12–22",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.25",
+"Requires",
+"Level 5, 9 Str, 8 Dex",
+"U",
+"Grants Skill: Level 2 Arctic Cyclone",
+"U",
+"(60-90)% increased Physical Damage",
+"U",
+"Adds (15-20) to (30-40) Cold Damage",
+"U",
+"Leeches (8-10)% of Physical Damage as Mana",
+"U",
+"50% increased Freeze Buildup",
+"U",
+"Cannot be Frozen",
+"Hrimnor swung wildly, his blade carving chasms\nout of flesh. Blood bloomed where it had struck, \nbut the rivulets soon hardened to ice, a deathly\nfrost that would not thaw."
+]
+},
+{
+"slug": "shyaba",
+"name": "Shyaba",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/shyaba.webp",
+"base": "Temple Maul",
+"cls": "Two Hand Maces",
+"tags": [
+"weapon",
+"twohand",
+"mace",
+"two_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:28,str:52",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"32–66",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.20",
+"Requires",
+"Level 28, 52 Str",
+"U",
+"+50 Dexterity Requirement",
+"U",
+"-15 Strength Requirement",
+"U",
+"(80-120)% increased Physical Damage",
+"U",
+"50% increased Attack Speed",
+"U",
+"(15-25)% increased Light Radius",
+"U",
+"Always Hits",
+"Be not deceived by the treachery of men."
+]
+},
+{
+"slug": "silver-wolves-heirloom",
+"name": "Silver Wolves Heirloom",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword01.webp",
+"base": "Shortsword",
+"cls": "One Hand Swords",
+"tags": [
+"weapon",
+"onehand",
+"sword",
+"one_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:1",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"6–9",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.55",
+"Requires",
+"Level 1",
+"His father's sword felt heavy in Domhan's hands. A blade said to\nonly strike true. But, deceived, Domhan felled his own Captain.\nAs life drained from Oran's eyes, that betrayal bore itself into the steel.\nThe blade would now rend souls, not flesh."
+]
+},
+{
+"slug": "sire-of-shards",
+"name": "Sire of Shards",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/sireofshards.webp",
+"base": "Chiming Staff",
+"cls": "Staves",
+"tags": [
+"staff",
+"twohand"
+],
+"req": "level:25,int:46",
+"implicit": [
+"Grants Skill: Sigil of Power"
+],
+"stats": [
+"Requires",
+"Level 25, 46 Int",
+"Implicit",
+"Grants Skill: Sigil of Power",
+"U",
+"(50-60)% more Spell Damage",
+"U",
+"(10-20)% increased Cast Speed",
+"U",
+"+(5-10)% to all Elemental Resistances",
+"U",
+"20% increased Light Radius",
+"U",
+"Spells fire 4 additional Projectiles",
+"U",
+"Spells fire Projectiles in a circle",
+"That which was broken may yet break."
+]
+},
+{
+"slug": "skysliver",
+"name": "Skysliver",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/skysliver.webp",
+"base": "Winged Spear",
+"cls": "Spears",
+"tags": [
+"weapon",
+"onehand",
+"spear",
+"one_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:16,str:12,dex:25",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"12–23",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.60",
+"Requires",
+"Level 16, 12 Str, 25 Dex",
+"U",
+"Grants Skill: Spear Throw",
+"U",
+"No Physical Damage",
+"U",
+"Adds 1 to (80-120) Lightning Damage",
+"U",
+"(50-100)% increased chance to Shock",
+"U",
+"(15-30)% increased Attack Speed",
+"U",
+"Rolls only the minimum or maximum Damage value for each Damage Type",
+"Heads fall to the sand, just as the star fell from the sky"
+]
+},
+{
+"slug": "slivertongue",
+"name": "Slivertongue",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/slivertongue.webp",
+"base": "Zealot Bow",
+"cls": "Bows",
+"tags": [
+"weapon",
+"twohand",
+"bow",
+"ranged",
+"two_hand_weapon",
+"vaal_basetype"
+],
+"req": "level:39,dex:70",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"31–47",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.20",
+"Requires",
+"Level 39, 70 Dex",
+"U",
+"Adds (40-48) to (65-72) Physical Damage",
+"U",
+"+(4-6)% to Critical Hit Chance",
+"U",
+"Leeches (5-8)% of Physical Damage as Life",
+"U",
+"Leeches (4-7)% of Physical Damage as Mana",
+"U",
+"Arrows Fork",
+"U",
+"Arrows Pierce all targets after Forking",
+"A hundred blind heads, each seeking the taste of prey on the air."
+]
+},
+{
+"slug": "spire-of-ire",
+"name": "Spire of Ire",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/spireofire.webp",
+"base": "Helix Spear",
+"cls": "Spears",
+"tags": [
+"weapon",
+"onehand",
+"spear",
+"one_hand_weapon",
+"thebeast_basetype"
+],
+"req": "level:61,str:34,dex:84",
+"implicit": [
+"Physical Damage with Hits is Lucky"
+],
+"stats": [
+"Physical Damage",
+"38–71",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.45",
+"Requires",
+"Level 61, 34 Str, 84 Dex",
+"Implicit",
+"Physical Damage with Hits is Lucky",
+"U",
+"Grants Skill: Spear Throw",
+"U",
+"Grants Skill: Level 14 Chaotic Surge",
+"U",
+"(15-20)% increased Attack Speed",
+"U",
+"Leeches (10-20)% of Physical Damage as Life",
+"U",
+"Adds (167-201) to (267-333) Chaos damage",
+"U",
+"When you Consume a Charge Trigger Chaotic Surge to gain 2 Chaos Surges",
+"U",
+"Life Leech recovers based on your Chaos damage instead of Physical damage",
+"The spear was specially forged to assassinate Voll,\nbut Maligaro never got a chance to use it..."
+]
+},
+{
+"slug": "spiteful-floret",
+"name": "Spiteful Floret",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Offhand/Talismans/Uniques/CrimsonChrysalis.webp",
+"base": "Nettle Talisman",
+"cls": "Talismans",
+"tags": [
+"weapon",
+"twohand",
+"talisman",
+"two_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:5,str:9,int:8",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"12–20",
+"Critical Hit Chance",
+"11.00%",
+"Attacks per Second",
+"1.25",
+"Requires",
+"Level 5, 9 Str, 8 Int",
+"U",
+"Grants Skill: Level 2 Sanguine Revelry",
+"U",
+"(60-90)% increased Physical Damage",
+"U",
+"(6-10)% increased Attack Speed",
+"U",
+"+(7-14) to Strength",
+"U",
+"(20-30)% chance to cause Bleeding on Hit",
+"U",
+"Every 5 Rage also grants 5% of Damage taken Recouped as Life",
+"If you see the blushing tree of the northern woods,\nremember: \"Blossoms of red, the tree's been fed.\nBlossoms of white, prepare for a fight.\""
+]
+},
+{
+"slug": "splinter-of-lorrata",
+"name": "Splinter of Lorrata",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/SplinterOfLorrata.webp",
+"base": "Hardwood Spear",
+"cls": "Spears",
+"tags": [
+"weapon",
+"onehand",
+"spear",
+"one_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:1",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"5–9",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.60",
+"Requires",
+"Level 1",
+"U",
+"Grants Skill: Spear Throw",
+"U",
+"Adds (2-3) to (6-8) Physical Damage",
+"U",
+"Deal no Elemental Damage",
+"U",
+"20% increased Melee Strike Range with this weapon",
+"U",
+"Any number of Poisons from this Weapon can affect a target at the same time",
+"U",
+"Always Poison on Hit with this weapon"
+]
+},
+{
+"slug": "splinterheart",
+"name": "Splinterheart",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/splinterheart.webp",
+"base": "Recurve Bow",
+"cls": "Bows",
+"tags": [
+"weapon",
+"twohand",
+"bow",
+"ranged",
+"two_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:16,dex:31",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"15–31",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.10",
+"Requires",
+"Level 16, 31 Dex",
+"U",
+"(120-160)% increased Physical Damage",
+"U",
+"+(50-70) to Accuracy Rating",
+"U",
+"(20-30)% increased Projectile Speed",
+"U",
+"Projectiles Split towards +2 targets",
+"The forests of the Vastiri held many secrets\nmystical and dark. Men learned not to wander,\nlest they return with a strange new purpose."
+]
+},
+{
+"slug": "surge-of-the-tide",
+"name": "Surge of the Tide",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Offhand/Talismans/Uniques/TawhoasDominion.webp",
+"base": "Lumbering Talisman",
+"cls": "Talismans",
+"tags": [
+"weapon",
+"twohand",
+"talisman",
+"two_hand_weapon",
+"karui_basetype"
+],
+"req": "level:52,str:60,int:43",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"65–98",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.10",
+"Requires",
+"Level 52, 60 Str, 43 Int",
+"U",
+"(250-300)% increased Physical Damage",
+"U",
+"(30-50)% increased Armour",
+"U",
+"(10-15)% reduced Attack Speed",
+"U",
+"+(20-30) to Strength",
+"U",
+"Every second Slam Skill you use while Shapeshifted is Ancestrally Boosted",
+"U",
+"Every second Strike Skill you use while Shapeshifted is Ancestrally Boosted",
+"\"A traditional hatungo does not carry an axe,\nit is true. But as Narumoa showed us, there\nare many ways to crush one's enemy...\""
+]
+},
+{
+"slug": "sylvans-effigy",
+"name": "Sylvan's Effigy",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/Packleader.webp",
+"base": "Stoic Sceptre",
+"cls": "Sceptres",
+"tags": [
+"sceptre",
+"onehand"
+],
+"req": "level:6,int:12",
+"implicit": [
+"Grants Skill: Discipline"
+],
+"stats": [
+"Requires",
+"Level 6, 12 Int",
+"Implicit",
+"Grants Skill: Discipline",
+"U",
+"54% increased Spirit",
+"U",
+"Grants Skill: Level 18 Discipline",
+"U",
+"Grants Skill: Level 18 Azmerian Wolf",
+"U",
+"Allies in your Presence Regenerate 64 Life per second",
+"U",
+"+9 to all Attributes",
+"U",
+"Companions deal 85% increased damage to your Marked targets",
+"U",
+"You can have any number of Companions of different types",
+"Darkness howls through ancient bones, a wistful cry\non hollow winds. The moon listens. The pack gathers."
+]
+},
+{
+"slug": "tangletongue",
+"name": "Tangletongue",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/tangletongue.webp",
+"base": "Forked Spear",
+"cls": "Spears",
+"tags": [
+"weapon",
+"onehand",
+"spear",
+"one_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:26,str:17,dex:38",
+"implicit": [
+"Final Strikes can be performed twice in succession"
+],
+"stats": [
+"Physical Damage",
+"12–35",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.55",
+"Requires",
+"Level 26, 17 Str, 38 Dex",
+"Implicit",
+"Final Strikes can be performed twice in succession",
+"U",
+"Grants Skill: Spear Throw",
+"U",
+"Adds (14-18) to (30-36) Physical Damage",
+"U",
+"+(4-6)% to Critical Hit Chance",
+"U",
+"+(15-25) to Intelligence",
+"U",
+"Bifurcates Critical Hits",
+"U",
+"10% of Skill Mana Costs Converted to Life Costs",
+"\"In the hands of Orbala, it made a god bleed.\"\n- Wranga, tale-woman of the Wahida akhara"
+]
+},
+{
+"slug": "taryns-shiver",
+"name": "Taryn's Shiver",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/TarynsShiver.webp",
+"base": "Gelid Staff",
+"cls": "Staves",
+"tags": [
+"staff",
+"twohand",
+"no_fire_spell_mods",
+"no_lightning_spell_mods",
+"no_chaos_spell_mods",
+"no_physical_spell_mods",
+"cold_implicit_skill"
+],
+"req": "level:2",
+"implicit": [
+"Grants Skill: Freezing Shards"
+],
+"stats": [
+"Requires",
+"Level 2",
+"Implicit",
+"Grants Skill: Freezing Shards",
+"U",
+"(53-59)% more Spell Damage",
+"U",
+"(10-20)% increased Cast Speed",
+"U",
+"30% increased Freeze Buildup",
+"U",
+"Enemies Frozen by you take 100% increased Damage",
+"Shed by the winged beast of night,\nA scaly frost-encrusted thorn.\nAll who feel its wintry light\nShiver in pain at the frozen dawn."
+]
+},
+{
+"slug": "the-blood-thorn",
+"name": "The Blood Thorn",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/thebloodthorn.webp",
+"base": "Wrapped Quarterstaff",
+"cls": "Quarterstaves",
+"tags": [
+"weapon",
+"twohand",
+"warstaff",
+"two_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:1",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"7–12",
+"Critical Hit Chance",
+"10.00%",
+"Attacks per Second",
+"1.40",
+"Requires",
+"Level 1",
+"U",
+"Adds (8-12) to (16-18) Physical Damage",
+"U",
+"+(10-15) to Strength",
+"U",
+"Inflicts Bleeding on Hit",
+"U",
+"(4-5) to (8-10) Physical Thorns damage",
+"Touch not the thorn, for only blood and pain await."
+]
+},
+{
+"slug": "the-burden-of-shadows",
+"name": "The Burden of Shadows",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/BurdenOfShadows.webp",
+"base": "Chiming Staff",
+"cls": "Staves",
+"tags": [
+"staff",
+"twohand"
+],
+"req": "level:25,int:46",
+"implicit": [
+"Grants Skill: Sigil of Power"
+],
+"stats": [
+"Requires",
+"Level 25, 46 Int",
+"Implicit",
+"Grants Skill: Sigil of Power",
+"U",
+"Skills Gain 1% of Damage as Chaos Damage per 3 Life Cost",
+"U",
+"(20-30)% increased Cast Speed",
+"U",
+"Skill Mana Costs Converted to Life Costs",
+"Nothingness is loathe to relinquish its grip.\nEvery moment is a struggle to exist."
+]
+},
+{
+"slug": "the-dark-defiler",
+"name": "The Dark Defiler",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/DarkDefiler.webp",
+"base": "Rattling Sceptre",
+"cls": "Sceptres",
+"tags": [
+"sceptre",
+"onehand",
+"physical_implicit_skill"
+],
+"req": "level:1",
+"implicit": [
+"Grants Skill: Skeletal Warrior"
+],
+"stats": [
+"Requires",
+"Level 1",
+"Implicit",
+"Grants Skill: Skeletal Warrior",
+"U",
+"Gain 5% of Damage as Chaos Damage per Undead Minion",
+"U",
+"+(20-30) to maximum Mana",
+"U",
+"+(5-10) to Intelligence",
+"U",
+"(10-30)% increased Mana Regeneration Rate",
+"Rare is the Necromancer who leads\nhis undead armies from the front."
+]
+},
+{
+"slug": "the-empty-roar",
+"name": "The Empty Roar",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/theemptyroar.webp",
+"base": "Cultist Greathammer",
+"cls": "Two Hand Maces",
+"tags": [
+"weapon",
+"twohand",
+"mace",
+"two_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:22,str:41",
+"implicit": [
+"Strikes deal Splash Damage"
+],
+"stats": [
+"Physical Damage",
+"35–48",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.05",
+"Requires",
+"Level 22, 41 Str",
+"Implicit",
+"Strikes deal Splash Damage",
+"U",
+"Adds (25-35) to (40-50) Physical Damage",
+"U",
+"Leeches 10% of Physical Damage as Life",
+"U",
+"(10-20)% chance to inflict Bleeding on Hit",
+"U",
+"All Attacks count as Empowered Attacks",
+"U",
+"Cannot use Warcries",
+"Secrecy and silence are powers all their own."
+]
+},
+{
+"slug": "the-flame-of-hope",
+"name": "The Flame of Hope",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/theflameofhope.webp",
+"base": "Tribal Bow",
+"cls": "Bows",
+"tags": [
+"weapon",
+"twohand",
+"bow",
+"ranged",
+"two_hand_weapon",
+"karui_basetype"
+],
+"req": "level:50,dex:89",
+"implicit": [
+"Targets can be affected by +1 of your Poisons at the same time"
+],
+"stats": [
+"Physical Damage",
+"37–55",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.15",
+"Requires",
+"Level 50, 89 Dex",
+"Implicit",
+"Targets can be affected by +1 of your Poisons at the same time",
+"U",
+"Grants Skill: Level 12 Blazing Vortex",
+"U",
+"Adds (152-195) to (449-517) Fire Damage",
+"U",
+"(13-18)% increased Attack Speed",
+"U",
+"Ignites inflicted with this Weapon Spread to other",
+"U",
+"Enemies that stay within 2 metres for 0.5 seconds",
+"U",
+"Modifiers which make Ignite deal damage faster also affect how quickly it Spreads",
+"U",
+"Ignites you inflict deal Damage (50-100)% faster",
+"U",
+"Avatar of Fire",
+"\"So long as a single flame flickers, our akhara lives.\nAnd when there is nothing left to give to the fire,\nwe shall burn the enemy for warmth!\"\n- Varashta, the Winter Sekhema"
+]
+},
+{
+"slug": "the-flesh-poppet",
+"name": "The Flesh Poppet",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Offhand/Talismans/Uniques/TheSkinThief.webp",
+"base": "Vicious Talisman",
+"cls": "Talismans",
+"tags": [
+"weapon",
+"twohand",
+"talisman",
+"two_hand_weapon",
+"vaal_basetype"
+],
+"req": "level:40,str:47,int:34",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"43–72",
+"Critical Hit Chance",
+"8.00%",
+"Attacks per Second",
+"1.25",
+"Requires",
+"Level 40, 47 Str, 34 Int",
+"U",
+"(90-120)% increased Physical Damage",
+"U",
+"(7-13)% increased Attack Speed",
+"U",
+"+(7-13) to all Attributes",
+"U",
+"(30-40)% reduced Presence Area of Effect",
+"U",
+"Copy a random Modifier from each enemy in your Presence when you Shapeshift to an Animal form",
+"Long ago, the witches of the Azak Tribe learned\nhow to tap into the flow of Vivid lifeforce to\n'cooperate' with their enemies... forcefully."
+]
+},
+{
+"slug": "the-hammer-of-faith",
+"name": "The Hammer of Faith",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/HammerOfTheChurch.webp",
+"base": "Giant Maul",
+"cls": "Two Hand Maces",
+"tags": [
+"weapon",
+"twohand",
+"mace",
+"two_hand_weapon",
+"thebeast_basetype"
+],
+"req": "level:61,str:108",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"104–156",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.00",
+"Requires",
+"Level 61, 108 Str",
+"U",
+"(300-350)% increased Physical Damage",
+"U",
+"10% reduced Attack Speed",
+"U",
+"+10% to all Elemental Resistances",
+"U",
+"50% increased Mana Regeneration Rate",
+"U",
+"Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds",
+"The secret Order endured by publicly\npraying however the Templars demanded.\nOne day, justice would fall upon them..."
+]
+},
+{
+"slug": "the-last-lament",
+"name": "The Last Lament",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/Uniques/TheGrandDesign.webp",
+"base": "Desolate Crossbow",
+"cls": "Crossbows",
+"tags": [
+"weapon",
+"twohand",
+"crossbow",
+"ranged",
+"two_hand_weapon"
+],
+"req": "level:75,str:89,dex:89",
+"implicit": [
+"(15-25)% increased Cooldown Recovery Rate"
+],
+"stats": [
+"Physical Damage",
+"28–113",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.55",
+"Requires",
+"Level 75, 89 Str, 89 Dex",
+"Implicit",
+"(15-25)% increased Cooldown Recovery Rate",
+"U",
+"Grants Skill: Level 17 Requiem",
+"U",
+"(250-300)% increased Physical Damage",
+"U",
+"(10-20)% increased Attack Speed",
+"U",
+"(40-60)% reduced Reload speed",
+"U",
+"Leeches (5-10)% of Physical Damage as Life",
+"U",
+"(10-20)% chance to load a bolt into all Crossbow skills on Kill",
+"U",
+"Sacrifice 300 Life to not consume the last bolt when firing",
+"\"And here we shall remain... \ntrapped in our symphony of eternal anguish.\nArtist and Composer, their fates entwined for all of time.\"\n- Adamantia Brektov, the Composer"
+]
+},
+{
+"slug": "the-ordained",
+"name": "The Ordained",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/theordained.webp",
+"base": "Grand Spear",
+"cls": "Spears",
+"tags": [
+"weapon",
+"onehand",
+"spear",
+"one_hand_weapon",
+"vaal_basetype"
+],
+"req": "level:79,str:68,dex:109",
+"implicit": [
+"25% increased Melee Strike Range with this weapon"
+],
+"stats": [
+"Physical Damage",
+"56–84",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.40",
+"Requires",
+"Level 79, 68 Str, 109 Dex",
+"Implicit",
+"25% increased Melee Strike Range with this weapon",
+"U",
+"243% increased Physical Damage",
+"U",
+"Adds 1 to 209 Lightning Damage",
+"U",
+"+6% to Critical Hit Chance",
+"U",
+"Life Leech recovers based on your Lightning damage as well as Physical damage",
+"U",
+"Create a Fragment of Divinity in your Presence every 4 seconds",
+"U",
+"Grants Skill: Spear Throw",
+"U",
+"Grants Skill: Level 18 Righteous Descent",
+"May the Lightless drown in the violence of His devotion."
+]
+},
+{
+"slug": "the-ravens-flock",
+"name": "The Raven's Flock",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/RoostOfTheRavenKing.webp",
+"base": "Perching Staff",
+"cls": "Staves",
+"tags": [
+"staff",
+"twohand"
+],
+"req": "level:65,int:114",
+"implicit": [
+"Grants Skill: Spiralling Conspiracy"
+],
+"stats": [
+"Requires",
+"Level 65, 114 Int",
+"Implicit",
+"Grants Skill: Spiralling Conspiracy",
+"U",
+"Grants Skill: Level 18 Spiraling Conspiracy",
+"U",
+"14% increased Cast Speed",
+"U",
+"+24 to Intelligence",
+"U",
+"Minions deal 111% increased Damage",
+"U",
+"Minions have 12% chance to inflict Gruelling Madness on Hit",
+"U",
+"34% increased Spirit Reservation Efficiency of Skills",
+"\"Where the boy went, ravens gathered,\nfeasting on misery. His vile influence\nspread, swift as the carnage they wrought.\""
+]
+},
+{
+"slug": "the-sands-of-time",
+"name": "The Sands of Time",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/thesandsoftime.webp",
+"base": "Chronal Sceptre",
+"cls": "Sceptres",
+"tags": [
+"sceptre",
+"onehand"
+],
+"req": "level:58,int:102",
+"implicit": [
+"Grants Skill: Transience"
+],
+"stats": [
+"Requires",
+"Level 58, 102 Int",
+"Implicit",
+"Grants Skill: Transience",
+"U",
+"Grants Skill: Level 14 Suspend in Time",
+"U",
+"70% reduced Spirit",
+"U",
+"(4-6)% increased Cast Speed for each different Non-Instant Spell you've Cast Recently",
+"U",
+"(3-4)% increased Mana Regeneration Rate per 10 Reserved Spirit",
+"U",
+"10% increased Spell Damage per 10 Unreserved Spirit",
+"U",
+"Trigger Suspend in Time on casting a Spell",
+"A future of untold power and doom opened\nbefore Zarokh in that moment. He realised\nthere was not one Time, but many..."
+]
+},
+{
+"slug": "the-searing-touch",
+"name": "The Searing Touch",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/SearingTouch.webp",
+"base": "Pyrophyte Staff",
+"cls": "Staves",
+"tags": [
+"staff",
+"twohand",
+"no_cold_spell_mods",
+"no_lightning_spell_mods",
+"no_chaos_spell_mods",
+"no_physical_spell_mods",
+"fire_implicit_skill"
+],
+"req": "level:16,int:31",
+"implicit": [
+"Grants Skill: Solar Orb"
+],
+"stats": [
+"Requires",
+"Level 16, 31 Int",
+"Implicit",
+"Grants Skill: Solar Orb",
+"U",
+"(51-62)% more Spell Fire Damage",
+"U",
+"100% increased Flammability Magnitude",
+"U",
+"(10-20)% increased Cast Speed",
+"U",
+"100% increased Ignite Magnitude",
+"U",
+"Ignites you inflict spread to other Enemies that",
+"U",
+"stay within 1.5 metres for 0.5 seconds",
+"Burn to cinders, scar and maim,\nRule a world, bathed in flame."
+]
+},
+{
+"slug": "the-sentry",
+"name": "The Sentry",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/thesentry.webp",
+"base": "Gothic Quarterstaff",
+"cls": "Quarterstaves",
+"tags": [
+"weapon",
+"twohand",
+"warstaff",
+"two_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:11,int:9,dex:18",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"16–26",
+"Critical Hit Chance",
+"13.00%",
+"Attacks per Second",
+"1.30",
+"Requires",
+"Level 11, 9 Int, 18 Dex",
+"U",
+"No Physical Damage",
+"U",
+"Adds (25-32) to (40-50) Fire Damage",
+"U",
+"100% increased Flammability Magnitude",
+"U",
+"+(20-30)% to Fire Resistance",
+"U",
+"30% increased Light Radius",
+"U",
+"Ignites you inflict deal Damage 10% faster per Ignite you",
+"U",
+"have inflicted Recently, up to a maximum of 200%",
+"The night Draven attacked,\nErian was asleep at his post."
+]
+},
+{
+"slug": "the-unborn-lich",
+"name": "The Unborn Lich",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/KulemaksBirth.webp",
+"base": "Ravenous Staff",
+"cls": "Staves",
+"tags": [
+"staff",
+"twohand"
+],
+"req": "level:65,int:114",
+"implicit": [
+"Grants Skill: Feast of Flesh"
+],
+"stats": [
+"Requires",
+"Level 65, 114 Int",
+"Implicit",
+"Grants Skill: Feast of Flesh",
+"U",
+"(60-80)% increased Desecrated Modifier magnitudes"
+]
+},
+{
+"slug": "the-watcher-in-the-dark",
+"name": "The Watcher in the Dark",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/ScullStaff.webp",
+"base": "Rotwood Oar",
+"cls": "Staves",
+"tags": [
+"staff",
+"twohand"
+],
+"req": "level:65,int:114",
+"implicit": [
+"Grants Skill: Abyssal Pact"
+],
+"stats": [
+"Requires",
+"Level 65, 114 Int",
+"Implicit",
+"Grants Skill: Abyssal Pact",
+"U",
+"Grants Skill: Level 15 Lightless Stalker",
+"U",
+"+(100-150) to Spirit",
+"U",
+"+1 to Level of all Minion Skills",
+"U",
+"(10-20)% reduced Cast Speed",
+"U",
+"Minions deal (80-120)% increased Damage",
+"U",
+"Minions explode on death, dealing (8-12)% of their maximum",
+"U",
+"life as Physical Damage to enemies within 2 metres",
+"With Kulemak destroyed and the Abyssals defeated, the\nMaster Below All could do nothing but wait... and plan.\nAs the cold crept in, an age of gods and heroes began."
+]
+},
+{
+"slug": "the-whispering-ice",
+"name": "The Whispering Ice",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/WhisperingIce.webp",
+"base": "Permafrost Staff",
+"cls": "Staves",
+"tags": [
+"staff",
+"twohand"
+],
+"req": "level:75,int:114",
+"implicit": [
+"Grants Skill: Heart of Ice"
+],
+"stats": [
+"Requires",
+"Level 75, 114 Int",
+"Implicit",
+"Grants Skill: Heart of Ice",
+"U",
+"Grants Skill: Level 17 Icestorm",
+"U",
+"+(5-7) to Level of all Cold Spell Skills",
+"U",
+"(10-20)% reduced Cast Speed",
+"U",
+"(5-10)% increased Intelligence",
+"U",
+"2% increased Spell Damage per 10 Intelligence",
+"U",
+"Inflict Elemental Exposure on Hit, lowering Total Elemental Resistances by (50-60)%",
+"\"From what beast you derived, we can only fathom.\nAye, you of living ice, rotting gill, and untold nightmare!\nWe Brinerot return ye to the sea.\"\n- Weylam Roth"
+]
+},
+{
+"slug": "the-wicked-quill",
+"name": "The Wicked Quill",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/thewickedquill.webp",
+"base": "Withered Wand",
+"cls": "Wands",
+"tags": [
+"wand",
+"onehand",
+"no_fire_spell_mods",
+"no_cold_spell_mods",
+"no_lightning_spell_mods",
+"no_physical_spell_mods",
+"chaos_implicit_skill"
+],
+"req": "level:1",
+"implicit": [
+"Grants Skill: Chaos Bolt"
+],
+"stats": [
+"Requires",
+"Level 1",
+"Implicit",
+"Grants Skill: Chaos Bolt",
+"U",
+"(31-41)% more Spell Damage",
+"U",
+"+(60-100) to maximum Mana",
+"U",
+"+(7-13)% to Chaos Resistance",
+"U",
+"Spells have a 25% chance to inflict Withered for 4 seconds on Hit",
+"With a flick of the finger, their fates are written,\nthe pages torn to a million pieces."
+]
+},
+{
+"slug": "tidebreaker",
+"name": "Tidebreaker",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/tidebreaker.webp",
+"base": "Pointed Maul",
+"cls": "Two Hand Maces",
+"tags": [
+"weapon",
+"twohand",
+"mace",
+"two_hand_weapon",
+"karui_basetype"
+],
+"req": "level:45,str:80",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"62–93",
+"Critical Hit Chance",
+"6.50%",
+"Attacks per Second",
+"1.10",
+"Requires",
+"Level 45, 80 Str",
+"U",
+"Grants Skill: Level 11 Anchor Drop",
+"U",
+"(140-180)% increased Physical Damage",
+"U",
+"Causes (150-200)% increased Stun Buildup",
+"U",
+"+(2-3) to Level of all Melee Skills",
+"U",
+"+(20-30) to Intelligence",
+"U",
+"All Damage from Hits with this Weapon Contributes to Chill Magnitude",
+"U",
+"Trigger Anchor Drop Skill when you Heavy Stun Rare and Unique Enemies",
+"The sea strikes the rock relentlessly.\nWhether in one day or in ten thousand years,\neventually the rock will crumble,\nand the Brine King's domain will grow."
+]
+},
+{
+"slug": "trenchtimbre",
+"name": "Trenchtimbre",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/trenchtimbre.webp",
+"base": "Spiked Club",
+"cls": "One Hand Maces",
+"tags": [
+"weapon",
+"onehand",
+"mace",
+"one_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:16,str:31",
+"implicit": [
+"25% increased Melee Strike Range with this weapon"
+],
+"stats": [
+"Physical Damage",
+"15–25",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.40",
+"Requires",
+"Level 16, 31 Str",
+"Implicit",
+"25% increased Melee Strike Range with this weapon",
+"U",
+"Adds (13-15) to (22-25) Physical Damage",
+"U",
+"(20-30)% increased Attack Speed",
+"U",
+"+(1-2) to Level of all Minion Skills",
+"U",
+"Increases and Reductions to Minion Attack Speed also affect you",
+"Ezomyte loyalty was not given to distant leaders.\nIt was earned by comrades in arms."
+]
+},
+{
+"slug": "trephina",
+"name": "Trephina",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/trephina.webp",
+"base": "Forge Maul",
+"cls": "Two Hand Maces",
+"tags": [
+"weapon",
+"twohand",
+"mace",
+"two_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:11,str:23",
+"implicit": [
+"Crushes Enemies on Hit"
+],
+"stats": [
+"Physical Damage",
+"22–30",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.10",
+"Requires",
+"Level 11, 23 Str",
+"Implicit",
+"Crushes Enemies on Hit",
+"U",
+"Adds (12-15) to (22-25) Physical Damage",
+"U",
+"Causes (30-50)% increased Stun Buildup",
+"U",
+"(10-15)% increased Attack Speed",
+"U",
+"Always deals Critical Hits against Heavy Stunned Enemies",
+"The art of surgery advances one mistake at a time."
+]
+},
+{
+"slug": "twisted-empyrean",
+"name": "Twisted Empyrean",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/SpiderVerisiumMaul.webp",
+"base": "Aberrant Sledge",
+"cls": "Two Hand Maces",
+"tags": [
+"weapon",
+"twohand",
+"mace",
+"two_hand_weapon"
+],
+"req": "level:70,str:163",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"68–141",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.20",
+"Requires",
+"Level 70, 163 Str",
+"U",
+"Grants Skill: Level 18 Starborn Onslaught",
+"U",
+"94% increased Physical Damage",
+"U",
+"Adds 166 to 372 Cold Damage",
+"U",
+"+319 to maximum Mana",
+"U",
+"+4% to Critical Hit Chance",
+"U",
+"10% of Damage is taken from Mana before Life",
+"U",
+"Attacks with this Weapon have Added Cold Damage equal to 6% to 10% of maximum Mana",
+"U",
+"Convert 100% of Fire Damage with Mace Skills to Cold Damage",
+"Infinite mutations over endless eons borne upon it in a singular moment."
+]
+},
+{
+"slug": "tyrannys-grip",
+"name": "Tyranny's Grip",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/ArmsLength.webp",
+"base": "Ironhead Spear",
+"cls": "Spears",
+"tags": [
+"weapon",
+"onehand",
+"spear",
+"one_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:5,dex:10",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"9–12",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.60",
+"Requires",
+"Level 5, 10 Dex",
+"U",
+"Grants Skill: Spear Throw",
+"U",
+"(150-200)% increased Physical Damage",
+"U",
+"(10-15)% reduced Attack Speed",
+"U",
+"+(15-30) to Strength",
+"U",
+"Strikes deal Splash Damage",
+"U",
+"Knocks Back Enemies on Hit",
+"U",
+"Cannot use Projectile Attacks",
+"The might of the Eternal Empire was formidable,\nbut rebels of every culture stood together as one."
+]
+},
+{
+"slug": "vipers-pledge",
+"name": "Viper's Pledge",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Daggers/Uniques/TheRiver.webp",
+"base": "Bloodletting Dagger",
+"cls": "Daggers",
+"tags": [
+"weapon",
+"onehand",
+"dagger",
+"one_hand_weapon",
+"vaal_basetype"
+],
+"req": "level:39,int:33,dex:46",
+"implicit": [
+"Ambushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to (21-37)% of Damage dealt"
+],
+"stats": [
+"Physical Damage",
+"13–34",
+"Critical Hit Chance",
+"15.00%",
+"Attacks per Second",
+"1.70",
+"Requires",
+"Level 39, 33 Int, 46 Dex",
+"Implicit",
+"Ambushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to (21-37)% of Damage dealt",
+"U",
+"Grants Skill: Level 10 Blood Sacrifice",
+"U",
+"Ambushing Hits with this Weapon inflict Corrupted Blood on",
+"U",
+"Hit equal to (21-37)% of Damage dealt",
+"U",
+"(120-140)% increased Physical Damage",
+"U",
+"(30-60)% increased Presence Area of Effect",
+"U",
+"+(3-6)% to Critical Hit Chance",
+"U",
+"Regenerate 0.33 Life per second per 10 Corrupted Blood removed by your Hits Recently",
+"U",
+"50% chance to inflict Bleeding on Hit",
+"U",
+"Projectiles from Dagger Skills can Chain from any number of Bleeding targets",
+"The blade wove a river through her flesh, \nand with each serpentine twist, Napuatzi relished the pain.\nThere could be no clearer sign of her devotion to the Queen."
+]
+},
+{
+"slug": "voltaxic-rift",
+"name": "Voltaxic Rift",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/voltaxicrift.webp",
+"base": "Fanatic Bow",
+"cls": "Bows",
+"tags": [
+"weapon",
+"twohand",
+"bow",
+"ranged",
+"two_hand_weapon"
+],
+"req": "level:79,dex:163",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"45–75",
+"Critical Hit Chance",
+"6.50%",
+"Attacks per Second",
+"1.20",
+"Requires",
+"Level 79, 163 Dex",
+"U",
+"local weapon implicit hidden added maximum chaos damage [64]",
+"U",
+"local weapon implicit hidden added minimum chaos damage [28]",
+"U",
+"Adds 1 to (300-500) Lightning Damage",
+"U",
+"100% of Lightning Damage Converted to Chaos Damage",
+"U",
+"(10-15)% increased Attack Speed",
+"U",
+"Chaos Damage from Hits also Contributes to Shock Chance",
+"The eldritch storm descended upon us, and bruised lightning\nrained down. Metal withered and flesh melted before its\narcane power. There was no escape, no shelter. Only despair."
+]
+},
+{
+"slug": "widowhail",
+"name": "Widowhail",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/widowhail.webp",
+"base": "Crude Bow",
+"cls": "Bows",
+"tags": [
+"weapon",
+"twohand",
+"bow",
+"ranged",
+"two_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:1",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"6–9",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.20",
+"Requires",
+"Level 1",
+"U",
+"(150-250)% increased bonuses gained from Equipped Quiver",
+"\"I loosed a volley of arrows into the heart of the man\nwho slew my beloved. There was no satisfaction, no\nhealing, no revenge. There was only... emptiness.\""
+]
+},
+{
+"slug": "windripper",
+"name": "Windripper",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/windripper.webp",
+"base": "Greatbow",
+"cls": "Bows",
+"tags": [
+"weapon",
+"twohand",
+"bow",
+"ranged",
+"two_hand_weapon",
+"oriath_basetype"
+],
+"req": "level:58,str:66,dex:66",
+"implicit": [
+"50% reduced Projectile Range",
+"+20% to Maximum Quality"
+],
+"stats": [
+"Physical Damage",
+"33–68",
+"Critical Hit Chance",
+"6.50%",
+"Attacks per Second",
+"1.10",
+"Requires",
+"Level 58, 66 Str, 66 Dex",
+"Implicit",
+"50% reduced Projectile Range",
+"Implicit",
+"+20% to Maximum Quality",
+"U",
+"Grants Skill: Level 14 Perfect Squall",
+"U",
+"(80-120)% increased Physical Damage",
+"U",
+"Gain (20-30)% of Damage as Extra Lightning Damage",
+"U",
+"Gain (20-30)% of Damage as Extra Cold Damage",
+"U",
+"(12-18)% increased Attack Speed",
+"U",
+"Hits with this weapon Penetrate infinite Lightning Resistance of Shocked monsters",
+"U",
+"Hits with this weapon Penetrate infinite Cold Resistance of Chilled monsters",
+"U",
+"(30-50)% increased Magnitude of Non-Damaging Ailments you inflict",
+"Coming soon"
+]
+},
+{
+"slug": "winters-bite",
+"name": "Winter's Bite",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/Daggers/Uniques/Nevermelt.webp",
+"base": "Glass Shank",
+"cls": "Daggers",
+"tags": [
+"weapon",
+"onehand",
+"dagger",
+"one_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:1",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"4–7",
+"Critical Hit Chance",
+"15.00%",
+"Attacks per Second",
+"1.85",
+"Requires",
+"Level 1",
+"U",
+"No Physical Damage",
+"U",
+"Adds (8-10) to (15-18) Cold Damage",
+"U",
+"Hits with this Weapon Impale Frozen Enemies 5 times",
+"U",
+"Treat Cold Damage as though it was Physical for determining Impale Magnitude",
+"U",
+"Freezes targets with Opening Blows",
+"U",
+"(40-50)% less Freeze Duration on Enemies",
+"His blade found the space between her ribs, and with a final thrust,\nhe pierced her heart... yet no deathrattle followed. Instead, Beira only\ncackled. The dagger turned an icy white, and its wielder watched\nin horror as a paralytic frost crept its way up his arm."
+]
+},
+{
+"slug": "wylunds-stake",
+"name": "Wylund's Stake",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/TheStake.webp",
+"base": "Smithing Hammer",
+"cls": "One Hand Maces",
+"tags": [
+"weapon",
+"onehand",
+"mace",
+"one_hand_weapon",
+"ezomyte_basetype"
+],
+"req": "level:4,str:11",
+"implicit": [
+""
+],
+"stats": [
+"Physical Damage",
+"11–18",
+"Critical Hit Chance",
+"5.00%",
+"Attacks per Second",
+"1.40",
+"Requires",
+"Level 4, 11 Str",
+"U",
+"Adds (4-6) to (8-10) Physical Damage",
+"U",
+"Adds (4-6) to (8-10) Fire Damage",
+"U",
+"+(10-20) to Strength",
+"U",
+"+(20-30)% to Fire Resistance",
+"U",
+"Hits Break (30-50) Armour",
+"U",
+"Inflicts Fire Exposure when this Weapon Fully Breaks Armour",
+"Shaped metal never forgets the forge."
+]
+},
+{
+"slug": "zalatls-ire",
+"name": "Zalatl's Ire",
+"icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Offhand/Talismans/FamilialTalisman.webp",
+"base": "Fang Talisman",
+"cls": "Talismans",
+"tags": [
+"weapon",
+"twohand",
+"talisman",
+"two_hand_weapon",
+"maraketh_basetype"
+],
+"req": "level:77,str:89,int:68",
+"implicit": [
+"Minions deal (30-50)% increased Damage"
+],
+"stats": [
+"Physical Damage",
+"74–124",
+"Critical Hit Chance",
+"8.00%",
+"Attacks per Second",
+"1.20",
+"Requires",
+"Level 77, 89 Str, 68 Int",
+"Implicit",
+"Minions deal (30-50)% increased Damage",
+"The subject lay whimpering on the table, begging for reprieve.\nIts skin was peeled back, its eyes gouged, its bones shattered.\nZalatl administered another dose, and the wholly reforged creature\nhowled with unbound ferocity, its veins coursing with Corruption."
+]
+}
+]

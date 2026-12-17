@@ -1,0 +1,223 @@
+Path of Exile 2
+Guides
+Mercenary Guide - Overview, Skills, and Ascendancies
+PoE 2 
+Mercenary Guide - Overview, Skills, and Ascendancies
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+13
+Mercenary Overview
+
+The Mercenary is Path of Exile 2's gunslinger, built around crossbows, special ammunition and grenades. He has been playable since early access launched in December 2024, and his shooter-inspired design drove the game's WASD movement option. In the 1.0 full release he shares his corner of the passive tree with the new Duelist class.
+
+Mercenary Attributes and Passive Tree Starting Position
+
+The Mercenary is a Strength/Dexterity hybrid, starting with 11 Strength, 11 Dexterity and 7 Intelligence. He starts at the bottom of the passive tree, between the Strength and Dexterity zones, with early access to both armour and evasion plus projectile, crossbow and grenade clusters. 1.0 added 140 Duelist-themed passives to the shared Duelist/Mercenary section, 8 new Ignite Speed and Fire Damage passives to the Mercenary section, and two new keystones south-east of the start: Emergency Aid (your Companions use your Life Flasks when reaching Low Life) and Trarthan Ingenuity (you can use Grenade skills with any Main Hand Martial Weapon, but they consume 10 Mana Flask charges).
+
+Mercenary Signature Weapons and Skills
+
+Crossbows and grenades. Signature skills include 
+Galvanic Rounds
+, 
+Fragmentation Rounds
+, 
+Explosive Shot
+, 
+Glacial Bolt
+, 
+Armour Piercing Rounds
+, 
+Explosive Grenade
+, 
+Gas Grenade
+ and 
+Cluster Grenade
+. In 1.0, Explosive Shot no longer Ignites. Instead it explodes when it hits Ignited enemies, so pair it with another Ignite source such as Incendiary Shot.
+
+Mercenary Playstyle
+
+Tactical and explosive. Crossbow skills come in burst (shotgun), rapid (assault rifle) and power (sniper) styles, and grenades add crowd control, gas clouds and big explosions. Typical combos include freezing a pack with Glacial Bolt and shattering it with Fragmentation Rounds, or, new in 1.0, chaining Galvanic Rounds' lightning beams into Stormblast Bolts to detonate them.
+
+Mercenary Strengths
+Hybrid armour and evasion defences from the start.
+Strong ranged burst and boss damage.
+Ascendancies support many non-crossbow builds in the endgame.
+Mercenary Weaknesses
+Ammo management takes practice, though in 1.0 ammo skills keep reloading in the background while you use another ammo skill, and pay their cost on use instead of on reload.
+Grenade cooldowns and positioning take practice. In 1.0 each grenade fired uses one cooldown, and extra grenades fire as a quick barrage.
+Crossbow skills feel clunky until you have attack speed.
+Best Mercenary Builds
+
+Popular archetypes are crossbow ammo builds, grenade builds, support-gem-stacking builds and totem or banner builds. Banners were reworked in 1.0: you can place one of each type, each needs 100 Glory (previously 200) and lasts 10 seconds.
+
+Mercenary Skill Gems
+Tier 1
+Fragmentation Rounds
+
+
+Armour Piercing Rounds
+
+
+Permafrost Bolts
+
+
+Explosive Grenade
+
+
+Tier 3
+High Velocity Rounds
+
+
+Incendiary Shot
+
+
+Flash Grenade
+
+
+Tier 5
+Rapid Shot
+
+
+Ice Shards
+
+
+Galvanic Rounds
+
+
+Gas Grenade
+
+
+Tier 7
+Artillery Ballista
+
+
+Explosive Shot
+
+
+Glacial Bolt
+
+
+Voltaic Grenade
+
+
+Tier 9
+Siege Ballista
+
+
+Shockburst Shards
+
+
+Oil Grenade
+
+
+Tier 11
+Hailstorm Rounds
+
+
+Stormblast Bolts
+
+
+Emergency Reload
+
+
+Mortar Cannon
+
+
+Tier 13
+Siege Cascade
+
+
+Plasma Blast
+
+
+Cluster Grenade
+
+
+Spirit Gems
+Tier 4
+Herald of Thunder
+
+
+Attrition
+
+
+War Banner
+
+
+Tier 8
+Shard Scavenger
+
+
+Overwhelming Presence
+
+
+Defiance Banner
+
+
+Tier 14
+Charge Regulation
+
+
+Dread Banner
+
+
+
+1.0 gem changes: Galvanic Shards was renamed to Shockburst Shards and moved to Tier 9. It no longer Shocks or Chains, and instead pulses damage when it hits Shocked enemies. Shockburst Rounds was renamed to Galvanic Rounds and moved to Tier 5. It can now Shock and fires lightning beams that chain twice. Stormblast Bolts moved to Tier 11 and can now be detonated by those chaining beams.
+
+Mercenary Ascendancy Classes
+
+The Mercenary has three ascendancies: the Gemling Legionnaire, a skill gem specialist; the Witchhunter, the all-rounder who hunts spellcasters; and the Tactician, a battlefield commander. You choose one after completing your first Ascendancy Trial.
+
+Witch Hunter
+
+
+
+
+Go to Ascendancy Page
+
+The Witch Hunter has a variety of passives that give you offense, defense, and utility. You can Cull enemies, burst bosses with your first hit, delay enemy spellcasting cooldowns, and even obtain a full second passive tree setup for your weapon swap!
+
+Gemling Legionnaire
+
+
+
+
+Go to Ascendancy Page
+
+The Gemling Legionnaire is all about Skill Gems. You can obtain exclusive Skill Gem Quality bonuses, enabling build scaling options that no other class can access. This ascendancy can also specialise into Attributes and obtain special bonuses from their socketed Support Gems.
+
+Tactician
+
+
+
+
+Go to Ascendancy Page
+
+The Tactician is a battlefield strategist with masteries over totems, banners, persistent buffs and the Pin debuff. You can specialise into 
+Supporting Fire
+ minions that deal Damage for you, or assist your allies by providing them Damage from your equipped weapon.
+
+Find the Best Mercenary Builds for PoE 2
+
+Check out Mercenary builds from our team of partners and creators
+
+Explore our Mercenary Builds!
+Table of Contents
+1. Mercenary Overview
+Mercenary Attributes and Passive Tree Starting Position
+Mercenary Signature Weapons and Skills
+Mercenary Playstyle
+Mercenary Strengths
+Mercenary Weaknesses
+Best Mercenary Builds
+2. Mercenary Skill Gems
+Spirit Gems
+3. Mercenary Ascendancy Classes
+Witch Hunter
+Gemling Legionnaire
+Tactician
+Back to top

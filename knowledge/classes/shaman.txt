@@ -1,0 +1,158 @@
+Path of Exile 2
+Guides
+Shaman Ascendancy Class Guide: Tree & Passives
+PoE 2 
+Shaman Ascendancy Class Guide: Tree & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+3
+0
+Shaman Overview
+
+The Shaman is a Druid ascendancy that fuses the class's beast and caster sides by turning Rage into spell power. It launched with the Druid in patch 0.4.0 and is the simpler, more reliable of the Druid's two ascendancies. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Druid.
+
+Shaman Attributes and Passive Tree Starting Position
+
+As a Druid ascendancy, the Shaman is a Strength/Intelligence hybrid starting with 11 Strength, 7 Dexterity and 11 Intelligence. It starts in the upper left of the passive tree, between the Strength and Intelligence zones, close to armour, life, melee, spell and elemental clusters.
+
+Shaman Signature Weapons and Skills
+
+The Shaman uses the Druid's Talisman, usually with a staff on the second weapon set for spells. Common skills are 
+Rampage
+, 
+Maul
+, 
+Volcano
+, Meteor-style fire spells, 
+Oil Barrage
+, 
+Wing Blast
+ and 
+Rend
+.
+
+Shaman Playstyle and Vibe
+
+A rage-fuelled storm caller. You build Rage in beast form and spend it to power elemental spells, blending heavy melee hits with fire, lightning and cold storms. Bear Shaman builds reach very high movement speed and feel relentless.
+
+Shaman Ascendancy Mechanics and Key Notables
+
+Furious Wellspring
+ removes inherent Rage loss, so Rage stays topped up between fights. Other notables convert Rage into spell damage, push elemental damage and add Bonded modifiers, a mechanic that grants runes extra modifiers.
+
+Shaman Strengths
+Simple, reliable damage loop that is easy to learn.
+Excellent league starter and solo self-found pick.
+Closes the gap between physical melee and elemental spell damage.
+Shaman Weaknesses
+Less passive tree flexibility than the Oracle.
+Leans heavily on Rage-based forms, especially the Bear.
+Best Shaman Builds
+
+Popular Shaman builds are Rampage Bear Shaman, Meteor Bear Shaman, and Wyvern Oil Barrage and Wing Blast Shaman.
+
+Shaman Tree
+
+
+
+
+Shaman Passives
+1. Sacred Flow
+
+Sacred Flow
+
+
+
++40 to Spirit for each of your empty Charm slots
+
+Patch 1.0 raised the maximum number of Charm slots to 6 (previously 3), so 
+Sacred Flow
+ can now grant up to +240 Spirit if you leave every slot empty. Belts now give +1-2 Charm slots (previously +1-3), and the Rune of Liberation adds +1 Charm slot when socketed into a weapon.
+
+2. Wisdom of the Maji
+
+Wisdom of the Maji
+
+
+
+Gain the benefits of Bonded modifiers on Runes and Idols
+
+Example
+
+
+
+
+3a. Druidic Champion
+
+Druidic Champion
+
+
+
+Every 2 Rage also grants 1% more Spell Damage
+
+3b. Furious Wellspring
+
+Furious Wellspring
+
+
+
+No inherent loss of Rage
+Regenerate 6% of your maximum Rage per second
+Increases and Reductions to Mana Regeneration Rate also apply to Rage Regeneration Rate
+Skills have +5 to Rage cost
++7 Maximum Rage
+
+4a. Reactive Growth
+
+Reactive Growth
+
+
+
+10% less Elemental Damage taken
+Adapt to the highest Elemental Damage Type of each Hit you take
+Each Adaptation grants 10% less Damage taken of that Adaptation's type
+
+Adaptation
+
+Adaptations are gained by taking Elemental Damage from Hits and cause you to take less damage of that Type from subsequent Hits.
+
+Unless otherwise specified, you can have 3 Adaptations at a time, and Adaptations do not have a duration.
+
+4b. Avatar of Evolution
+
+Avatar of Evolution
+
+
+
+5% of Physical Damage taken as Cold Damage
+5% of Physical Damage taken as Fire Damage
+5% of Physical Damage taken as Lightning Damage
+Adaptations have a duration of 5 seconds
+Double Adaptation Effect
+
+5a. Turning of the Seasons
+
+Turning of the Seasons
+
+
+
+Enemies in your Presence have Exposure
+Gain 10% of Damage as Extra Damage of a random Element
+
+5b. Bringer of the Apocalypse
+
+Bringer of the Apocalypse
+
+
+
+Grants Skill: 
+Apocalypse
+
+
+
+
+

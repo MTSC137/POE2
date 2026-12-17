@@ -1,0 +1,147 @@
+Path of Exile 2
+Guides
+Witchhunter Ascendancy Class Guide: Tree & Passives
+PoE 2 
+Witchhunter Ascendancy Class Guide: Tree & Passives
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+14
+0
+Witchhunter Overview
+
+The Witchhunter is the Mercenary ascendancy that specialises in killing spellcasters. It has been in the game since early access launched in December 2024. You unlock it by completing your first Ascendancy Trial (Trial of the Sekhemas in Act 2 or Trial of Chaos in Act 3) as a Mercenary.
+
+Witchhunter Attributes and Passive Tree Starting Position
+
+As a Mercenary ascendancy, the Witchhunter is a Strength/Dexterity hybrid starting with 11 Strength, 11 Dexterity and 7 Intelligence. It starts at the bottom of the passive tree, between the Strength and Dexterity zones, near armour, evasion, projectile and crossbow clusters. In 1.0 this area is shared with the new Duelist, which added 140 Duelist-themed passives nearby.
+
+Witchhunter Signature Weapons and Skills
+
+Crossbows and grenades, with melee weapons as an option. Common skills include 
+Fragmentation Rounds
+, 
+Armour Piercing Rounds
+, 
+Explosive Grenade
+ and 
+Gas Grenade
+. Gas Grenade was buffed in 1.0 with more damage and up to 6 cooldown charges at gem level 20.
+
+Witchhunter Playstyle and Vibe
+
+A grim inquisitor. You open fights with devastating first hits, shut down enemy casters and shrug off elemental magic.
+
+Witchhunter Ascendancy Mechanics and Key Notables
+
+The Witchhunter generates a 
+Sorcery Ward
+ that blocks elemental damage at the cost of physical defences. In 1.0 its barrier is capped at 5,000 (previously 32,000). Notables interrupt enemy spells with damage and add Decimating Strike, which strips a large chunk of an enemy's health with Opening Blows (Hits against enemies at high life).
+
+Witchhunter Strengths
+Solid defensive layer against elemental damage, though Sorcery Ward's barrier is now capped at 5,000.
+Great opener damage on rares and bosses.
+Flexible with weapon choice.
+Witchhunter Weaknesses
+Sorcery Ward trades away armour or evasion.
+Less raw scaling than the Gemling Legionnaire.
+Best Witchhunter Builds
+
+Popular builds are crossbow ammo builds, grenade builds and melee hybrids.
+
+Witchhunter Tree
+
+
+
+
+1.0 Updates
+The 
+Sorcery Ward
+ Skill granted by the 
+Obsessive Rituals
+ Ascendancy Passive Skill now has Barrier can take Elemental Damage equal to 30% of your Armour and Evasion Rating, up to a maximum of 5,000 (previously 32,000).
+A Hit is considered an Opening Blow if the enemy hit is above a certain life threshold (before the damage of the Hit is applied). For Normal Enemies this threshold is at 65% or higher, Magic enemies at 80%, Rare at 90% and Unique at 95%. Decimating Strike (from Judge, Jury, and Executioner) now reads 'Opening Blows remove between 5% and 30% of Life, before the Damage of the Hit is applied'.
+Witchhunter Passives
+1. Weapon Master
+
+Weapon Master
+
+
+
+100 Passive Skill Points become Weapon Set Skill Points
+
+2a. Pitiless Killer
+
+Pitiless Killer
+
+
+
+Culling Strike
+
+Culling Strikes kill Normal enemies if their life is at 35% or below. Magic enemies are instead killed at 20%, Rare at 10% and Unique at 5%. These thresholds are checked before the damage of the Hit is applied.
+
+2b. Judge, Jury, and Executioner
+Decimating Strike
+
+Opening Blows remove between 5% and 30% of Life, before the Damage of the Hit is applied.
+
+Opening Blow
+
+A Hit is an Opening Blow if the enemy hit is at or above a life threshold before the damage of the Hit is applied: 65% for Normal enemies, 80% for Magic, 90% for Rare and 95% for Unique.
+
+Before 1.0, Decimating Strike only worked on Hits against Full Life enemies. Opening Blows make it far more reliable when playing in a group or with minions and companions.
+
+3a. Witchbane
+
+Witchbane
+
+
+
+Break enemy Concentration on Hit equal to 100% of Damage Dealt
+Enemies have Maximum Concentration equal to 30% of their Maximum Life
+Enemies regain 10% of Concentration every second if they haven't lost Concentration in the past 5 seconds
+
+Concentration
+
+Enemies have less Cooldown Recovery Rate the lower their Concentration, scaling down to 50% less Cooldown Recovery Rate when Concentration is 0%.
+
+3b. No Mercy
+
+No Mercy
+
+
+
+Deal up to 40% more Damage to Enemies based on their missing Concentration
+
+4a. Obsessive Rituals
+
+Obsessive Rituals
+
+
+
+Grants Skill: 
+Sorcery Ward
+
+50% less Armour and Evasion Rating
+
+Sorcery Ward's Barrier can take Elemental Damage equal to 30% of your Armour and Evasion Rating, up to a maximum of 5,000 as of 1.0 (previously 32,000). Stacking very high Armour and Evasion no longer grows the barrier past that cap.
+
+4b. Ceremonial Ablution
+
+Ceremonial Ablution
+
+
+
+Sorcery Ward's Barrier can also take Physical and Chaos Damage from Hits
+
+5. Zealous Inquisition
+
+Zealous Inquisition
+
+
+
+10% chance for Enemies you Kill to Explode, dealing 100% of their maximum Life as Physical Damage
+Chance is doubled against Undead and Demons

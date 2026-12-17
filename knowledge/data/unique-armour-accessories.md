@@ -1,0 +1,2453 @@
+# Unique armour & accessories (Mobalytics, PoE2 1.0, captured 2026-12-17)
+
+Source: mobalytics.gg/poe-2/database/uniques (armours, amulets, rings, belts). Raw + icon URLs: `raw/mobalytics-unique-armour-accessories.json`. Weapons: `unique-weapons.md`.
+
+## Amulets
+
+- **Idol of Uldurn** (Crimson Amulet) — req - — slug `idol-of-uldurn` (amulets)
+  - implicit: (2-4) Life Regeneration per second
+  - +(60-80) to maximum Life
+  - (20-40)% reduced Presence Area of Effect
+  - +(10-20) to Dexterity
+  - (10-15)% increased Spirit
+  - Skills have +1 to Limit
+- **Igniferis** (Crimson Amulet) — req - — slug `igniferis` (amulets)
+  - implicit: (2-4) Life Regeneration per second
+  - Grants Skill: Level 15 Warmth
+  - +(10-20)% to Fire Resistance
+  - (20-30)% increased Mana Regeneration Rate
+  - 25% increased Light Radius
+  - Life Recovery from Regeneration is not applied
+  - Every 4 seconds, Recover 4 Life for every 0.2 Life Recovery per second from Regeneration
+- **The Everlasting Gaze** (Azure Amulet) — req - — slug `the-everlasting-gaze` (amulets)
+  - implicit: (20-30)% increased Mana Regeneration Rate
+  - Grants Skill: Level 1 Blessing of Lunaris
+  - +(40-60) to maximum Mana
+  - (4-6) Life Regeneration per second
+  - (40-60)% increased Mana Regeneration Rate
+  - Gain (4-6)% of maximum Mana as Extra maximum Energy Shield
+  - Zealot's Oath
+- **Ungil's Harmony** (Azure Amulet) — req - — slug `ungils-harmony` (amulets)
+  - implicit: (20-30)% increased Mana Regeneration Rate
+  - +(30-50) to maximum Life
+  - +(30-50) to maximum Mana
+  - (100-200)% increased Critical Hit Chance
+  - +(60-100) to Stun Threshold
+  - You have no Critical Damage Bonus
+- **Carnage Heart** (Amber Amulet) — req level:8 — slug `carnage-heart` (amulets)
+  - implicit: +(10-15) to Strength
+  - 20% reduced maximum Life
+  - +(10-20) to all Attributes
+  - +(10-20)% to all Elemental Resistances
+  - Leech 25% of Physical Attack Damage as Life
+  - 50% increased Damage while Leeching
+- **Choir of the Storm** (Jade Amulet) — req level:8 — slug `choir-of-the-storm` (amulets)
+  - implicit: +(10-15) to Dexterity
+  - Grants Skill: Level 13 Lightning Bolt
+  - +(50-100)% to Lightning Resistance
+  - Critical Hits Ignore Enemy Monster Lightning Resistance
+  - Trigger Lightning Bolt Skill on Critical Hit
+- **Defiance of Destiny** (Jade Amulet) — req level:8 — slug `defiance-of-destiny` (amulets)
+  - implicit: +(10-15) to Dexterity
+  - (6-10)% increased maximum Life
+  - +(10-20) to Strength
+  - (25-40)% increased Mana Regeneration Rate
+  - Recover (20-30)% of Missing Life before being Hit by an Enemy
+- **Ligurium Talisman** (Lapis Amulet) — req level:8 — slug `ligurium-talisman` (amulets)
+  - implicit: +(10-15) to Intelligence
+  - Grants Skill: Level 9 Self Sacrifice
+  - +(30-40) to maximum Energy Shield
+  - +(30-35) to Spirit
+  - +(20-30) to Intelligence
+  - Life Regeneration is applied to Energy Shield instead
+- **Revered Resin** (Amber Amulet) — req level:8 — slug `revered-resin` (amulets)
+  - implicit: +(10-15) to Strength
+  - +(40-60) to maximum Life
+  - (20-30)% increased Flask Life Recovery rate
+  - Life Flasks gain (0.3-0.5) charges per Second
+- **Stone of Lazhwar** (Lapis Amulet) — req level:8 — slug `stone-of-lazhwar` (amulets)
+  - implicit: +(10-15) to Intelligence
+  - +(50-100) to maximum Mana
+  - (15-25)% increased Cast Speed
+  - (20-30)% increased Mana Cost Efficiency
+  - +5% to Block chance per 10% of maximum Mana you have
+  - Lose 10% of your maximum Mana when you Block
+- **Surefooted Sigil** (Jade Amulet) — req level:8 — slug `surefooted-sigil` (amulets)
+  - implicit: +(10-15) to Dexterity
+  - +(40-60) to maximum Life
+  - +1 metre to Dodge Roll distance
+  - 50% increased Evasion Rating if you've Dodge Rolled Recently
+  - Skills which leap into the air grant Agility when you land
+- **The Pandemonius** (Lapis Amulet) — req level:8 — slug `the-pandemonius` (amulets)
+  - implicit: +(10-15) to Intelligence
+  - Grants Skill: Heart of Ice
+  - +(50-100)% to Cold Resistance
+  - Hits treat Frozen Enemy Monster Elemental Resistance values as inverted
+  - Blind Chilled enemies on Hit
+- **Vile Communion** (Lapis Amulet) — req level:8 — slug `vile-communion` (amulets)
+  - implicit: +(10-15) to Intelligence
+  - +1 to Level of all Chaos Spell Skills
+  - Mana Flasks gain 0.5 charges per Second
+  - When you cast a Spell, set a Mana Flask with greater than 50% of maximum Charges remaining to 50%
+  - That Spell deals 2% more Chaos Damage over Time per Flask Charge removed this way
+  - Consume all Power Charges every 8 seconds to cause Mana Flasks to gain 20 Flask Charges per Power Charge Consumed
+- **Xoph's Blood** (Amber Amulet) — req level:8 — slug `xophs-blood` (amulets)
+  - implicit: +(10-15) to Strength
+  - (10-20)% increased maximum Life
+  - +(50-100)% to Fire Resistance
+  - (10-20)% of Non-Fire Damage is taken as Fire damage
+  - Enemies in your Presence have -25% to Fire Resistance
+  - Avatar of Fire
+- **Nighthowl** (Lunar Amulet) — req level:14 — slug `nighthowl` (amulets)
+  - implicit: +(20-30) to maximum Energy Shield
+  - Grants Skill: Level 11 Shred
+  - Adds (8-13) to (19-25) Cold damage to Attacks
+  - +(40-60) to maximum Life
+  - +(30-42)% to Cold Resistance
+  - Hits that Freeze targets always inflict Bleeding
+  - Every Rage also Grants 2% increased Freeze Buildup
+  - 10% increased Movement Speed while Sprinting
+  - Feral
+- **Rondel of Fragility** (Lunar Amulet) — req level:14 — slug `rondel-of-fragility` (amulets)
+  - implicit: +(20-30) to maximum Energy Shield
+  - Grants Skill: Level 5 Empower Medallion
+  - 10% increased Skill Speed
+  - (12-15)% increased Critical Hit Chance
+  - -10% to all Elemental Resistances
+  - (20-30)% increased Damage
+  - Incubating a New Modifier
+- **Dreadroar** (Bloodstone Amulet) — req level:18 — slug `dreadroar` (amulets)
+  - implicit: +(30-40) to maximum Life
+  - Grants Skill: Level 11 Maul
+  - Adds (8-13) to (17-22) Physical Damage to Attacks
+  - (30-40)% increased Armour
+  - +(60-80) to maximum Life
+  - (30-40)% increased Stun Buildup
+  - Lose all Rage when you use a Warcry to empower 1 additional Attack per 15 Rage Lost
+  - Recover 1% of maximum Life per maximum Rage over 4 seconds when you Warcry while at maximum Rage
+  - Feral
+- **The Anvil** (Bloodstone Amulet) — req level:18 — slug `the-anvil` (amulets)
+  - implicit: +(30-40) to maximum Life
+  - 10% reduced Movement Speed
+  - 10% reduced Skill Speed
+  - (25-50)% increased Armour
+  - 25% increased Block chance
+  - +(5-10)% to maximum Block chance
+- **Yoke of Suffering** (Bloodstone Amulet) — req level:18 — slug `yoke-of-suffering` (amulets)
+  - implicit: +(30-40) to maximum Life
+  - +(10-15)% to all Elemental Resistances
+  - (15-30)% increased Elemental Damage
+  - Enemies take (15-20)% increased Damage for each Elemental Ailment type among
+  - your Ailments on them
+  - (30-40)% reduced Duration of Ignite, Shock and Chill on Enemies
+- **Astramentis** (Stellar Amulet) — req level:24 — slug `astramentis` (amulets)
+  - implicit: +(5-7) to all Attributes
+  - +(50-100) to all Attributes
+  - -4 Physical Damage taken from Attack Hits
+- **Fellflight** (Stellar Amulet) — req level:24 — slug `fellflight` (amulets)
+  - implicit: +(5-7) to all Attributes
+  - Grants Skill: Level 11 Rend
+  - Adds (5-8) to (11-15) Fire damage to Attacks
+  - Adds 1 to (17-21) Lightning damage to Attacks
+  - (30-40)% increased Flammability Magnitude
+  - (20-30)% increased chance to Shock
+  - Gain a Power Charge every 3 seconds while Sprinting
+  - Gain 2 Rage per second while Sprinting
+  - Feral
+- **Fixation of Yix** (Stellar Amulet) — req level:24 — slug `fixation-of-yix` (amulets)
+  - implicit: +(5-7) to all Attributes
+  - Allies in your Presence have (30-50)% increased Critical Hit Chance
+  - Allies in your Presence have (30-50)% increased Critical Damage Bonus
+  - Allies in your Presence have (10-20)% increased Attack Speed
+  - Allies in your Presence have (10-20)% increased Cast Speed
+  - +100 to maximum Life
+  - 50% reduced Presence Area of Effect
+- **Hinekora's Sight** (Stellar Amulet) — req level:24 — slug `hinekoras-sight` (amulets)
+  - implicit: +(5-7) to all Attributes
+  - +(500-1000) to Accuracy Rating
+  - +(500-1000) to Evasion Rating
+  - Cannot be Blinded
+  - Inevitable Attack Critical Hits
+- **Hinekora's Will** (Stellar Amulet) — req level:24 — slug `hinekoras-will` (amulets)
+  - implicit: +(5-7) to all Attributes
+  - Grants Skill: Level 11 Future-Past
+  - +1 to Level of all Spell Skills
+  - (20-30)% of Damage taken Recouped as Life
+  - (20-30)% of Damage taken Recouped as Mana
+  - Skills have 33% chance to not expend their Cooldowns when used
+  - 33% chance for Recouped Life or Mana to have 1000% increased Recoup Speed
+- **Strugglescream** (Stellar Amulet) — req level:24 — slug `strugglescream` (amulets)
+  - implicit: +(5-7) to all Attributes
+  - Can have 3 additional Instilled Modifiers
+- **Beacon of Azis** (Solar Amulet) — req level:30 — slug `beacon-of-azis` (amulets)
+  - implicit: +(10-15) to Spirit
+  - +(60-100) to maximum Mana
+  - +30 to Spirit
+  - 30% increased Light Radius
+  - Critical Hits ignore Enemy Monster Elemental Resistances
+- **Fireflower** (Solar Amulet) — req level:30 — slug `fireflower` (amulets)
+  - implicit: +(10-15) to Spirit
+  - (10-15)% increased Rarity of Items found
+  - +(1-4) to Level of all Fire Skills
+  - (30-40)% increased Mana Regeneration Rate
+  - Take 100 Fire Damage when you Ignite an Enemy
+- **Immaculate Adherence** (Solar Amulet) — req level:30 — slug `immaculate-adherence` (amulets)
+  - implicit: +(10-15) to Spirit
+  - 100% of Damage is taken from Mana before Life
+  - Cannot have Energy Shield
+  - Convert 100% of maximum Energy Shield to maximum Divinity
+  - (0-100)% increased maximum Divinity
+  - 20% reduced maximum Divinity per Corrupted Item Equipped
+  - Skills Cost Divinity instead of Mana or Life
+- **Bonemeld** (Gold Amulet) — req level:35 — slug `bonemeld` (amulets)
+  - implicit: (12-20)% increased Rarity of Items found
+  - +(1-2) to Level of all Minion Skills
+  - +(10-15) to all Attributes
+  - +1% Chance to Block per Undead Minion
+  - Minions Revive (30-50)% slower
+  - +50 to Armour per Undead Minion
+- **Eye of Chayula** (Gold Amulet) — req level:35 — slug `eye-of-chayula` (amulets)
+  - implicit: (12-20)% increased Rarity of Items found
+  - (20-30)% reduced maximum Life
+  - +(10-15) to all Attributes
+  - Cannot be Light Stunned
+- **Serpent's Egg** (Gold Amulet) — req level:35 — slug `serpents-egg` (amulets)
+  - implicit: (12-20)% increased Rarity of Items found
+  - +(10-20) to all Attributes
+  - +(17-23)% to Chaos Resistance
+  - (20-30)% increased Mana Regeneration Rate
+  - Gain an additional Charge when you gain a Charge
+- **Eventide Petals** (Veridical Chain) — req level:52 — slug `eventide-petals` (amulets)
+  - implicit: +(30-40) to maximum Runic Ward
+  - Grants Skill: Level 18 Midnight Zenith
+  - +32 to maximum Runic Ward
+  - 32% increased Critical Hit Chance
+  - +26 to Intelligence
+  - 49% increased Light Radius
+  - Ice Crystals have 2% increased maximum Life per 5% Cold Resistance you have
+- **Reins of the Lord** (Scarlet Pendant) — req level:60 — slug `reins-of-the-lord` (amulets)
+  - implicit: (15-25)% of Skill Mana Costs Converted to Life Costs
+  - (25-50)% increased Armour
+  - +(175-225) to maximum Life
+  - (20-30)% increased Magnitude of Bleeding you inflict
+  - Losing Life causes you to gain that much Corrupted Blood
+  - (25-100)% reduced additional Life Loss from Corrupted Blood
+  - When Corrupted Blood reaches half your maximum Life, remove it to gain Petrified Blood
+
+## Belts
+
+- **Keelhaul** (Linen Belt) — req - — slug `keelhaul` (belts)
+  - implicit: (30-40)% increased Mana Recovery from Flasks
+  - implicit: Has (1-3) Charm Slots
+  - Grants Skill: Level 1 Geyser
+  - 50% reduced Flask Life Recovery rate
+  - 50% reduced Flask Mana Recovery rate
+  - Life Flasks gain (1-2) charges per Second
+  - Mana Flasks gain (1-2) charges per Second
+  - Trigger Geyser Skill when you use a Flask
+- **Meginord's Girdle** (Rawhide Belt) — req - — slug `meginords-girdle` (belts)
+  - implicit: (30-40)% increased Life Recovery from Flasks
+  - implicit: Has (1-3) Charm Slots
+  - +(40-50) to Strength
+  - +(30-45)% to Cold Resistance
+  - 50% increased Flask Charges used
+  - 100% increased Flask Charges gained
+  - Gain (5-30) Rage when any Life Flask effect ends if you have at least 200 Strength
+  - Skills which require Glory generate 10 Glory every
+  - second if you have used a Life Flask Recently
+- **Midnight Braid** (Linen Belt) — req - — slug `midnight-braid` (belts)
+  - implicit: (30-40)% increased Mana Recovery from Flasks
+  - implicit: Has (1-3) Charm Slots
+  - +(30-50) to maximum Mana
+  - +(10-15)% to all Elemental Resistances
+  - 50% of Damage taken Recouped as Mana
+  - Gain Arcane Surge when you use a Mana Flask
+- **Umbilicus Immortalis** (Rawhide Belt) — req - — slug `umbilicus-immortalis` (belts)
+  - implicit: (30-40)% increased Life Recovery from Flasks
+  - implicit: Has (1-3) Charm Slots
+  - +(20-30) to Intelligence
+  - Minions have (20-30)% increased maximum Life
+  - Your Life Flask also applies to your Minions
+  - Life Flasks gain 0.5 charges per Second
+  - Undead Minions cannot be killed
+  - Undead Minions deal 5% less damage per 5% of maximum Life they have missing
+- **Birthright Buckle** (Wide Belt) — req level:14 — slug `birthright-buckle` (belts)
+  - implicit: (20-30)% increased Flask Charges gained
+  - implicit: Has (1-3) Charm Slots
+  - +(100-150) to Armour
+  - (10-15)% reduced Flask Charges used
+  - Life Flasks used while on Low Life apply Recovery Instantly
+  - Mana Flasks used while on Low Mana apply Recovery Instantly
+- **Byrnabas** (Wide Belt) — req level:14 — slug `byrnabas` (belts)
+  - implicit: (20-30)% increased Flask Charges gained
+  - implicit: Has (1-3) Charm Slots
+  - +(40-60) to maximum Mana
+  - +(30-40)% to Lightning Resistance
+  - (7-12) Life Regeneration per second
+  - Cannot be Shocked
+- **The Gnashing Sash** (Wide Belt) — req level:14 — slug `the-gnashing-sash` (belts)
+  - implicit: (20-30)% increased Flask Charges gained
+  - implicit: Has (1-3) Charm Slots
+  - (15-35)% increased Flask Life Recovery rate
+  - +(17-23)% to Chaos Resistance
+  - Lose 5% of maximum Life per second
+  - Life Recovery from Flasks can Overflow Maximum Life
+- **Soul Tether** (Long Belt) — req level:20 — slug `soul-tether` (belts)
+  - implicit: (15-20)% increased Charm Effect Duration
+  - implicit: Has (1-3) Charm Slots
+  - +(40-60) to maximum Energy Shield
+  - +(20-30) to Intelligence
+  - You lose 5% of maximum Energy Shield per second
+  - Excess Life Recovery from Leech is applied to Energy Shield
+- **Goregirdle** (Plate Belt) — req level:24 — slug `goregirdle` (belts)
+  - implicit: +(140-180) to Armour
+  - implicit: Has (1-3) Charm Slots
+  - +(20-30) to Strength
+  - (10-20) Life Regeneration per second
+  - Defend with 200% of Armour
+  - Maximum Physical Damage Reduction is 50%
+- **Infernoclasp** (Plate Belt) — req level:24 — slug `infernoclasp` (belts)
+  - implicit: +(140-180) to Armour
+  - implicit: Has (1-3) Charm Slots
+  - +(100-140) to Armour
+  - +(100-150) to Armour
+  - +(10-20) to Strength
+  - +(3-5)% to Maximum Fire Resistance
+  - +(30-50)% to Fire Resistance
+- **Molten Tenet** (Plate Belt) — req level:24 — slug `molten-tenet` (belts)
+  - implicit: +(140-180) to Armour
+  - implicit: Has (1-3) Charm Slots
+  - Gain 10% of Physical Damage as Extra Fire Damage
+  - +(10-20) to Strength
+  - +(25-50)% to Fire Resistance
+  - +(25-50)% of Armour also applies to Fire Damage
+  - Enemies in your Presence Gain 10% of their Physical Damage as Extra Fire Damage
+  - 10% of Fire Damage prevented Recouped as Life
+- **Solerai's Radiance** (Plate Belt) — req level:24 — slug `solerais-radiance` (belts)
+  - implicit: +(140-180) to Armour
+  - implicit: Has (1-3) Charm Slots
+  - Grants Skill: Level 11 Blazing Glare
+  - +(30-50)% to Fire Resistance
+  - (10-20)% increased Light Radius
+  - Ignites you inflict on Blinded targets deal Damage (80-100)% faster
+  - Targets Blinded by you cannot inflict Damaging Ailments
+- **Ryslatha's Coil** (Ornate Belt) — req level:31 — slug `ryslathas-coil` (belts)
+  - implicit: (15-10)% reduced Charm Charges used
+  - implicit: Has (1-3) Charm Slots
+  - (10-15)% reduced Charm Charges used
+  - +(80-100) to maximum Life
+  - (30-50)% increased Flask Life Recovery rate
+  - (30-40)% more maximum Physical Attack Damage
+  - 30% less minimum Physical Attack Damage
+- **Siegebreaker** (Ornate Belt) — req level:31 — slug `siegebreaker` (belts)
+  - implicit: (15-10)% reduced Charm Charges used
+  - implicit: Has (1-3) Charm Slots
+  - Grants Skill: Level 12 Bunkerbuster
+  - (10-15)% reduced Charm Charges used
+  - +(60-100) to maximum Life
+  - +(20-30) to Strength
+  - Minions have (20-30)% increased maximum Life
+  - Minions Regenerate (1-2)% of maximum Life per second
+  - -1.5 seconds to Minion Revival timer when you cast Bunkerbuster
+- **Coward's Legacy** (Mail Belt) — req level:40 — slug `cowards-legacy` (belts)
+  - implicit: (15-10)% reduced Flask Charges used
+  - implicit: Has (1-3) Charm Slots
+  - (10-15)% reduced Flask Charges used
+  - 5% increased Movement Speed
+  - (-20--10) to Strength
+  - +(20-30) to Dexterity
+  - (30-40)% increased Life and Mana Recovery from Flasks
+  - You are Cursed with Despair
+  - You count as on Low Life
+- **Bijouborne** (Double Belt) — req level:44 — slug `bijouborne` (belts)
+  - implicit: (20-30)% increased Charm Charges gained
+  - implicit: Has (1-3) Charm Slots
+  - Grants Skill: Level 11 Cast on Charm Use
+  - +(50-100) to maximum Mana
+  - (10-50)% reduced Charm Effect Duration
+  - +(15-25) to Dexterity
+  - Has +2 Charm Slots
+- **Headhunter** (Heavy Belt) — req level:50 — slug `headhunter` (belts)
+  - implicit: (20-30)% increased Stun Threshold
+  - implicit: Has (1-3) Charm Slots
+  - +(40-60) to maximum Life
+  - +(10-20) to Strength
+  - +(10-20) to Dexterity
+  - When you kill a Rare monster, you gain its Modifiers for 60 seconds
+- **Waistgate** (Heavy Belt) — req level:50 — slug `waistgate` (belts)
+  - implicit: (20-30)% increased Stun Threshold
+  - implicit: Has (1-3) Charm Slots
+  - +(50-80) to maximum Life
+  - +(50-80) to maximum Mana
+  - (20-30)% increased Flask Life Recovery rate
+  - (20-30)% increased Flask Mana Recovery rate
+  - Life and Mana Flasks can be equipped in either slot
+- **Zerphi's Genesis** (Heavy Belt) — req level:50 — slug `zerphis-genesis` (belts)
+  - implicit: (20-30)% increased Stun Threshold
+  - implicit: Has (1-3) Charm Slots
+  - 50% of Charges consumed by used Charms are granted to your Life Flasks
+  - 50% of Charges consumed by used Life Flasks are granted to your Charms
+  - (25-50)% increased Corrupted Charms effect duration
+  - +(10-30) to Strength
+  - Skills from Corrupted Gems have (15-25)% increased Cost Efficiency during any Flask Effect
+  - Corrupted Blood cannot be inflicted on you
+- **Cat O' Nine Tails** (Utility Belt) — req level:55 — slug `cat-o-nine-tails` (belts)
+  - implicit: 20% of Flask Recovery applied Instantly
+  - implicit: Has (1-3) Charm Slots
+- **Ingenuity** (Utility Belt) — req level:55 — slug `ingenuity` (belts)
+  - implicit: 20% of Flask Recovery applied Instantly
+  - implicit: Has (1-3) Charm Slots
+  - (-20-20)% reduced Charm Charges gained
+  - (-10-10)% reduced Charm Charges used
+  - (20-30)% increased bonuses gained from left Equipped Ring
+  - (20-30)% increased bonuses gained from right Equipped Ring
+- **Mageblood** (Utility Belt) — req level:55 — slug `mageblood` (belts)
+  - implicit: 20% of Flask Recovery applied Instantly
+  - implicit: Has (1-3) Charm Slots
+  - All Mage's Legacies have (25-50)% increased effect per duplicate Mage's Legacy you have
+  - Legacy of Mages Legacy
+  - Legacy of Mages Legacy
+  - Legacy of Mages Legacy
+  - Legacy of Mages Legacy
+- **Darkness Enthroned** (Fine Belt) — req level:62 — slug `darkness-enthroned` (belts)
+  - implicit: Flasks gain (0.25-0.33) charges per Second
+  - implicit: Has (1-3) Charm Slots
+  - Flasks gain 0.17 charges per Second
+  - This item gains bonuses from Socketed Items as though it was a Helmet
+  - (50-100)% increased effect of Socketed Items
+- **Darkness Enthroned (body armour)** (Fine Belt) — req level:62 — slug `darkness-enthroned-body-armour` (belts)
+  - implicit: Flasks gain (0.25-0.33) charges per Second
+  - implicit: Has (1-3) Charm Slots
+  - Flasks gain 0.17 charges per Second
+  - This item gains bonuses from Socketed Items as though it was a Body Armour
+  - (50-100)% increased effect of Socketed Items
+- **Darkness Enthroned (boots)** (Fine Belt) — req level:62 — slug `darkness-enthroned-boots` (belts)
+  - implicit: Flasks gain (0.25-0.33) charges per Second
+  - implicit: Has (1-3) Charm Slots
+  - Flasks gain 0.17 charges per Second
+  - This item gains bonuses from Socketed Items as though it was Boots
+  - (50-100)% increased effect of Socketed Items
+- **Darkness Enthroned (gloves)** (Fine Belt) — req level:62 — slug `darkness-enthroned-gloves` (belts)
+  - implicit: Flasks gain (0.25-0.33) charges per Second
+  - implicit: Has (1-3) Charm Slots
+  - Flasks gain 0.17 charges per Second
+  - This item gains bonuses from Socketed Items as though it was Gloves
+  - (50-100)% increased effect of Socketed Items
+- **Darkness Enthroned (helmet)** (Fine Belt) — req level:62 — slug `darkness-enthroned-helmet` (belts)
+  - implicit: Flasks gain (0.25-0.33) charges per Second
+  - implicit: Has (1-3) Charm Slots
+  - Flasks gain 0.17 charges per Second
+  - This item gains bonuses from Socketed Items as though it was a Helmet
+  - (50-100)% increased effect of Socketed Items
+- **Darkness Enthroned (shield)** (Fine Belt) — req level:62 — slug `darkness-enthroned-shield` (belts)
+  - implicit: Flasks gain (0.25-0.33) charges per Second
+  - implicit: Has (1-3) Charm Slots
+  - Flasks gain 0.17 charges per Second
+  - This item gains bonuses from Socketed Items as though it was a Shield
+  - (50-100)% increased effect of Socketed Items
+- **Shavronne's Satchel** (Fine Belt) — req level:62 — slug `shavronnes-satchel` (belts)
+  - implicit: Flasks gain (0.25-0.33) charges per Second
+  - implicit: Has (1-3) Charm Slots
+  - (20-30)% reduced Flask Life Recovery rate
+  - +(20-30) to Intelligence
+  - (20-30)% increased Flask Charges gained
+  - Life Recovery from Flasks also applies to Energy Shield
+- **Belmund's Bandolier** (Loaded Belt) — req level:65 — slug `belmunds-bandolier` (belts)
+  - implicit: Grenade Skills have +1 Cooldown Use
+  - implicit: Ammunition Skills load (100-150)% increased number of Bolts
+  - implicit: Has (1-3) Charm Slots
+  - Grenade Skills have +1 Cooldown Uses
+  - +(15-25) to Strength and Dexterity
+  - +(200-300) to Armour and Evasion Rating
+  - 25% chance when you Reload an empty clip for that Crossbow skill to not expend Ammunition for 4 seconds
+  - (50-75)% increased Crossbow Reload speed
+
+## Body Armours
+
+- **Apron of Emiran** (Hermit Garb) — req level:1 — slug `apron-of-emiran` (armours)
+  - Grants Skill: Level 1 Guillotine
+  - (100-150)% increased Evasion and Energy Shield
+  - +(50-60) to maximum Life
+  - +(10-20) to Dexterity
+  - Bleeding you inflict is Aggravated
+- **Bramblejack** (Rusted Cuirass) — req level:1 — slug `bramblejack` (armours)
+  - +(60-100) to maximum Life
+  - +(60-100) to Stun Threshold
+  - Cannot Evade Enemy Attacks
+  - 250% of Melee Physical Damage taken reflected to Attacker
+  - Regenerate 5% of maximum Life per second while Surrounded
+- **Bristleboar** (Leather Vest) — req level:1 — slug `bristleboar` (armours)
+  - 50% reduced Evasion Rating
+  - +(40-60) to maximum Life
+  - Every Rage also grants 1 Life Regeneration per second
+  - Gain 5 Rage when Hit by an Enemy
+  - Gain 30 Rage when Critically Hit by an Enemy
+  - +(15-20) to Maximum Rage
+- **Coat of Red** (Chain Mail) — req level:1 — slug `coat-of-red` (armours)
+  - (80-100)% increased Armour and Evasion
+  - +(80-100) to maximum Life
+  - +(75-150) to Stun Threshold
+  - 25% chance to be inflicted with Bleeding when Hit
+- **Enfolding Dawn** (Pilgrim Vestments) — req level:1 — slug `enfolding-dawn` (armours)
+  - (50-100)% increased Armour and Energy Shield
+  - +100 to Spirit
+  - +(10-20)% to all Elemental Resistances
+  - Gain no inherent bonus from Intelligence
+- **Ghostwrithe** (Tattered Robe) — req level:1 — slug `ghostwrithe` (armours)
+  - +100 to maximum Energy Shield
+  - +(29-37)% to Chaos Resistance
+  - 35% of Maximum Life Converted to Energy Shield
+- **Skin of the Loyal** (Garment) — req level:1 — slug `skin-of-the-loyal` (armours)
+  - +(5-40)% to all Elemental Resistances
+  - Elemental Ailment Threshold is increased by Uncapped Chaos Resistance
+  - Armour is increased by Uncapped Fire Resistance
+  - Energy Shield is increased by Uncapped Cold Resistance
+  - Evasion Rating is increased by Uncapped Lightning Resistance
+- **Tabula Rasa** (Garment) — req level:1 — slug `tabula-rasa` (armours)
+  - Has 6 Jewel Sockets (Hidden)
+- **The Wanderer** (Leather Vest) — req level:1 — slug `the-wanderer` (armours)
+  - 20% increased Experience gain
+  - 1% reduced Experience gained per 5 Player levels
+  - Ignore all Movement Penalties from Armour
+  - You cannot increase the Rarity of Items found
+  - +(100-150) to Ailment Threshold
+  - Wayfarer
+- **Blackbraid** (Fur Plate) — req level:4,str:10 — slug `blackbraid` (armours)
+  - +(40-60) to Armour
+  - +(100-150)% of Armour also applies to Elemental Damage
+  - +(5-15) to Strength
+  - +(5-15) to Intelligence
+  - +10% to all Elemental Resistances
+  - +(40-60) to Stun Threshold
+- **Foxshade** (Quilted Vest) — req level:4,dex:10 — slug `foxshade` (armours)
+  - +(80-120) to Evasion Rating
+  - +(20-30) to Dexterity
+  - 20% increased Movement Speed when on Full Life
+  - 100% increased Evasion Rating when on Full Life
+- **Bitterbloom** (Feathered Robe) — req level:5,int:11 — slug `bitterbloom` (armours)
+  - (50-100)% increased Energy Shield
+  - +(50-100) to maximum Mana
+  - 50% increased Energy Shield Recharge Rate
+  - Energy Shield Recharge starts when you use a Mana Flask
+- **Ashrend** (Pathfinder Coat) — req level:11,dex:21 — slug `ashrend` (armours)
+  - Grants Skill: Level 4 Oaksworn Flame
+  - +(40-60) to maximum Life
+  - +(10-20) to Strength
+  - +(30-40)% to Fire Resistance
+  - Cannot be Ignited
+  - -10 Physical Damage taken from Attack Hits
+- **Edyrn's Tusks** (Iron Cuirass) — req level:11,str:21 — slug `edyrns-tusks` (armours)
+  - (120-160)% increased Armour
+  - Cannot be Heavy Stunned while Sprinting
+  - Possessed by Spirit Of The Boar
+  - (15-20) to (25-30) Physical Thorns damage
+- **Gloomform** (Waxed Jacket) — req level:11,int:13,dex:13 — slug `gloomform` (armours)
+  - Grants Skill: Level 4 Shadow Illusion
+  - (100-150)% increased Evasion and Energy Shield
+  - +(10-20) to Dexterity
+  - +(10-20)% to Fire Resistance
+  - 20% reduced Light Radius
+  - Enemies in your Presence are Blinded
+  - Evasion Rating is doubled while Sprinting
+- **The Barrow Dweller** (Rogue Armour) — req level:11,str:13,dex:13 — slug `the-barrow-dweller` (armours)
+  - (60-100)% increased Armour and Evasion
+  - (-20--10)% to Fire Resistance
+  - +50% to Cold Resistance
+  - Damage of Enemies Hitting you is Unlucky while you are on Low Life
+  - 50% chance to Avoid Death from Hits
+- **The Black Doubt** (Hexer's Robe) — req level:11,int:21 — slug `the-black-doubt` (armours)
+  - (60-100)% increased Energy Shield
+  - +(10-30) to Intelligence
+  - +(10-20)% to Cold Resistance
+  - Damage over Time bypasses your Energy Shield
+  - While not on Full Life, Sacrifice 10% of maximum Mana per Second to Recover that much Life
+- **Icetomb** (Mail Vestments) — req level:16,str:17,int:17 — slug `icetomb` (armours)
+  - Grants Skill: Level 5 Arctic Tomb
+  - (120-160)% increased Armour and Energy Shield
+  - +(60-100) to maximum Mana
+  - +(20-30) to Strength
+  - +(20-30) to Intelligence
+  - +75% to Cold Resistance
+- **Necromantle** (Bone Raiment) — req level:16,int:28 — slug `necromantle` (armours)
+  - +(40-60) to maximum Life
+  - +(30-50) to maximum Mana
+  - Minions gain (20-30)% of their maximum Life as Extra maximum Energy Shield
+  - Minions have +(17-23)% to Chaos Resistance
+  - Minions Revive 50% faster
+- **Sands of Silk** (Shrouded Vest) — req level:16,dex:28 — slug `sands-of-silk` (armours)
+  - Grants Skill: Level 5 Sand Blink
+  - (50-100)% increased Evasion Rating
+  - +(50-80) to maximum Mana
+  - +(10-20) to Dexterity
+  - +(10-20) to Intelligence
+  - +(10-15)% to Fire Resistance
+  - (15-30)% increased Cooldown Recovery Rate
+- **Sierran Inheritance** (Marabout Garb) — req level:16,int:17,dex:17 — slug `sierran-inheritance` (armours)
+  - (50-80)% increased Evasion and Energy Shield
+  - -15% to Cold Resistance
+  - +(30-40)% to Lightning Resistance
+  - (15-30)% increased Energy Shield Recharge Rate
+  - All Damage taken from Hits Contributes to Magnitude of Chill inflicted on you
+  - The Effect of Chill on you is reversed
+- **The Road Warrior** (Raider Plate) — req level:16,str:28 — slug `the-road-warrior` (armours)
+  - +(10-15) to all Attributes
+  - +(15-30)% to Fire Resistance
+  - +(15-30)% to Lightning Resistance
+  - (10-15) Life Regeneration per second
+  - Moving while Bleeding doesn't cause you to take extra damage
+- **Titanrot Cataphract** (Maraketh Cuirass) — req level:20,str:34 — slug `titanrot-cataphract` (armours)
+  - Grants Skill: Level 6 Stone Ward
+  - (400-500)% increased Armour
+  - (15-30)% increased Strength
+  - 10% reduced Dexterity
+  - 10% reduced Intelligence
+  - You have no Life Regeneration
+  - Cannot be Light Stunned
+- **Briskwrap** (Rhoahide Coat) — req level:22,dex:37 — slug `briskwrap` (armours)
+  - (60-100)% increased Evasion Rating
+  - Gain Deflection Rating equal to (20-30)% of Evasion Rating
+  - +(20-30) to Dexterity
+  - +(20-30)% to Cold Resistance
+  - Consume a Corpse in your Presence every 3 seconds
+  - 25% chance to gain a Frenzy Charge when you Consume a Corpse
+  - Gain (1-3) Life Flask Charges when you Consume a Corpse
+  - Gain (1-3) Mana Flask Charges when you Consume a Corpse
+- **Cloak of Flame** (Silk Robe) — req level:22,int:37 — slug `cloak-of-flame` (armours)
+  - +(30-50) to maximum Energy Shield
+  - +(30-50)% to Fire Resistance
+  - (30-50)% reduced Ignite Duration on you
+  - 50% of Physical Damage taken as Fire Damage
+  - 25 to 35 Fire Thorns damage
+- **Temporalis** (Silk Robe) — req level:22,int:37 — slug `temporalis` (armours)
+  - +(100-150) to maximum Energy Shield
+  - +(10-20)% to all Elemental Resistances
+  - (5-30)% of Damage taken Recouped as Life
+  - (5-30)% of Damage taken Recouped as Mana
+  - Skills have (-2--1) seconds to Cooldown
+- **Dustbloom** (Studded Vest) — req level:26,dex:43 — slug `dustbloom` (armours)
+  - (100-150)% increased Evasion Rating
+  - +(20-30)% to Cold Resistance
+  - (10-50)% increased Energy Shield Recharge Rate
+  - (10-50)% increased Life and Mana Recovery from Flasks
+  - Gain 1 Fragile Regrowth each second
+  - (10-50)% increased Life and Mana Regeneration Rate
+  - (10-50)% increased speed of Recoup Effects
+- **Pariah's Embrace** (Cloaked Mail) — req level:26,str:25,dex:25 — slug `pariahs-embrace` (armours)
+  - (50-80)% increased Armour and Evasion
+  - +50 to Spirit
+  - +(10-15) to all Attributes
+  - (10-15) Life Regeneration per second
+  - (20-40)% increased Mana Cost Efficiency
+- **Wandering Reliquary** (Steel Plate) — req level:27,str:45 — slug `wandering-reliquary` (armours)
+  - (50-100)% increased Armour
+  - +(40-60) to maximum Mana
+  - +(10-20) to Strength
+  - +(60-80) to Stun Threshold
+  - 50% of Physical Damage prevented Recouped as Life
+- **Husk of Dreams** (Shaman Mantle) — req level:28,str:26,int:26 — slug `husk-of-dreams` (armours)
+  - (100-150)% increased Armour and Energy Shield
+  - -10% to Fire Resistance
+  - +(13-17)% to Chaos Resistance
+  - (20-30)% increased Flask Charges gained
+  - 50% less Flask Charges used
+- **Prayers for Rain** (Keth Raiment) — req level:28,int:47 — slug `prayers-for-rain` (armours)
+  - (60-100)% increased Energy Shield
+  - +(10-15) to Intelligence
+  - +(10-20)% to Lightning Resistance
+  - 30% slower start of Energy Shield Recharge
+  - Energy Shield Recharge is not interrupted by Damage if Recharge began Recently
+- **Reverie** (Shaman Mantle) — req level:28,str:26,int:26 — slug `reverie` (armours)
+  - Grants Skill: Level 8 Rite of Restoration
+  - (100-150)% increased Armour and Energy Shield
+  - -10% to Fire Resistance
+  - +(17-23)% to Chaos Resistance
+  - Cannot use Life Flasks; Non-Unique Life Flasks apply their Effects constantly; Recovery from Life Flasks cannot be Instant; Recovery from your Life Flasks cannot be applied to anything other than you
+  - (40-60)% less Life Flask Recovery
+- **The Dancing Mirage** (Wayfarer Jacket) — req level:28,int:26,dex:26 — slug `the-dancing-mirage` (armours)
+  - (150-200)% increased Evasion and Energy Shield
+  - +(20-30)% to Lightning Resistance
+  - 20% less Damage taken if you have not been Hit Recently
+  - 100% increased Evasion Rating if you have been Hit Recently
+- **Vow of Naoma** (Wayfarer Jacket) — req level:28,int:26,dex:26 — slug `vow-of-naoma` (armours)
+  - Grants Skill: Level 8 Dancing Mirages
+  - (150-200)% increased Evasion and Energy Shield
+  - +(20-30)% to Lightning Resistance
+  - 20% less Damage taken if you have not been Hit Recently
+  - 100% increased Evasion Rating if you have been Hit Recently
+- **Belly of the Beast** (Explorer Armour) — req level:33,str:31,dex:31 — slug `belly-of-the-beast` (armours)
+  - (100-150)% increased Armour and Evasion
+  - +(100-150) to maximum Life
+  - +(100-150) to Stun Threshold
+  - Life Recovery from Flasks can Overflow Maximum Life
+  - Life Recovery from Flasks is instant
+  - (25-30) to (35-40) Physical Thorns damage
+- **Kingsguard** (Full Plate) — req level:33,str:54 — slug `kingsguard` (armours)
+  - +(60-100) to maximum Life
+  - +(40-60) to maximum Mana
+  - +(10-15)% to all Elemental Resistances
+  - 25% reduced Endurance Charge Duration
+  - Recover 5% of maximum Life for each Endurance Charge consumed
+- **Redflare Conduit** (Anchorite Garb) — req level:33,int:31,dex:31 — slug `redflare-conduit` (armours)
+  - (80-100)% increased Evasion and Energy Shield
+  - +(50-70) to maximum Mana
+  - +(20-30)% to Lightning Resistance
+  - +3 to Maximum Power Charges
+  - 20% chance to gain a Power Charge on Hit
+  - Lose all Power Charges on reaching maximum Power Charges
+  - Shocks you when you reach maximum Power Charges
+- **Tetzlapokal's Desire** (Votive Raiment) — req level:33,int:54 — slug `tetzlapokals-desire` (armours)
+  - (100-150)% increased Energy Shield
+  - +(20-30) to Strength
+  - +(20-30) to Intelligence
+  - +(17-23)% to Chaos Resistance
+  - Life Recharges
+- **The Biting Gale** (Full Plate) — req level:33,str:54 — slug `the-biting-gale` (armours)
+  - (70-100)% increased Armour
+  - +(60-80) to maximum Life
+  - +(10-15)% to all Elemental Resistances
+  - Deflect all Hits you take while you have Endurance Charges
+  - -10% to amount of Damage Prevented by Deflection
+  - Lose 1 Endurance Charge when you take Damage from a Deflected Hit
+- **The Rat Cage** (Scout's Vest) — req level:33,dex:54 — slug `the-rat-cage` (armours)
+  - (100-150)% increased Evasion Rating
+  - +300 to maximum Life
+  - 25% reduced Attribute Requirements
+  - 100% of Fire Damage from Hits taken as Physical Damage
+- **Quatl's Molt** (Serpentscale Coat) — req level:36,dex:59 — slug `quatls-molt` (armours)
+  - Grants Skill: Level 10 Serpent Bearer
+  - (60-80)% increased Evasion Rating
+  - Gain Deflection Rating equal to (40-60)% of Evasion Rating
+  - +(60-80) to maximum Life
+  - +(17-31)% to Chaos Resistance
+  - (10-20) Life Regeneration per second
+  - Cannot be Poisoned
+- **Soul Mantle** (Sacrificial Mantle) — req level:36,str:33,int:33 — slug `soul-mantle` (armours)
+  - (80-120)% increased Armour and Energy Shield
+  - +75 to Spirit
+  - +10 to Strength
+  - +15 to Intelligence
+  - +1 to maximum number of Summoned Totems
+  - Inflicts a random Curse on you when your Totems die, ignoring Curse limit
+- **Doryani's Prototype** (Scale Mail) — req level:37,str:34,dex:34 — slug `doryanis-prototype` (armours)
+  - (50-100)% increased Armour and Evasion
+  - +(60-80) to maximum Life
+  - +100% of Armour also applies to Lightning Damage
+  - Enemies in your Presence have Lightning Resistance equal to yours
+  - Lightning Resistance does not affect Lightning damage taken
+- **Greed's Embrace** (Vaal Cuirass) — req level:37,str:60 — slug `greeds-embrace` (armours)
+  - 50% increased Strength Requirement
+  - 20% reduced Movement Speed
+  - (100-150)% increased Armour
+  - (30-50)% increased Rarity of Items found
+  - +(20-30)% to Fire Resistance
+- **The Covenant** (Altar Robe) — req level:40,int:65 — slug `the-covenant` (armours)
+  - Grants Skill: Level 10 Life Remnants
+  - (100-150)% increased Energy Shield
+  - +(100-150) to maximum Life
+  - Skills Gain 100% of Mana Cost as Extra Life Cost
+  - 10% of Spell Damage Leeched as Life
+- **Loreweave** (Ornate Ringmail) — req level:43,str:45,int:45 — slug `loreweave` (armours)
+  - Random Unique Ring Modifiers
+- **Gloamgown** (Elementalist Robe) — req level:45,int:72 — slug `gloamgown` (armours)
+  - (100-140)% increased Energy Shield
+  - +(30-40) to Spirit
+  - +(25-35)% to Cold Resistance
+  - 1000% increased Energy Shield Recharge Rate
+  - Your base Energy Shield Recharge Delay is 10 seconds
+- **Irongrasp** (Knight Armour) — req level:45,str:41,dex:41 — slug `irongrasp` (armours)
+  - (100-150)% increased Armour and Evasion
+  - +100 to Strength
+  - +(100-150) to Stun Threshold
+  - Iron Grip
+  - Iron Will
+- **Perfidy** (Knight Armour) — req level:45,str:41,dex:41 — slug `perfidy` (armours)
+  - (300-450)% increased Armour and Evasion
+  - (10-30)% chance to Avoid Physical Damage from Hits
+  - (10-30)% chance to Avoid Fire Damage from Hits
+  - (10-30)% chance to Avoid Cold Damage from Hits
+  - (10-30)% chance to Avoid Lightning Damage from Hits
+  - (10-30)% chance to Avoid Chaos Damage from Hits
+  - Enemies in your Presence are Intimidated
+- **The Mutable Star** (Cleric Vestments) — req level:45,str:41,int:41 — slug `the-mutable-star` (armours)
+  - (100-150)% increased Armour and Energy Shield
+  - (50-100)% increased Energy Shield Recharge Rate
+  - (25-35) Life Regeneration per second
+  - (30-50)% reduced Duration of Bleeding on You
+  - (30-50)% reduced Ignite Duration on you
+  - Defend against Hits as though you had 1% more Armour per 1% current Energy Shield
+- **The Sunken Vessel** (Knight Armour) — req level:45,str:41,dex:41 — slug `the-sunken-vessel` (armours)
+  - (120-180)% increased Armour and Evasion
+  - +(80-120) to maximum Life
+  - 30% reduced Life Recovery rate
+  - 33% chance to avoid Projectiles
+  - Physical Damage of Enemies Hitting you is Unlucky
+  - Convert All Armour to Evasion Rating
+- **Widow's Reign** (Knight Armour) — req level:45,str:41,dex:41 — slug `widows-reign` (armours)
+  - (100-150)% increased Armour and Evasion
+  - +(100-150) to maximum Life
+  - +(17-23)% to Chaos Resistance
+  - +(200-300) to Ailment Threshold
+  - Life that would be lost by taking Damage is instead Reserved
+  - until you take no Damage to Life for 3 seconds
+- **Lightning Coil** (Ancestral Mail) — req level:50,str:44,dex:44 — slug `lightning-coil` (armours)
+  - Grants Skill: Level 12 Valako's Charge
+  - (80-120)% increased Armour and Evasion
+  - +(80-100) to maximum Life
+  - +(20-30) to Dexterity
+  - (-40--30)% to Lightning Resistance
+  - (30-50)% of Physical damage from Hits taken as Lightning damage
+- **The Leviathan** (Chieftain Cuirass) — req level:50,str:80 — slug `the-leviathan` (armours)
+  - (150-300)% increased Armour
+  - +30 to Spirit
+  - +(35-50)% to Fire and Cold Resistances
+  - Gain 1 Leviathan Scale every 4 seconds
+  - Gain 3 Leviathan Scales for each Endurance Charge you consume
+  - You have no Lightning Resistance
+- **Queen of the Forest** (Smuggler Coat) — req level:51,dex:82 — slug `queen-of-the-forest` (armours)
+  - (250-300)% increased Evasion Rating
+  - (-15--10)% to Fire Resistance
+  - +(25-30)% to Cold Resistance
+  - +(10-15)% to Lightning Resistance
+  - Increases Movement Speed by 25%, plus 1% per 600 Evasion Rating, up to a maximum of 75%
+  - Other Modifiers to Movement Speed except for Sprinting do not apply
+- **Sorrowshroud** (Ascetic Garb) — req level:51,int:45,dex:45 — slug `sorrowshroud` (armours)
+  - (180-240)% increased Evasion and Energy Shield
+  - +(20-30) to Dexterity
+  - (30-50)% increased Critical Hit chance with Ambushing Skills
+  - Shades cannot be damaged by enemies while you have no Equipped Helmet
+  - Shade duration is infinite
+- **Waveshaper** (Tideseer Mantle) — req level:51,str:45,int:45 — slug `waveshaper` (armours)
+  - +(100-200) to maximum Energy Shield
+  - +(20-40) to Spirit
+  - +(25-35)% to Fire Resistance
+  - +(25-35)% to Cold Resistance
+  - Increases and Reductions to Mana Regeneration Rate also
+  - apply to Energy Shield Recharge Rate
+  - Gain (30-50)% of Maximum Mana as Armour
+- **Couture of Crimson** (Gilded Vestments) — req level:54,str:48,int:48 — slug `couture-of-crimson` (armours)
+  - (50-100)% increased Armour and Energy Shield
+  - (10-15)% increased maximum Life
+  - (40-60)% reduced Duration of Bleeding on You
+  - Life Leech can Overflow maximum Life
+- **The Fallen Formation** (Lamellar Mail) — req level:54,str:48,dex:48 — slug `the-fallen-formation` (armours)
+  - implicit: (15-20)% increased Cooldown Recovery Rate
+  - Grants Skill: Level 13 Enduring Legacy
+  - (90-125)% increased Armour and Evasion
+  - +60 to Spirit
+  - +(10-20) to Strength and Dexterity
+  - (8-12) Life Regeneration per second
+  - Allies in your Presence Regenerate Life equal to (2-4)% of your maximum Life per second
+  - Allies in your Presence Regenerate Mana equal to (2-4)% of your maximum Mana per second
+- **Yriel's Fostering** (Strider Vest) — req level:54,dex:86 — slug `yriels-fostering` (armours)
+  - implicit: (15-20)% increased Effect of your Mark Skills
+  - (100-150)% increased Evasion Rating
+  - +(80-120) to maximum Life
+  - +(10-30) to Spirit
+  - (40-60)% reduced Duration of Bleeding on You
+  - (40-60)% reduced Poison Duration on you
+  - You can have two Companions of different types
+- **Daresso's Defiance** (Gladiator Armour) — req level:58,str:51,dex:51 — slug `daressos-defiance` (armours)
+  - implicit: Generate 1 Glory when Hit by an Enemy
+  - (120-160)% increased Armour and Evasion
+  - +(10-20) to Strength and Dexterity
+  - Gain 1 Daresso's Dance whenever you Consume a Frenzy Charge
+  - Lose 1 Daresso's Dance when you take damage from a Hit
+  - +5% of Armour also applies to Elemental Damage per 5% Chance to Deflect that Hit
+- **The Brass Dome** (Champion Cuirass) — req level:58,str:92 — slug `the-brass-dome` (armours)
+  - implicit: Grants (10-15)% of this item's Armour to Allies in your Presence
+  - (500-600)% increased Armour
+  - (-10--5)% to all Maximum Elemental Resistances
+  - +(200-300) to Stun Threshold
+  - Take no Extra Damage from Critical Hits
+- **Vis Mortis** (Scholar's Raiment) — req level:58,int:92 — slug `vis-mortis` (armours)
+  - (70-100)% increased Energy Shield
+  - +(70-100) to maximum Mana
+  - Minions have 50% reduced maximum Life
+  - Minions have Unholy Might
+- **Voll's Protector** (Plated Vestments) — req level:59,str:52,int:52 — slug `volls-protector` (armours)
+  - (150-200)% increased Armour and Energy Shield
+  - 25% reduced maximum Mana
+  - +(13-17)% to Chaos Resistance
+  - 25% chance to gain a Power Charge on Critical Hit
+- **Cloak of Defiance** (Havoc Raiment) — req level:61,int:113 — slug `cloak-of-defiance` (armours)
+  - implicit: Offering Skills have (20-30)% increased Buff effect
+  - (50-100)% increased Energy Shield
+  - +(100-150) to maximum Mana
+  - (50-100)% increased Mana Regeneration Rate
+  - 50% of Damage is taken from Mana before Life
+- **Geofri's Sanctuary** (Revered Vestments) — req level:61,str:62,int:62 — slug `geofris-sanctuary` (armours)
+  - implicit: Immune to Curses
+  - +1% to all Maximum Elemental Resistances
+  - (150-200)% increased Armour
+  - +(10-20)% to all Elemental Resistances
+  - Your maximum Energy Shield is equal to (200-300)% of your Strength
+  - Maximum Energy Shield cannot be Converted
+  - Regenerate 2 Life per second for every 10 Intelligence
+  - Zealot's Oath
+- **The Auspex** (Exquisite Vest) — req level:61,dex:113 — slug `the-auspex` (armours)
+  - implicit: Ignore all Movement Penalties from Armour
+  - Grants Skill: Level 20 Mist Raven
+  - 223% increased Evasion Rating
+  - +109 to maximum Life
+  - 100% increased Attribute Requirements
+  - Chance to Deflect is Lucky while on Low Life
+  - Enemies in your Presence gain 1 Gruelling Madness each second
+- **The Coming Calamity** (Heroic Armour) — req level:61,str:62,dex:62 — slug `the-coming-calamity` (armours)
+  - implicit: Banner Skills have (12-20)% increased Aura Magnitudes
+  - Grants Skill: Level 14 Herald of Ash
+  - Grants Skill: Level 14 Herald of Ice
+  - Grants Skill: Level 14 Herald of Thunder
+  - +(30-40)% to all Elemental Resistances
+  - Enemies in your Presence have no Elemental Resistances
+  - Herald Skills deal (50-100)% increased Damage
+- **The Unleashed** (Revered Vestments) — req level:61,str:62,int:62 — slug `the-unleashed` (armours)
+  - implicit: Immune to Curses
+  - +1% to all Maximum Elemental Resistances
+  - 183% increased Armour and Energy Shield
+  - 100% increased Spell Damage
+  - +17 to Strength and Intelligence
+  - 17% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half
+  - Lose all Runic Bindings when you Shapeshift to gain an equal amount of Unbound Potential
+  - Gain 1 Runic Binding on Hit with Spells, no more than once each second
+- **Zerphi's Serape** (Reckoner Jacket) — req level:61,int:62,dex:62 — slug `zerphis-serape` (armours)
+  - implicit: Gain 1 Tailwind when you enter Stealth
+  - (210-270)% increased Evasion and Energy Shield
+  - Lose 1% of maximum Life per second while you have a Soul
+  - Life Regeneration can Overflow Maximum Life
+  - (0-50)% less Life Regeneration Rate
+  - (2-4)% increased Life Regeneration rate per Soul
+  - Soul Eater
+- **Atziri's Splendour** (Sacrificial Regalia) — req level:65,str:72,int:72,dex:72 — slug `atziris-splendour` (armours)
+  - implicit: +1 to Level of all Corrupted Skill Gems
+  - (200-300)% increased Armour
+  - +(10-20)% to all Elemental Resistances
+  - Skills from Corrupted Gems have 50% of Mana Costs Converted to Life Costs
+  - Has no Attribute Requirements
+- **Morior Invictus** (Grand Regalia) — req level:65,str:41,int:41,dex:41 — slug `morior-invictus` (armours)
+  - Sockets: S S S S
+  - (300-400)% increased Armour, Evasion and Energy Shield
+- **Morior Invictus (all resistances)** (Grand Regalia) — req level:65,str:41,int:41,dex:41 — slug `morior-invictus-all-resistances` (armours)
+  - Sockets: S S S S
+  - +(8-10)% to all Elemental Resistances per Socket filled
+- **Morior Invictus (attributes)** (Grand Regalia) — req level:65,str:41,int:41,dex:41 — slug `morior-invictus-attributes` (armours)
+  - Sockets: S S S S
+  - +(5-7) to all Attributes per Socket filled
+- **Morior Invictus (chaos resistance)** (Grand Regalia) — req level:65,str:41,int:41,dex:41 — slug `morior-invictus-chaos-resistance` (armours)
+  - Sockets: S S S S
+  - +(10-13)% to Chaos Resistance per Socket filled
+- **Morior Invictus (global defences)** (Grand Regalia) — req level:65,str:41,int:41,dex:41 — slug `morior-invictus-global-defences` (armours)
+  - Sockets: S S S S
+  - (9-12)% increased Global Defences per Socket filled
+- **Morior Invictus (life regeneration)** (Grand Regalia) — req level:65,str:41,int:41,dex:41 — slug `morior-invictus-life-regeneration` (armours)
+  - Sockets: S S S S
+  - (8-12) Life Regeneration per second per Socket filled
+- **Morior Invictus (life)** (Grand Regalia) — req level:65,str:41,int:41,dex:41 — slug `morior-invictus-life` (armours)
+  - Sockets: S S S S
+  - +(45-60) to maximum Life per Socket filled
+- **Morior Invictus (mana)** (Grand Regalia) — req level:65,str:41,int:41,dex:41 — slug `morior-invictus-mana` (armours)
+  - Sockets: S S S S
+  - +(50-60) to maximum Mana per Socket filled
+- **Morior Invictus (reduced crit damage)** (Grand Regalia) — req level:65,str:41,int:41,dex:41 — slug `morior-invictus-reduced-crit-damage` (armours)
+  - Sockets: S S S S
+  - Hits against you have (15-20)% reduced Critical Damage Bonus per Socket filled
+- **Morior Invictus (spirit)** (Grand Regalia) — req level:65,str:41,int:41,dex:41 — slug `morior-invictus-spirit` (armours)
+  - Sockets: S S S S
+  - +(10-14) to Spirit per Socket filled
+- **Morior Invictus (stun threshold)** (Grand Regalia) — req level:65,str:41,int:41,dex:41 — slug `morior-invictus-stun-threshold` (armours)
+  - Sockets: S S S S
+  - +(70-90) to Stun Threshold per Socket filled
+- **Pragmatism** (Maji Platemail) — req level:65,str:67,dex:67 — slug `pragmatism` (armours)
+  - (200-260)% increased Armour and Evasion
+  - +(10-20)% to all Elemental Resistances
+  - +17% to Chaos Resistance
+  - +(1-3) Charm Slots
+  - Charms cannot be Used
+  - Grants Wildwood Empowerment Bonuses based on your Charms
+- **Kaom's Heart** (Conqueror Plate) — req level:67,str:121 — slug `kaoms-heart` (armours)
+  - implicit: Intimidate enemies when they Hit you
+  - +1500 to maximum Life
+  - You have no Spirit
+- **Sacrosanctum** (Corvus Mantle) — req level:67,str:67,int:67 — slug `sacrosanctum` (armours)
+  - implicit: Temporary Minion Skills have +(1-2) to Limit of Minions summoned
+  - (80-120)% increased Armour and Energy Shield
+  - +(20-30) to Strength
+  - +(20-30) to Intelligence
+  - +(17-23)% to Chaos Resistance
+  - (10-20)% of Damage taken Recouped as Life
+  - Damage taken Recouped as Life is also Recouped as Energy Shield
+- **Silks of Veneration** (Arcane Raiment) — req level:67,int:121 — slug `silks-of-veneration` (armours)
+  - implicit: +1 to maximum number of Elemental Infusions
+  - (150-200)% increased Energy Shield
+  - +(30-50) to Spirit
+  - +(20-30) to Intelligence
+  - (30-50)% increased Energy Shield Recharge Rate
+  - Current Energy Shield also grants Elemental Damage reduction
+- **Decree of Loyalty** (Ancient Mail) — req level:70,str:67,int:67 — slug `decree-of-loyalty` (armours)
+  - (200-300)% increased Armour and Energy Shield
+  - +(15-25) to Strength and Intelligence
+  - +(1-5)% to Maximum Chaos Resistance
+  - Convert 1% of maximum Life to twice as much Armour per 1% Chaos Resistance above 0%
+  - Defend with (150-200)% of Armour while you have Energy Shield
+  - Damage over Time cannot bypass your Energy Shield
+- **Forgotten Warden** (Primal Markings) — req level:70,int:67,dex:67 — slug `forgotten-warden` (armours)
+  - Grants Skill: Level 16 Spirit Vessel
+  - +(70-100) to Deflection Rating per 50 missing Energy Shield
+  - (200-300)% increased Evasion and Energy Shield
+  - +(20-30) to Dexterity
+  - Companions have (30-50)% increased maximum Life
+  - (10-15)% of Damage from Deflected Hits is taken from Damageable Companion's Life before you
+- **Cospri's Will** (Assassin Garb) — req level:73,int:67,dex:67 — slug `cospris-will` (armours)
+  - Grants Skill: Level 17 Withering Presence
+  - (150-200)% increased Evasion and Energy Shield
+  - +(23-29)% to Chaos Resistance
+  - Curses you inflict have infinite Duration
+  - Curses you inflict can affect Hexproof Enemies
+  - Withered you inflict has infinite Duration
+- **Hyrri's Ire** (Adorned Coat) — req level:73,dex:121 — slug `hyrris-ire` (armours)
+  - implicit: You are Immune to Bleeding
+  - (100-150)% increased Evasion Rating
+  - Gain (10-20)% of Damage as Extra Cold Damage
+  - +(30-40) to Dexterity
+  - 25% increased Freeze Duration on Enemies
+  - Evasion Rating is doubled if you have not been Hit Recently
+
+## Boots
+
+- **Legionstride** (Rough Greaves) — req level:1 — slug `legionstride` (armours)
+  - +(50-70) to Armour
+  - +(50-70) to Stun Threshold
+  - +10% to Block chance
+  - -10 Physical damage taken from Projectile Attacks
+  - 100% increased Block chance while Sprinting
+  - 20% increased Movement Speed while Sprinting
+- **Luminous Pace** (Straw Sandals) — req level:1 — slug `luminous-pace` (armours)
+  - 10% increased Movement Speed
+  - +(20-30) to maximum Energy Shield
+  - +(5-10) to Intelligence
+  - (20-30)% reduced Energy Shield Recharge Rate
+  - 100% faster start of Energy Shield Recharge
+- **Seven-League Step** (Featherweight Boots) — req level:1 — slug `seven-league-step` (armours)
+  - 40% increased Movement Speed
+- **Nightwalker** (Frayed Shoes) — req level:5,int:7,dex:7 — slug `nightwalker` (armours)
+  - Grants Skill: Level 2 Shadowstep
+  - 10% increased Movement Speed
+  - +(20-30) to Evasion Rating
+  - +(15-25) to maximum Energy Shield
+  - (20-30)% increased Damage with Ambushing Skills
+  - 10% increased Movement Speed while in Stealth
+- **The Knight-errant** (Mail Sabatons) — req level:6,str:7,dex:7 — slug `the-knight-errant` (armours)
+  - 10% increased Movement Speed
+  - (60-100)% increased Armour and Evasion
+  - Gain 1 Valour for every metre travelled
+  - Alternating every 5 seconds:
+  - 100% increased Armour
+  - 100% increased Evasion Rating
+  - +(30-50) to Stun and Ailment Threshold
+- **Briarpatch** (Laced Boots) — req level:11,dex:17 — slug `briarpatch` (armours)
+  - (10-20)% increased Movement Speed
+  - +(40-60) to maximum Life
+  - +(60-80) to Stun Threshold
+  - +25% to Thorns Critical Hit Chance
+  - (10-15) to (20-25) Physical Thorns damage
+- **Corpsewade** (Iron Greaves) — req level:11,str:17 — slug `corpsewade` (armours)
+  - Grants Skill: Level 13 Decompose
+  - Grants Skill: Level 13 Decompose
+  - 10% increased Movement Speed
+  - (30-50)% increased Armour
+  - +(5-10) to Strength
+  - Grants Skill: Decompose
+  - Trigger Decompose every 1.2 metres travelled
+- **Wanderlust** (Wrapped Sandals) — req level:11,int:17 — slug `wanderlust` (armours)
+  - 20% increased Movement Speed
+  - +(10-20) to maximum Energy Shield
+  - +5 to Dexterity
+  - Your speed is unaffected by Slows
+- **Beetlebite** (Threaded Shoes) — req level:16,int:14,dex:14 — slug `beetlebite` (armours)
+  - Grants Skill: Level 5 Beetle Swarm
+  - (15-20)% increased Movement Speed
+  - (60-120)% increased Evasion and Energy Shield
+  - Adds (5-7) to (10-14) Physical Damage to Attacks
+  - Aggravate Bleeding on Enemies when they Enter your Presence
+  - 50% chance to Knock Back Bleeding Enemies with Hits
+- **Bones of Ullr** (Lattice Sandals) — req level:16,int:23 — slug `bones-of-ullr` (armours)
+  - (5-15)% increased Movement Speed
+  - (40-60)% increased Energy Shield
+  - +(20-40) to maximum Life
+  - +(20-40) to maximum Mana
+  - (20-30)% increased Reservation Efficiency of Skills which create Undead Minions
+- **Darkray Vectors** (Braced Sabatons) — req level:16,str:14,dex:14 — slug `darkray-vectors` (armours)
+  - (50-100)% increased Armour and Evasion
+  - +(20-30)% to Lightning Resistance
+  - 25% reduced Light Radius
+  - 5% increased Movement Speed per Frenzy Charge
+  - +1 to Maximum Frenzy Charges
+- **Gamblesprint** (Embossed Boots) — req level:16,dex:23 — slug `gamblesprint` (armours)
+  - (100-140)% increased Evasion Rating
+  - (10-15)% increased Rarity of Items found
+  - +(10-15) to Dexterity
+  - +(15-25)% to Lightning Resistance
+  - Gain 0% to 40% increased Movement Speed at random when Hit, until Hit again
+- **Ghostmarch** (Threaded Shoes) — req level:16,int:14,dex:14 — slug `ghostmarch` (armours)
+  - 15% increased Movement Speed
+  - (100-150)% increased Evasion and Energy Shield
+  - +(30-50) to maximum Mana
+  - +(17-23)% to Chaos Resistance
+  - Dodge Roll passes through Enemies
+- **The Infinite Pursuit** (Bronze Greaves) — req level:16,str:23 — slug `the-infinite-pursuit` (armours)
+  - Grants Skill: Level 5 Bonespear Field
+  - 15% increased Movement Speed
+  - (100-150)% increased Armour
+  - +(80-100) to maximum Life
+  - (10-20)% increased Hazard Critical Hit Chance
+  - 50% increased Hazard Critical Damage Bonus
+- **Wake of Destruction** (Secured Leggings) — req level:16,str:14,int:14 — slug `wake-of-destruction` (armours)
+  - 10% increased Movement Speed
+  - (30-60)% increased Armour and Energy Shield
+  - Adds 1 to (30-50) Lightning damage to Attacks
+  - Drop Shocked Ground while moving, lasting 8 seconds
+- **Trampletoe** (Trimmed Greaves) — req level:27,str:38 — slug `trampletoe` (armours)
+  - 20% increased Movement Speed
+  - (50-100)% increased Armour
+  - 50% increased Attribute Requirements
+  - Deal 30% of Overkill damage to enemies within 2 metres of the enemy killed
+- **Wondertrap** (Silk Slippers) — req level:27,int:38 — slug `wondertrap` (armours)
+  - (10-20)% increased Movement Speed
+  - +(30-50) to maximum Energy Shield
+  - +(10-20) to Strength
+  - +(10-20) to Dexterity
+  - +(10-20) to Intelligence
+  - 50% increased Rarity of Items found when on Low Life
+- **Thunderstep** (Studded Boots) — req level:28,dex:39 — slug `thunderstep` (armours)
+  - Grants Skill: Level 8 Thunderous Impact
+  - (15-25)% increased Movement Speed
+  - (80-100)% increased Evasion Rating
+  - +(3-5)% to Maximum Lightning Resistance
+  - +(30-50)% to Lightning Resistance
+  - Skills which leap into the air Trigger Thunderous Impact when you land
+- **Birth of Fury** (Stone Greaves) — req level:33,str:45 — slug `birth-of-fury` (armours)
+  - Grants Skill: Level 9 Flamewalker
+  - 20% increased Movement Speed
+  - +(40-60) to Armour
+  - +(40-60) to maximum Life
+  - +(20-30)% to Fire Resistance
+  - +25% of Armour also applies to Fire Damage
+  - Flammability cannot be inflicted on you
+- **Bushwhack** (Lizardscale Boots) — req level:33,dex:45 — slug `bushwhack` (armours)
+  - (15-25)% increased Movement Speed
+  - (50-80)% increased Evasion Rating
+  - +(10-20) to Dexterity
+  - Physical Damage is Pinning
+- **Obern's Bastion** (Stacked Sabatons) — req level:33,str:26,dex:26 — slug `oberns-bastion` (armours)
+  - Grants Skill: Level 9 Bastion of Light
+  - (150-200)% increased Armour and Evasion
+  - (20-25) Life Regeneration per second
+  - 200% increased Stun Recovery
+  - (30-50)% reduced Chill Duration on you
+  - (30-50)% reduced Freeze Duration on you
+  - (30-50)% reduced Shock duration on you
+- **Powertread** (Hunting Shoes) — req level:33,int:26,dex:26 — slug `powertread` (armours)
+  - Grants Skill: Level 9 Power Leylines
+  - (15-20)% increased Movement Speed
+  - (60-80)% increased Evasion and Energy Shield
+  - +(10-20) to Intelligence
+  - +1 to Maximum Power Charges
+  - 20% chance when you spawn a Remnant for it to
+  - be a Power Charge Remnant instead
+- **Windscream** (Feathered Sandals) — req level:33,int:45 — slug `windscream` (armours)
+  - (15-20)% increased Movement Speed
+  - (50-100)% increased Energy Shield
+  - +(10-20) to Intelligence
+  - Curse Skills have (10-20)% increased Cast Speed
+  - Curses have no Activation Delay
+  - Whispers of Doom
+- **Shankgonne** (Covered Sabatons) — req level:45,str:34,dex:34 — slug `shankgonne` (armours)
+  - Grants Skill: Level 11 Black Powder Blitz
+  - (80-100)% increased Armour and Evasion
+  - (10-20)% increased Rarity of Items found
+  - +(15-25)% to Fire Resistance
+  - Gain Deflection Rating equal to 20% of Armour
+  - +(200-300) to Stun Threshold
+  - You cannot Sprint
+- **Torchoak Step** (Reefsteel Greaves) — req level:45,str:60 — slug `torchoak-step` (armours)
+  - (15-20)% increased Movement Speed
+  - (60-80)% increased Armour
+  - +(15-25)% to Fire Resistance
+  - (20-30)% increased Totem Placement speed
+  - Totems gain Fire Thorns damage equal to (80-100)% of their maximum Life
+  - Your Totems Ignite Enemies within a radius of 2 metres as though dealing Base Fire Damage equal to (160-200)% of their maximum Life
+- **Kaom's Roots** (Monument Greaves) — req level:54,str:72 — slug `kaoms-roots` (armours)
+  - Grants Skill: Level 13 Mountain's Wake
+  - +(200-350) to maximum Life
+  - Cannot be Knocked Back
+  - Cannot be Light Stunned
+  - Your speed is unaffected by Slows
+  - Gain 1 Crushing Pressure every 0.25 seconds while stationary, up to a maximum of 15
+  - Consume 1 Crushing Pressure to Trigger Mountain's Wake every 0.2 seconds while moving
+- **Duskblight** (Bold Sabatons) — req level:61,str:45,dex:45 — slug `duskblight` (armours)
+  - Grants Skill: Level 14 Impurity
+  - (20-25)% increased Movement Speed
+  - (120-150)% increased Armour and Evasion
+  - (20-30)% increased Light Radius
+  - +(40-50)% of Armour also applies to Chaos Damage
+  - (40-50)% of Evasion Rating also grants Chaos Damage reduction
+  - Grants Skill: Impurity
+- **Ab Aeterno** (Grand Cuisses) — req level:65,str:34,int:34,dex:34 — slug `ab-aeterno` (armours)
+  - 30% increased Movement Speed
+  - (200-250)% increased Armour, Evasion and Energy Shield
+  - Dodge Roll avoids all Hits
+  - Gain Overencumbrance for 4 seconds when you Dodge Roll
+  - Your speed is unaffected by Slows while Sprinting
+- **Atziri's Step** (Cinched Boots) — req level:65,dex:86 — slug `atziris-step` (armours)
+  - 30% increased Movement Speed
+  - (80-120)% increased Evasion Rating
+  - +(70-100) to maximum Life
+  - Gain Deflection Rating equal to (40-60)% of Evasion Rating
+  - -(12-6)% to amount of Damage Prevented by Deflection
+  - Cannot be Light Stunned by Deflected Hits
+- **Decree of Flight** (Ancient Leggings) — req level:65,str:56,int:56 — slug `decree-of-flight` (armours)
+  - 30% increased Movement Speed
+  - (150-200)% increased Armour and Energy Shield
+  - (20-30)% faster Dodge Roll
+  - Gain Guard equal to (10-20)% of missing Energy Shield for 4 seconds when you Dodge Roll
+  - Maximum amount of Guard is based on maximum Energy Shield instead
+  - Divine Flight
+
+## Bucklers
+
+- **Dunkelhalt** (Leather Buckler) — req level:1 — slug `dunkelhalt` (armours)
+  - Grants Skill: Parry
+  - (20-30)% increased Block chance
+  - +(20-30) to Evasion Rating
+  - You take 50% of damage from Blocked Hits
+  - 50% increased Parried Debuff Magnitude
+- **Nocturne** (Wooden Buckler) — req level:5,dex:10 — slug `nocturne` (armours)
+  - Grants Skill: Parry
+  - +(60-80) to maximum Mana
+  - +(10-15)% to all Elemental Resistances
+  - 20% increased Accuracy Rating
+  - Parried enemies take more Spell Damage instead of more Attack Damage
+  - 100% increased Parried Debuff Duration
+- **Rondel de Ezo** (Plated Buckler) — req level:11,dex:18 — slug `rondel-de-ezo` (armours)
+  - Grants Skill: Parry
+  - (50-150)% increased Evasion Rating
+  - +(10-20) to Dexterity
+  - 5 Life Regeneration per second
+  - 100% increased Block chance against Projectiles
+  - Curse Enemies with Enfeeble on Block
+- **Bloodbarrier** (Iron Buckler) — req level:16,dex:25 — slug `bloodbarrier` (armours)
+  - Grants Skill: Parry
+  - (10-15)% increased Block chance
+  - +(13-17)% to Chaos Resistance
+  - (5-10) Life Regeneration per second
+  - Inflict Corrupted Blood equal to 200% of your maximum Life when you Block
+  - Deal Physical damage equal to 5% of target's Corrupted Blood when inflicting Parried
+- **Kaltenhalt** (Ridged Buckler) — req level:22,dex:33 — slug `kaltenhalt` (armours)
+  - Grants Skill: Parry
+  - (80-120)% increased Evasion Rating
+  - +5% to Maximum Cold Resistance
+  - +40% to Cold Resistance
+  - Modifiers to Stun Buildup apply to Freeze Buildup instead for Parry
+  - 100% of Parry Physical Damage Converted to Cold Damage
+  - 25 to 35 Cold Thorns damage
+- **Silverthorne** (Spiked Buckler) — req level:26,dex:38 — slug `silverthorne` (armours)
+  - Grants Skill: Parry
+  - (60-100)% increased Evasion Rating
+  - +(10-15)% to all Elemental Resistances
+  - Parrying applies 10 Stacks of Critical Weakness
+  - 100% increased Parry Damage
+- **Stalwart Ode** (Laminate Buckler) — req level:45,dex:64 — slug `stalwart-ode` (armours)
+  - Grants Skill: Parry
+  - +(80-120) to maximum Energy Shield
+  - (80-120)% increased Evasion Rating
+  - +(10-15)% to all Elemental Resistances
+  - Prevent +(5-10)% of Damage from Deflected Hits while you have a Magic Barrier
+  - Gain 1 Magic Barrier when you inflict Parried
+- **Calgyra's Arc** (Ornate Buckler) — req level:54,dex:77 — slug `calgyras-arc` (armours)
+  - Grants Skill: Parry
+  - (60-100)% increased Evasion Rating
+  - +(60-100) to maximum Mana
+  - +(10-20) to Intelligence
+  - Infinite Parry Range
+  - 50% increased Parried Debuff Duration
+- **Sunsplinter (level: 1 cold, 2 fire, 3 lightning)** (Array Buckler) — req level:59,dex:83 — slug `sunsplinter-level-1-cold-2-fire-3-lightning` (armours)
+  - Grants Skill: Parry
+  - (100-300)% increased Evasion Rating
+  - +1 to Level of all Cold Skills
+  - +2 to Level of all Fire Skills
+  - +3 to Level of all Lightning Skills
+- **Sunsplinter (level: 1 cold, 3 fire, 2 lightning)** (Array Buckler) — req level:59,dex:83 — slug `sunsplinter-level-1-cold-3-fire-2-lightning` (armours)
+  - Grants Skill: Parry
+  - (100-300)% increased Evasion Rating
+  - +1 to Level of all Cold Skills
+  - +3 to Level of all Fire Skills
+  - +2 to Level of all Lightning Skills
+- **Sunsplinter (level: 2 cold, 1 fire, 3 lightning)** (Array Buckler) — req level:59,dex:83 — slug `sunsplinter-level-2-cold-1-fire-3-lightning` (armours)
+  - Grants Skill: Parry
+  - (100-300)% increased Evasion Rating
+  - +2 to Level of all Cold Skills
+  - +1 to Level of all Fire Skills
+  - +3 to Level of all Lightning Skills
+- **Sunsplinter (level: 2 cold, 3 fire, 1 lightning)** (Array Buckler) — req level:59,dex:83 — slug `sunsplinter-level-2-cold-3-fire-1-lightning` (armours)
+  - Grants Skill: Parry
+  - (100-300)% increased Evasion Rating
+  - +2 to Level of all Cold Skills
+  - +3 to Level of all Fire Skills
+  - +1 to Level of all Lightning Skills
+- **Sunsplinter (level: 3 cold, 1 fire, 2 lightning)** (Array Buckler) — req level:59,dex:83 — slug `sunsplinter-level-3-cold-1-fire-2-lightning` (armours)
+  - Grants Skill: Parry
+  - (100-300)% increased Evasion Rating
+  - +3 to Level of all Cold Skills
+  - +1 to Level of all Fire Skills
+  - +2 to Level of all Lightning Skills
+- **Sunsplinter (level: 3 cold, 2 fire, 1 lightning)** (Array Buckler) — req level:59,dex:83 — slug `sunsplinter-level-3-cold-2-fire-1-lightning` (armours)
+  - Grants Skill: Parry
+  - (100-300)% increased Evasion Rating
+  - +3 to Level of all Cold Skills
+  - +2 to Level of all Fire Skills
+  - +1 to Level of all Lightning Skills
+- **Sunsplinter (max res: 1 fire, 2 cold, 3 lightning)** (Array Buckler) — req level:59,dex:83 — slug `sunsplinter-max-res-1-fire-2-cold-3-lightning` (armours)
+  - Grants Skill: Parry
+  - (100-300)% increased Evasion Rating
+  - +1% to Maximum Fire Resistance
+  - +2% to Maximum Cold Resistance
+  - +3% to Maximum Lightning Resistance
+- **Sunsplinter (max res: 1 fire, 3 cold, 2 lightning)** (Array Buckler) — req level:59,dex:83 — slug `sunsplinter-max-res-1-fire-3-cold-2-lightning` (armours)
+  - Grants Skill: Parry
+  - (100-300)% increased Evasion Rating
+  - +1% to Maximum Fire Resistance
+  - +3% to Maximum Cold Resistance
+  - +2% to Maximum Lightning Resistance
+- **Sunsplinter (max res: 2 fire, 1 cold, 3 lightning)** (Array Buckler) — req level:59,dex:83 — slug `sunsplinter-max-res-2-fire-1-cold-3-lightning` (armours)
+  - Grants Skill: Parry
+  - (100-300)% increased Evasion Rating
+  - +2% to Maximum Fire Resistance
+  - +1% to Maximum Cold Resistance
+  - +3% to Maximum Lightning Resistance
+- **Sunsplinter (max res: 2 fire, 3 cold, 1 lightning)** (Array Buckler) — req level:59,dex:83 — slug `sunsplinter-max-res-2-fire-3-cold-1-lightning` (armours)
+  - Grants Skill: Parry
+  - (100-300)% increased Evasion Rating
+  - +2% to Maximum Fire Resistance
+  - +3% to Maximum Cold Resistance
+  - +1% to Maximum Lightning Resistance
+- **Sunsplinter (max res: 3 fire, 1 cold, 2 lightning)** (Array Buckler) — req level:59,dex:83 — slug `sunsplinter-max-res-3-fire-1-cold-2-lightning` (armours)
+  - Grants Skill: Parry
+  - (100-300)% increased Evasion Rating
+  - +3% to Maximum Fire Resistance
+  - +1% to Maximum Cold Resistance
+  - +2% to Maximum Lightning Resistance
+- **Sunsplinter (max res: 3 fire, 2 cold, 1 lightning)** (Array Buckler) — req level:59,dex:83 — slug `sunsplinter-max-res-3-fire-2-cold-1-lightning` (armours)
+  - Grants Skill: Parry
+  - (100-300)% increased Evasion Rating
+  - +3% to Maximum Fire Resistance
+  - +2% to Maximum Cold Resistance
+  - +1% to Maximum Lightning Resistance
+
+## Crest Shields
+
+- **Alkem Eira** (Blazon Crest Shield) — req level:1 — slug `alkem-eira` (armours)
+  - Grants Skill: Raise Shield
+  - (15-20)% increased Block chance
+  - (30-50)% increased Armour and Energy Shield
+  - +(50-70) to maximum Mana
+  - Damage Blocked is Recouped as Mana
+- **Oaksworn** (Sigil Crest Shield) — req level:7,str:8,int:8 — slug `oaksworn` (armours)
+  - Grants Skill: Raise Shield
+  - (20-30)% increased Block chance
+  - (80-120)% increased Armour and Energy Shield
+  - +(17-23)% to Chaos Resistance
+  - 50% increased Life Regeneration rate
+- **Saffell's Frame** (Emblem Crest Shield) — req level:16,str:15,int:15 — slug `saffells-frame` (armours)
+  - Grants Skill: Raise Shield
+  - +(15-25)% to Fire Resistance
+  - +(15-25)% to Cold Resistance
+  - +(15-25)% to Lightning Resistance
+  - Cannot Block
+  - Modifiers to Maximum Block Chance instead apply to Maximum Resistances
+- **Crest of Ardura** (Jingling Crest Shield) — req level:28,str:23,int:23 — slug `crest-of-ardura` (armours)
+  - Grants Skill: Raise Shield
+  - (60-100)% increased Armour and Energy Shield
+  - +(10-20) to Intelligence
+  - (30-50)% increased Mana Regeneration Rate
+  - (30-50)% increased Cooldown Recovery Rate
+- **Mahuxotl's Machination** (Omen Crest Shield) — req level:36,str:30,int:30 — slug `mahuxotls-machination` (armours)
+  - Grants Skill: Raise Shield
+  - (66-333)% increased effect of Socketed Soul Cores
+  - (333-666)% increased Armour and Energy Shield
+  - Everlasting Sacrifice
+- **Rise of the Phoenix** (Omen Crest Shield) — req level:36,str:30,int:30 — slug `rise-of-the-phoenix` (armours)
+  - Grants Skill: Raise Shield
+  - +5% to Maximum Fire Resistance
+  - +(20-25)% to Fire Resistance
+  - +25% to Fire Resistance while on Low Life
+  - Regenerate 3% of maximum Life per second
+  - Regenerate 3% of maximum Life per second while on Low Life
+- **Aegis Aurora** (Deified Crest Shield) — req level:61,str:48,int:48 — slug `aegis-aurora` (armours)
+  - Grants Skill: Raise Shield
+  - (200-300)% increased Armour and Energy Shield
+  - +5% to Maximum Cold Resistance
+  - +(15-25)% to all Elemental Resistances
+  - Recover Energy Shield equal to 2% of Armour over 4 seconds when you Block
+- **Prism Guardian** (Intricate Crest Shield) — req level:65,str:50,int:50 — slug `prism-guardian` (armours)
+  - Grants Skill: Raise Shield
+  - (150-200)% increased Armour and Energy Shield
+  - +50 to Spirit
+  - +(20-30) to Dexterity
+  - +(10-20)% to all Elemental Resistances
+  - 1% increased Spirit Reservation Efficiency of Buff Skills per 100 Maximum Life
+
+## Foci
+
+- **Deathrattle** (Twig Focus) — req level:1 — slug `deathrattle` (armours)
+  - +(10-20) to maximum Energy Shield
+  - (13-16)% more Spell Damage
+  - +(5-10) to Intelligence
+  - 20% chance for Energy Shield Recharge to start when you Kill an Enemy
+- **Threaded Light** (Woven Focus) — req level:6,int:11 — slug `threaded-light` (armours)
+  - (50-70)% increased Energy Shield
+  - (30-40)% increased Mana Regeneration Rate
+  - 20% increased Light Radius
+  - (8-12)% increased Spell Damage per 10 Spirit
+- **Effigy of Cruelty** (Antler Focus) — req level:10,int:17 — slug `effigy-of-cruelty` (armours)
+  - +(20-30) to maximum Energy Shield
+  - (13-18)% more Spell Damage
+  - +10 to Intelligence
+  - +(7-13)% to Chaos Resistance
+  - Critical Hits with Spells apply (1-3) Stacks of Critical Weakness
+- **Carrion Call** (Engraved Focus) — req level:16,int:25 — slug `carrion-call` (armours)
+  - +(30-40) to maximum Energy Shield
+  - Minions have (20-30)% increased maximum Life
+  - (20-30)% increased Mana Regeneration Rate
+  - Minions deal (20-30)% increased Damage
+  - Minions' Resistances are equal to yours
+- **Serpent's Lesson** (Tonal Focus) — req level:22,int:33 — slug `serpents-lesson` (armours)
+  - +(60-100) to maximum Life
+  - +(60-100) to maximum Mana
+  - You count as on Low Life while at 35% of maximum Mana or below
+  - You count as on Low Mana while at 35% of maximum Life or below
+- **The Eternal Spark** (Crystal Focus) — req level:26,int:38 — slug `the-eternal-spark` (armours)
+  - (50-70)% increased Energy Shield
+  - +5% to Maximum Lightning Resistance
+  - +(20-30)% to Lightning Resistance
+  - 40% increased Mana Regeneration Rate
+  - 100% more Mana Recovery from Flasks
+- **Apep's Supremacy** (Voodoo Focus) — req level:33,int:48 — slug `apeps-supremacy` (armours)
+  - (100-200)% increased Energy Shield
+  - (30-50)% increased Energy Shield Recharge Rate
+  - 20% of Elemental damage from Hits taken as Chaos damage
+  - +25% chance to be Poisoned
+  - 100% chance to Poison on Hit with Spell Damage
+- **Rathpith Globe** (Sacred Focus) — req level:75,int:107 — slug `rathpith-globe` (armours)
+  - (60-100)% increased Energy Shield
+  - +(60-100) to maximum Life
+  - Non-Channelling Spells cost an additional 6% of your maximum Life
+  - Non-Channelling Skills have 3% increased Spell Critical Hit Chance per 100 maximum Life
+  - Non-Channelling Skills deal 6% increased Spell Damage per 100 maximum Life
+
+## Gloves
+
+- **Facebreaker** (Stocky Mitts) — req level:1 — slug `facebreaker` (armours)
+  - Has (8-12) Physical Damage, +(3-4) per Boss's Face Broken
+  - 47% increased Stun Buildup
+  - 1% more Unarmed Damage per 5 Strength
+  - +3 to Melee Strike Range while Unarmed
+  - +1 to Armour per Strength
+  - Can Attack as though using a One Handed Mace while both of your hand slots are empty
+  - Unarmed Attacks that would use an Equipped One Hand Mace's damage use this Item's damage
+- **Northpaw** (Suede Bracers) — req level:1 — slug `northpaw` (armours)
+  - +(15-25) to Evasion Rating
+  - Adds (3-5) to (8-10) Physical Damage to Attacks
+  - (10-15)% increased Critical Damage Bonus
+  - Base Critical Hit Chance for Attacks with Weapons is 7%
+- **Painter's Servant** (Torn Gloves) — req level:1 — slug `painters-servant` (armours)
+  - 33% of Elemental Damage Converted to Fire Damage
+  - 33% of Elemental Damage Converted to Lightning Damage
+  - 33% of Elemental Damage Converted to Cold Damage
+  - Gain (5-10)% of Elemental Damage as Extra Cold Damage
+  - Gain (5-10)% of Elemental Damage as Extra Fire Damage
+  - Gain (5-10)% of Elemental Damage as Extra Lightning Damage
+- **Plaguefinger** (Gauze Wraps) — req level:4,int:6,dex:6 — slug `plaguefinger` (armours)
+  - (30-50)% increased Evasion and Energy Shield
+  - (4-6)% increased Attack Speed
+  - Cannot inflict Elemental Ailments
+  - All Damage from Hits Contributes to Poison Magnitude
+  - (20-30)% chance to Poison on Hit
+- **Gravebind** (Rope Cuffs) — req level:5,str:6,int:6 — slug `gravebind` (armours)
+  - (40-60)% increased Armour and Energy Shield
+  - 20% increased Rarity of Items found
+  - Your other Modifiers to Rarity of Items found do not apply
+  - +(10-15)% to Cold Resistance
+  - Gain (7-10) Life per enemy killed
+  - Gain (4-6) Mana per enemy killed
+  - Enemies in your Presence killed by anyone count as being killed by you instead
+- **Jarngreipr** (Ringmail Gauntlets) — req level:6,str:6,dex:6 — slug `jarngreipr` (armours)
+  - 50% increased Armour and Evasion
+  - Adds (2-3) to (5-6) Physical Damage to Attacks
+  - +(30-50) to maximum Life
+  - (4-8)% increased Attack Speed
+  - Strength can satisfy other Attribute Requirements of Melee Weapons and Melee Skills
+- **Grip of Winter** (Firm Bracers) — req level:11,dex:16 — slug `grip-of-winter` (armours)
+  - (30-50)% increased Evasion Rating
+  - Adds (3-5) to (6-8) Cold damage to Attacks
+  - +(20-30)% to Cold Resistance
+  - (40-50)% increased Freeze Buildup
+  - (20-30)% increased Magnitude of Chill you inflict
+- **Treefingers** (Riveted Mitts) — req level:11,str:16 — slug `treefingers` (armours)
+  - (30-60)% increased Armour
+  - Adds (6-10) to (12-16) Physical Damage to Attacks
+  - (20-30)% increased Stun Buildup
+  - 5% reduced Attack Speed
+  - +(15-20) to Strength
+  - Ignore Strength Requirements of main hand Weapon
+  - Giant's Blood
+- **Candlemaker** (Sombre Gloves) — req level:12,int:17 — slug `candlemaker` (armours)
+  - Grants Skill: Level 4 Candlemaker's Incinerate
+  - (50-80)% increased Energy Shield
+  - (30-50)% increased Fire Damage
+  - (10-20)% reduced Cold Damage
+  - +(20-40)% to Fire Resistance
+  - (-20--10)% to Cold Resistance
+  - Flammability Magnitude is doubled
+- **Aurseize** (Layered Gauntlets) — req level:16,str:13,dex:13 — slug `aurseize` (armours)
+  - (40-60)% increased Armour and Evasion
+  - (40-50)% increased Rarity of Items found
+  - Lose 2% of maximum Life on Kill
+- **Blessed Bonds** (Linen Wraps) — req level:16,int:13,dex:13 — slug `blessed-bonds` (armours)
+  - +(60-100) to Evasion Rating
+  - +(30-50) to maximum Energy Shield
+  - Gain (25-35) Mana per enemy killed
+  - Inflict Cold Exposure on Igniting an Enemy
+  - Inflict Fire Exposure on Shocking an Enemy
+  - Inflict Lightning Exposure on Critical Hit
+- **Doedre's Tenure** (Stitched Gloves) — req level:16,int:22 — slug `doedres-tenure` (armours)
+  - +(20-30) to maximum Energy Shield
+  - 100% increased Spell Damage
+  - +(10-15) to Intelligence
+  - Spells have +0.1 seconds to Total Cast Time
+- **Lochtonial Caress** (Tempered Mitts) — req level:16,str:22 — slug `lochtonial-caress` (armours)
+  - (10-15)% increased Skill Speed
+  - +(15-25) to Armour
+  - +(40-60) to maximum Life
+  - (10-15)% reduced maximum Mana
+  - Share Charges with Allies in your Presence
+- **Shackles of the Wretched** (Aged Cuffs) — req level:16,str:13,int:13 — slug `shackles-of-the-wretched` (armours)
+  - (30-50)% increased Armour and Energy Shield
+  - You cannot be Chilled for 6 seconds after being Chilled
+  - You cannot be Frozen for 6 seconds after being Frozen
+  - You cannot be Ignited for 6 seconds after being Ignited
+  - You cannot be Shocked for 6 seconds after being Shocked
+  - Curses you inflict are reflected back to you
+- **Kitoko's Current** (Jewelled Gloves) — req level:26,int:34 — slug `kitokos-current` (armours)
+  - (30-50)% increased Energy Shield
+  - +(10-20) to Dexterity
+  - (10-15)% reduced Attack and Cast Speed
+  - Lightning damage from Hits Contributes to Electrocution Buildup
+- **Dreadfist** (Bolstered Mitts) — req level:27,str:35 — slug `dreadfist` (armours)
+  - (60-100)% increased Armour
+  - (20-30)% increased Critical Damage Bonus
+  - Critical Hits Impale 1 times
+  - (20-31) to (32-49) Physical Thorns damage
+- **Idle Hands** (Sectioned Bracers) — req level:28,dex:36 — slug `idle-hands` (armours)
+  - Grants Skill: Level 8 Idle Hands
+  - +(30-50) to Evasion Rating
+  - +(30-50) to maximum Energy Shield
+  - +(15-25) to Intelligence
+  - You count as on Full Mana while at 90% of maximum Mana or above
+  - 12% increased Skill Speed while on Full Mana
+- **Atziri's Acuity** (Moulded Mitts) — req level:33,str:42 — slug `atziris-acuity` (armours)
+  - Grants Skill: Level 9 Herald of the Royal Queen
+  - (150-200)% increased Armour
+  - +(100-150) to maximum Life
+  - Leech 10% of Physical Attack Damage as Life
+  - 10% of Physical damage dealt by your Hits causes Blood Loss
+  - Vaal Pact
+- **Blueflame Bracers** (Goldcast Cuffs) — req level:33,str:24,int:24 — slug `blueflame-bracers` (armours)
+  - Grants Skill: Level 9 Frostflame
+  - (120-160)% increased Armour and Energy Shield
+  - 100% of Fire Damage Converted to Cold Damage
+  - +(20-30)% to Fire Resistance
+  - +(20-30)% to Cold Resistance
+  - Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes
+- **Deathblow** (Doubled Gauntlets) — req level:33,str:24,dex:24 — slug `deathblow` (armours)
+  - (100-150)% increased Armour and Evasion
+  - (5-10)% increased Attack Speed
+  - Gain (20-30) Life per enemy killed
+  - Gain (20-30) Mana per enemy killed
+  - Gain 1 Reaper's Touch per Power of slain Rare or Unique Enemies
+  - Culling Strike
+- **Demon Stitcher** (Intricate Gloves) — req level:33,int:42 — slug `demon-stitcher` (armours)
+  - +(40-60) to maximum Energy Shield
+  - +(80-120) to maximum Life
+  - (6-12)% increased Cast Speed
+  - Sacrifice (5-15)% of maximum Life to gain that much Energy Shield when you Cast a Spell
+- **Dreamer's Benediction** (Spiral Wraps) — req level:33,int:24,dex:24 — slug `dreamers-benediction` (armours)
+  - Grants Skill: Level 13 Chayula's Grasp
+  - +(40-70) to Evasion Rating
+  - +(60-100) to maximum Energy Shield
+  - 100% increased Attribute Requirements
+  - (10-15)% increased Cast Speed
+  - (40-60)% increased Mana Cost Efficiency of Curses
+  - Curse Skills have (30-50)% increased Skill Effect Duration
+- **Hand of Wisdom and Action** (Spiral Wraps) — req level:33,int:24,dex:24 — slug `hand-of-wisdom-and-action` (armours)
+  - +(15-25) to Dexterity
+  - +(15-25) to Intelligence
+  - 1% increased Attack Speed per 20 Dexterity
+  - Adds 1 to 10 Lightning Damage to Attacks per 20 Intelligence
+- **Hateforge** (Moulded Mitts) — req level:33,str:42 — slug `hateforge` (armours)
+  - (300-400)% increased Armour
+  - Gain (3-6) Rage on Hit
+  - Gain a random Charge on reaching Maximum Rage, no more than once every (3-6) seconds
+  - Lose all Rage on reaching Maximum Rage
+  - (-10-10) to Maximum Rage
+- **Snakebite** (Spined Bracers) — req level:33,dex:42 — slug `snakebite` (armours)
+  - (40-60)% increased Evasion Rating
+  - +(7-17)% to Chaos Resistance
+  - (6-10) Life Regeneration per second
+  - (20-30)% chance to Poison on Hit
+  - Targets can be affected by +1 of your Poisons at the same time
+- **Killjoy** (Buckled Wraps) — req level:45,int:32,dex:32 — slug `killjoy` (armours)
+  - (70-100)% increased Evasion and Energy Shield
+  - +(60-90) to maximum Life
+  - (20-30)% increased Critical Damage Bonus
+  - Flasks do not recover Life
+  - On-Kill Effects happen twice
+- **Maligaro's Virtuosity** (Fine Bracers) — req level:45,dex:56 — slug `maligaros-virtuosity` (armours)
+  - (60-80)% increased Evasion Rating
+  - (20-30)% increased Critical Hit Chance
+  - 5% increased Attack Speed
+  - +(10-20) to Dexterity
+  - Your Critical Hit Chance cannot be Rerolled
+  - Your Critical Damage Bonus is 250%
+- **Nightscale** (Pauascale Gloves) — req level:45,int:56 — slug `nightscale` (armours)
+  - Grants Skill: Level 11 Siren's Scales
+  - (60-100)% increased Energy Shield
+  - (30-40)% increased Critical Hit Chance
+  - +(10-20) to Intelligence
+  - +(20-30)% to Cold Resistance
+  - 100% increased Mana Regeneration Rate if you've dealt a Critical Hit Recently
+- **The Prisoner's Manacles** (Kalguuran Cuffs) — req level:45,str:32,int:32 — slug `the-prisoners-manacles` (armours)
+  - (200-300)% increased Armour and Energy Shield
+  - +100 to maximum Life
+  - 100% increased Attribute Requirements
+  - +(20-40)% to Lightning Resistance
+  - (15-30) Life Regeneration per second
+  - Debuffs you inflict have (20-30)% increased Slow Magnitude
+  - Cannot Immobilise enemies
+- **Valako's Vice** (Plate Gauntlets) — req level:45,str:32,dex:32 — slug `valakos-vice` (armours)
+  - (50-100)% increased Armour and Evasion
+  - (5-10)% increased Attack Speed
+  - +(20-30) to Strength
+  - +(20-30) to Dexterity
+  - +(30-50)% to Lightning Resistance
+  - 100% of Fire damage Converted to Lightning damage
+- **Aerisvane's Wings** (Burnished Gauntlets) — req level:54,str:37,dex:37 — slug `aerisvanes-wings` (armours)
+  - (80-120)% increased Armour and Evasion
+  - (8-14)% increased Attack Speed
+  - +(20-30) to Intelligence
+  - Decimating Strike
+- **Caged Mammoth** (Titan Mitts) — req level:54,str:67 — slug `caged-mammoth` (armours)
+  - (80-110)% increased Armour
+  - Adds 10 to 15 Physical Damage to Attacks
+  - Aftershocks of Slam skills have (10-20)% chance to create Jagged Ground
+  - (20-30)% increased Glory generation
+  - Melee Skills have (25-75)% reduced Detonation Time
+  - 10% Surpassing chance for Slam Skills you use yourself to cause an Aftershock
+- **Empire's Grasp** (Titan Mitts) — req level:54,str:67 — slug `empires-grasp` (armours)
+  - (150-200)% increased Armour
+  - +(20-30) to Strength
+  - Gain (30-50) Life per enemy killed
+  - Knockback direction is reversed
+  - Inflict Sundered Armour on Knocking back enemies with
+  - Fully Broken Armour
+- **Essentia Sanguis** (Furtive Wraps) — req level:54,int:37,dex:37 — slug `essentia-sanguis` (armours)
+  - (50-70)% increased Evasion and Energy Shield
+  - Adds 1 to (30-50) Lightning damage to Attacks
+  - +(15-25) to Intelligence
+  - +(25-35)% to Lightning Resistance
+  - Life Leech is Converted to Energy Shield Leech
+- **Leopold's Applause** (Embroidered Gloves) — req level:54,int:67 — slug `leopolds-applause` (armours)
+  - (60-100)% increased Energy Shield
+  - +(60-100) to maximum Mana
+  - (10-15)% increased Rarity of Items found
+  - Damage Penetrates 10% Elemental Resistances
+  - Your Hits can Penetrate Elemental Resistances down to a minimum of -50%
+- **Pledge of Absolution** (Burnished Gauntlets) — req level:54,str:37,dex:37 — slug `pledge-of-absolution` (armours)
+  - (80-120)% increased Armour and Evasion
+  - (8-14)% increased Attack Speed
+  - Gain Deflection Rating equal to 100% of Missing Armour
+  - (80-100)% increased Armour Break Duration
+  - Break your Armour equal to 1% of Physical Damage you deal with Hits
+  - You have Divine Strikes while your Armour is Fully Broken
+  - Hits against you Break Armour equal to (40-60)% of Physical Damage
+- **Death Articulated** (Ornate Gauntlets) — req level:61,str:42,dex:42 — slug `death-articulated` (armours)
+  - (100-150)% increased Armour and Evasion
+  - (5-10)% increased Attack Speed
+  - +(17-23)% to Chaos Resistance
+  - Lose 5% of maximum Life per second
+  - Regenerate 5 Rage per second
+  - No Inherent loss of Rage
+- **Horror's Flight** (Engraved Bracers) — req level:61,dex:76 — slug `horrors-flight` (armours)
+  - Grants Skill: Level 18 Crushing Fear
+  - 213% increased Evasion Rating
+  - 14% increased Attack Speed
+  - +22 to Dexterity
+  - Adds 19 to 34 Chaos Damage to Attacks
+  - Gain 1 Fear Incarnate when you Cull a target
+- **The Celestial Brace** (Destroyer Mitts) — req level:61,str:76 — slug `the-celestial-brace` (armours)
+  - (140-200)% increased Armour
+  - Adds (12-16) to (24-30) Physical Damage to Attacks
+  - (10-15)% increased Block chance
+  - Gain Fortified when you Block a Hit while your Shield is Raised
+  - Your Armour cannot be Broken
+- **Thunderfist** (Utility Wraps) — req level:61,int:42,dex:42 — slug `thunderfist` (armours)
+  - Grants Skill: Level 14 Crackling Palm
+  - (1-111)% increased Evasion and Energy Shield
+  - (1-11)% increased Attack Speed
+  - +(1-33)% to Lightning Resistance
+  - Adds 1 to (77-111) Lightning Damage to Unarmed Melee Hits
+  - +(0.1-1.1)% to Unarmed Melee Attack Critical Hit Chance
+- **Sine Aequo** (Grand Manchettes) — req level:65,str:32,int:32,dex:32 — slug `sine-aequo` (armours)
+  - (10-15)% increased Skill Speed
+  - (150-200)% increased Armour, Evasion and Energy Shield
+  - Immobilise enemies at 50% buildup instead of 100%
+  - (30-50)% increased Damage against Immobilised Enemies
+- **The Master's Reach** (Tethering Bands) — req level:65,str:55,int:55 — slug `the-masters-reach` (armours)
+  - Grants Skill: Level 15 Untether
+  - (200-300)% increased Armour and Energy Shield
+  - +(75-125) to maximum Life
+  - +(15-25) to Intelligence
+  - Reveal Weaknesses against Rare and Unique enemies
+  - (80-100)% of damage taken from enemies with an Open Weakness Recouped as Life
+  - Eat a Soul when you Hit an enemy with an Open Weakness
+
+## Helmets
+
+- **Crown of Thorns** (Twig Circlet) — req level:1 — slug `crown-of-thorns` (armours)
+  - +(100-150) to maximum Energy Shield
+  - Lose 5 Life when you use a Skill
+  - (3-5) to (6-10) Physical Thorns damage
+  - Pain Attunement
+- **Demigod's Virtue** (Golden Visage) — req level:1 — slug `demigods-virtue` (armours)
+  - 25% increased Rarity of Items found
+- **Horns of Brynden** (Rusted Greathelm) — req level:1 — slug `horns-of-brynden` (armours)
+  - +20 to Armour
+  - (5-15)% increased Rarity of Items found
+  - +(20-30) to Strength
+  - Every Rage also grants 1% increased Armour
+  - Gain 1 Rage on Melee Hit
+- **Horns of Bynden** (Rusted Greathelm) — req level:1 — slug `horns-of-bynden` (armours)
+  - +20 to Armour
+  - (5-15)% increased Rarity of Items found
+  - +(20-30) to Strength
+  - Every Rage also grants 1% increased Armour
+  - Gain 1 Rage on Melee Hit
+- **Innsmouth** (Shabby Hood) — req level:1 — slug `innsmouth` (armours)
+  - +(20-30) to Evasion Rating
+  - 25% reduced maximum Mana
+  - +(10-20)% to Cold Resistance
+  - +(13-19)% to Chaos Resistance
+  - 100% increased Mana Regeneration Rate
+- **Wings of Caelyn** (Rusted Greathelm) — req level:1 — slug `wings-of-caelyn` (armours)
+  - +20 to Armour
+  - (5-15)% increased Rarity of Items found
+  - +(20-30) to Dexterity
+  - Gain 1 Rage on Melee Hit
+  - Every Rage also grants 1% increased Stun Threshold
+- **Crown of the Victor** (Iron Crown) — req level:5,str:7,int:7 — slug `crown-of-the-victor` (armours)
+  - +1 to Level of all Skills
+  - (10-15)% increased Rarity of Items found
+  - Gain 10 Life per enemy killed
+  - Gain 10 Mana per enemy killed
+- **Greymake** (Brimmed Helm) — req level:5,str:7,dex:7 — slug `greymake` (armours)
+  - +(30-50) to Strength
+  - +(30-50) to Dexterity
+  - +(30-50) to Intelligence
+  - -1 to all Attributes per Level
+  - Has 4 Augment Sockets (Hidden)
+- **The Hollow Mask** (Hewn Mask) — req level:5,int:7,dex:7 — slug `the-hollow-mask` (armours)
+  - +(60-80) to maximum Life
+  - 15% additional Physical Damage Reduction
+  - -10% to all Elemental Resistances
+  - +13% to Chaos Resistance
+- **Bronzebeard** (Horned Crown) — req level:10,str:10,int:10 — slug `bronzebeard` (armours)
+  - 10% reduced Movement Speed
+  - (50-100)% increased Armour and Energy Shield
+  - +100 to maximum Life
+  - (35-50)% reduced Effect of Chill on you
+  - (35-50)% reduced Magnitude of Ignite on you
+  - (35-50)% reduced effect of Shock on you
+- **Goldrim** (Felt Cap) — req level:10,dex:17 — slug `goldrim` (armours)
+  - +(30-50) to Evasion Rating
+  - 10% increased Rarity of Items found
+  - +(25-35)% to all Elemental Resistances
+- **Mask of the Sanguimancer** (Face Mask) — req level:10,int:10,dex:10 — slug `mask-of-the-sanguimancer` (armours)
+  - +(20-25) to Evasion Rating
+  - +(10-15) to maximum Energy Shield
+  - (20-40)% increased Critical Hit Chance for Spells
+  - +(10-20) to Strength
+  - +(10-20) to Intelligence
+  - Blood Magic
+- **The Devouring Diadem** (Wicker Tiara) — req level:10,int:17 — slug `the-devouring-diadem` (armours)
+  - (60-100)% increased Energy Shield
+  - +(40-60) to maximum Life
+  - +(10-20) to Intelligence
+  - +(13-19)% to Chaos Resistance
+  - Every 3 seconds, Consume a nearby Corpse to Recover 20% of maximum Life
+- **Erian's Cobble** (Guarded Helm) — req level:11,str:11,dex:11 — slug `erians-cobble` (armours)
+  - +(0-40) to Armour
+  - +(0-30) to Evasion Rating
+  - +(0-20) to maximum Energy Shield
+  - +(0-60) to Accuracy Rating
+  - +(0-30) to maximum Life
+  - +(0-20) to maximum Mana
+  - (0-20)% increased Rarity of Items found
+  - (0-30)% increased Critical Hit Chance
+  - +(0-10) to Strength
+  - +(0-10) to Dexterity
+  - +(0-10) to Intelligence
+  - +(0-10)% to Fire Resistance
+  - +(0-10)% to Lightning Resistance
+  - (0-6) Life Regeneration per second
+- **Ezomyte Peak** (Soldier Greathelm) — req level:12,str:19 — slug `ezomyte-peak` (armours)
+  - (50-100)% increased Armour
+  - +(50-80) to maximum Life
+  - (3-6) Life Regeneration per second
+  - (15-25)% increased Area of Effect
+  - Unwavering Stance
+- **Black Sun Crest** (Wrapped Greathelm) — req level:16,str:25 — slug `black-sun-crest` (armours)
+  - (50-80)% increased Armour
+  - (5-15)% increased Strength
+  - (5-15)% increased Dexterity
+  - (5-15)% increased Intelligence
+  - 20% reduced Light Radius
+- **Crown of the Pale King** (Cultist Crown) — req level:16,str:15,int:15 — slug `crown-of-the-pale-king` (armours)
+  - (50-100)% increased Armour and Energy Shield
+  - +(40-80) to maximum Life
+  - 10% increased Rarity of Items found
+  - (10-15) to (20-25) Physical Thorns damage
+  - Thorns can Retaliate against all Hits
+- **Ironride** (Visored Helm) — req level:16,str:15,dex:15 — slug `ironride` (armours)
+  - (60-80)% increased Armour and Evasion
+  - +(30-50) to maximum Life
+  - +(30-50) to maximum Mana
+  - +(10-15)% to Lightning Resistance
+  - You have no Accuracy Penalty at Distance
+- **Leer Cast** (Hooded Mask) — req level:16,int:15,dex:15 — slug `leer-cast` (armours)
+  - Allies in your Presence deal 50% increased Damage
+  - +(30-50) to maximum Life
+  - +(30-50) to maximum Mana
+  - +(10-20) to Dexterity
+  - 25% reduced Damage
+- **Radiant Grief** (Lace Hood) — req level:16,dex:25 — slug `radiant-grief` (armours)
+  - Grants Skill: Level 5 Radiance
+  - (80-100)% increased Evasion Rating
+  - +(30-50) to maximum Life
+  - +(25-35)% to Fire Resistance
+  - 30% increased Light Radius
+  - Increases and Reductions to Light Radius also
+  - apply to Ignite Magnitude
+- **Visage of Ayah** (Beaded Circlet) — req level:16,int:25 — slug `visage-of-ayah` (armours)
+  - (50-80)% increased Energy Shield
+  - (10-15)% increased Rarity of Items found
+  - (20-30)% increased Critical Hit Chance
+  - +(10-20)% to Lightning Resistance
+  - Eldritch Battery
+- **Forbidden Gaze** (Chain Tiara) — req level:26,int:38 — slug `forbidden-gaze` (armours)
+  - (60-100)% increased Energy Shield
+  - +(3-5)% to Maximum Cold Resistance
+  - +(30-50)% to Cold Resistance
+  - 25% reduced Light Radius
+- **Sandstorm Visage** (Chain Tiara) — req level:26,int:38 — slug `sandstorm-visage` (armours)
+  - +(80-120) to maximum Energy Shield
+  - +(20-30) to Dexterity
+  - Enemies in your Presence are Blinded
+  - Every second, inflicts Critical Weakness on enemies in your Presence for (15-20) seconds
+- **The Smiling Knight** (Cowled Helm) — req level:26,str:22,dex:22 — slug `the-smiling-knight` (armours)
+  - +(50-100) to Accuracy Rating
+  - (150-200)% increased Armour and Evasion
+  - (15-25)% increased Critical Hit Chance
+  - Aggravate Bleeding on targets you Critically Hit with Attacks
+- **Thrillsteel** (Spired Greathelm) — req level:27,str:40 — slug `thrillsteel` (armours)
+  - Onslaught
+- **Atsak's Sight** (Veiled Mask) — req level:28,int:23,dex:23 — slug `atsaks-sight` (armours)
+  - (100-150)% increased Evasion and Energy Shield
+  - (30-40)% increased Critical Hit Chance
+  - +(10-20) to Dexterity
+  - +(10-20) to Intelligence
+  - Critical Hits Poison the enemy
+- **Veil of the Night** (Martyr Crown) — req level:28,str:23,int:23 — slug `veil-of-the-night` (armours)
+  - 50% increased maximum Life
+  - +(10-20) to all Attributes
+  - 40% reduced Light Radius
+  - You have no Elemental Resistances
+- **Cornathaum** (Heavy Crown) — req level:33,str:27,int:27 — slug `cornathaum` (armours)
+  - (10-20)% increased Rarity of Items found
+  - +(40-50) to Intelligence
+  - 30% increased Light Radius
+  - 5% increased Experience gain
+- **Deidbell** (Elite Greathelm) — req level:33,str:48 — slug `deidbell` (armours)
+  - (60-100)% increased Armour
+  - +(10-20) to Strength
+  - (20-30)% increased Warcry Speed
+  - Warcries Explode Corpses dealing 10% of their Life as Physical Damage
+  - Warcry Skills have (20-30)% increased Area of Effect
+- **Elevore** (Hunter Hood) — req level:33,dex:48 — slug `elevore` (armours)
+  - (50-80)% increased Evasion Rating
+  - +(30-50) to maximum Life per Charm
+  - +(20-30) to Dexterity
+  - Use a Random Charm when you Deflect a Hit
+  - Charms use no Charges
+- **Glimpse of Chaos** (Tribal Mask) — req level:33,int:27,dex:27 — slug `glimpse-of-chaos` (armours)
+  - Can be modified while Corrupted
+  - +(50-150) to maximum Life
+  - +(50-150) to maximum Mana
+  - (-30-30)% to Fire Resistance
+  - (-30-30)% to Cold Resistance
+  - (-30-30)% to Lightning Resistance
+  - Chaos Resistance is zero
+- **Mask of the Stitched Demon** (Feathered Tiara) — req level:33,int:48 — slug `mask-of-the-stitched-demon` (armours)
+  - (120-160)% increased Energy Shield
+  - +(17-23)% to Chaos Resistance
+  - Cannot have Energy Shield
+  - Regenerate 0.05 Life per second per Maximum Energy Shield
+- **The Vertex (equipment)** (Tribal Mask) — req level:33,int:27,dex:27 — slug `the-vertex-equipment` (armours)
+  - (100-150)% increased Evasion and Energy Shield
+  - (20-30)% increased Critical Hit Chance
+  - +(13-17)% to Chaos Resistance
+  - Equipment has no Attribute Requirements
+- **The Vertex (skill gems)** (Tribal Mask) — req level:33,int:27,dex:27 — slug `the-vertex-skill-gems` (armours)
+  - (100-150)% increased Evasion and Energy Shield
+  - (20-30)% increased Critical Hit Chance
+  - +(13-17)% to Chaos Resistance
+  - Skill Gems have no Attribute Requirements
+- **The Vile Knight** (Shielded Helm) — req level:33,str:27,dex:27 — slug `the-vile-knight` (armours)
+  - (60-100)% increased Armour and Evasion
+  - +(75-125) to Accuracy Rating
+  - (10-15) Life Regeneration per second
+  - Deal 4% increased Damage with Hits to Rare or Unique Enemies for each second they've ever been in your Presence, up to a maximum of 200%
+- **Corona of the Red Sun** (Warrior Greathelm) — req level:36,str:52 — slug `corona-of-the-red-sun` (armours)
+  - (40-60)% increased Armour
+  - +(60-80) to maximum Life
+  - +(20-25)% to Fire Resistance
+  - 25% increased Light Radius
+  - Leech (5-15)% of Physical Attack Damage as Life against Ignited Enemies
+  - Life Leech recovers based on your Fire damage as well as Physical damage
+  - Leeching Life from your Hits causes Allies in your Presence to
+  - also Leech the same amount of Life
+- **Constricting Command** (Viper Cap) — req level:38,dex:54 — slug `constricting-command` (armours)
+  - +(80-120) to maximum Life
+  - +(10-15) to all Attributes
+  - (8-12) Life Regeneration per second
+  - Require (2-4) fewer enemies to be Surrounded
+- **Atziri's Disdain** (Gold Circlet) — req level:40,int:58 — slug `atziris-disdain` (armours)
+  - +(60-100) to maximum Mana
+  - (10-15)% increased Rarity of Items found
+  - 10% of Damage taken bypasses Energy Shield
+  - Gain (10-15)% of maximum Life as Extra maximum Energy Shield
+- **Assailum** (Closed Helm) — req level:45,str:36,dex:36 — slug `assailum` (armours)
+  - (200-300)% increased Armour and Evasion
+  - +(200-400) to Accuracy Rating
+  - (30-50)% increased Critical Hit Chance
+  - Skills have a (100-150)% longer Perfect Timing window
+- **Crown of Eyes** (Vermeil Circlet) — req level:45,int:64 — slug `crown-of-eyes` (armours)
+  - (100-140)% increased Energy Shield
+  - +(150-200) to Accuracy Rating
+  - +(10-15) to all Attributes
+  - -10% to Fire Resistance
+  - Increases and Reductions to Spell damage also apply to Attacks
+- **Keeper of the Arc** (Spiritbone Crown) — req level:45,str:36,int:36 — slug `keeper-of-the-arc` (armours)
+  - (240-340)% increased Armour and Energy Shield
+  - (15-25) Life Regeneration per second
+  - (15-25)% increased Mana Regeneration Rate
+  - Runic Influx
+- **The Black Insignia** (Corsair Cap) — req level:45,dex:64 — slug `the-black-insignia` (armours)
+  - (70-100)% increased Evasion Rating
+  - (10-20)% increased Rarity of Items found
+  - +(15-25)% to Lightning Resistance
+  - Gain Tailwind on Critical Hit, no more than once per second
+- **The Deepest Tower** (Spiritbone Crown) — req level:45,str:36,int:36 — slug `the-deepest-tower` (armours)
+  - (70-130)% increased Armour and Energy Shield
+  - +(70-100) to maximum Life
+  - +(17-23)% to Chaos Resistance
+  - 50% reduced Presence Area of Effect
+  - 10% reduced Light Radius
+  - Enemies in your Presence count as being on Low Life
+- **The Honoured Dead** (Closed Helm) — req level:45,str:36,dex:36 — slug `the-honoured-dead` (armours)
+  - 10% increased Movement Speed
+  - (100-150)% increased Armour and Evasion
+  - +(115-155) to maximum Life
+  - +(11-17)% to Chaos Resistance
+  - Targets you Fully Armour Break count as on Full Life
+  - Critical Hits Break (500-750) Armour
+- **The Three Dragons** (Solid Mask) — req level:45,int:36,dex:36 — slug `the-three-dragons` (armours)
+  - (40-60)% increased Evasion and Energy Shield
+  - +(10-20)% to all Elemental Resistances
+  - Fire Damage from Hits Contributes to Shock Chance instead of Flammability and Ignite Magnitudes
+  - Cold Damage from Hits Contributes to Flammability and Ignite Magnitudes instead of Chill Magnitude or Freeze Buildup
+  - Lightning Damage from Hits Contributes to Freeze Buildup instead of Shock Chance
+- **Scold's Bridle** (Jade Tiara) — req level:50,int:71 — slug `scolds-bridle` (armours)
+  - +(75-150) to maximum Energy Shield
+  - (60-100)% increased Spell Damage
+  - +(80-100) to maximum Mana
+  - 15% reduced Cast Speed
+  - Take (25-100)% of Mana Costs you pay for Skills as Physical Damage
+- **Starkonja's Head** (Leatherbound Hood) — req level:50,dex:71 — slug `starkonjas-head` (armours)
+  - (100-200)% increased Evasion Rating
+  - (15-25)% increased Critical Hit Chance
+  - +(30-40) to Dexterity
+  - 150% increased Global Evasion Rating when on Low Life
+  - 15% of Damage from Hits is taken from your Damageable Companion's Life before you
+- **Blood Price** (Fierce Greathelm) — req level:51,str:73 — slug `blood-price` (armours)
+  - (80-100)% increased Armour
+  - +(180-220) to maximum Life
+  - Attacks gain added Physical damage equal to (15-20)% of their Life Cost
+  - Enemies in your Presence have at least 10% of Life Reserved
+  - Blood Magic
+- **Fidelio** (Shaded Mask) — req level:54,int:42,dex:42 — slug `fidelio` (armours)
+  - Grants Skill: Level 13 Curtain Call
+  - (100-120)% increased Evasion and Energy Shield
+  - +(10-20) to Dexterity and Intelligence
+  - Chance to Deflect Hits is Lucky if Stealth has broken Recently
+  - Surprise enemies in your Presence when you break Stealth
+  - Trigger Curtain Call when your Marks Activate
+- **Heatshiver** (Velvet Cap) — req level:54,dex:77 — slug `heatshiver` (armours)
+  - (50-70)% increased Evasion Rating
+  - Gain 1% of Cold damage as Extra Fire damage per 1% Chill Magnitude on enemy
+  - +(60-100) to maximum Mana
+  - +(20-30)% to Fire Resistance
+  - +(20-30)% to Cold Resistance
+- **The Bringer of Rain** (Decorated Helm) — req level:54,str:42,dex:42 — slug `the-bringer-of-rain` (armours)
+  - (600-800)% increased Armour and Evasion
+  - +(200-300) to Accuracy Rating
+  - 100% increased Critical Hit Chance
+  - (30-60) Life Regeneration per second
+  - Can't use Body Armour
+  - You can wield Two-Handed Axes, Maces and Swords in one hand
+  - This item gains bonuses from Socketed Items as though it was a Body Armour
+  - Has 4 Augment Sockets (Hidden)
+- **The Hallowed Monarch** (Lavish Crown) — req level:54,str:42,int:42 — slug `the-hallowed-monarch` (armours)
+  - Grants Skill: Level 13 Holyflame Link
+  - (150-200)% increased Armour and Energy Shield
+  - +(10-15) to all Attributes
+  - +(10-15)% to all Elemental Resistances
+  - 50% increased Light Radius
+  - On Killing a Rare monster, a random Linked Minion gains its Modifiers for 60 seconds
+- **Myris Uxor** (Covert Hood) — req level:57,dex:81 — slug `myris-uxor` (armours)
+  - (40-60)% increased Evasion Rating
+  - +(100-150) to Accuracy Rating
+  - +(40-60) to maximum Mana
+  - You have Executioner
+- **Abyssus** (Goliath Greathelm) — req level:58,str:82 — slug `abyssus` (armours)
+  - (200-300)% increased Armour
+  - (30-40)% increased Critical Hit Chance
+  - +(10-20) to all Attributes
+  - Every Rage also grants 1 to 3 Added Physical Damage to Melee Attacks
+  - Every Rage also grants 1% increased physical Damage Taken
+  - Every Rage also grants 1 Life gained per enemy killed
+  - Extra gore
+- **Alpha's Howl** (Plumed Cap) — req level:61,dex:86 — slug `alphas-howl` (armours)
+  - Grants Skill: Level 14 Werewolf Pack
+  - (80-100)% increased Evasion Rating
+  - +60 to Spirit
+  - +(50-75)% to Cold Resistance
+  - Presence Radius is doubled
+  - Packleader
+- **Indigon** (Magus Tiara) — req level:61,int:86 — slug `indigon` (armours)
+  - (100-140)% increased Energy Shield
+  - +(80-120) to maximum Mana
+  - (5-10)% increased Cost of Skills for each 200 total Mana Spent Recently
+  - (10-15)% increased Spell damage for each 200 total Mana you have Spent Recently
+  - Mana Recovery other than Regeneration cannot Recover Mana
+- **Mind of the Council** (Death Mask) — req level:61,int:48,dex:48 — slug `mind-of-the-council` (armours)
+  - (150-200)% increased Evasion and Energy Shield
+  - +(60-90) to maximum Mana
+  - +(20-30)% to Lightning Resistance
+  - Attacks cost an additional 6% of your maximum Mana
+  - Attacks have Added maximum Lightning Damage equal to (6-9)% of maximum Mana
+- **Decree of Acuity** (Ancient Visor) — req level:65,str:59,dex:59 — slug `decree-of-acuity` (armours)
+  - (150-250)% increased Armour and Evasion
+  - +(25-35) to Dexterity
+  - Gain (15-30)% of Evasion Rating as extra Armour
+  - You are Blind
+  - The Effect of Blind on you is reversed
+- **Solus Ipse** (Grand Visage) — req level:65,str:36,int:36,dex:36 — slug `solus-ipse` (armours)
+  - (150-200)% increased Armour, Evasion and Energy Shield
+  - +(60-100) to maximum Mana
+  - 25% increased Light Radius
+  - Equipment and Skill Gems have 25% increased Attribute Requirements
+  - You can Socket 2 additional copies of each Lineage Support Gem, in different Skills
+- **Vestige of Darkness** (Tenebrous Crown) — req level:65,str:59,int:59 — slug `vestige-of-darkness` (armours)
+  - (150-200)% increased Armour and Energy Shield
+  - +(20-30) to Strength and Intelligence
+  - Physical damage from Hits Contributes to Chill Magnitude and Freeze Buildup
+  - Enemies in your Presence are Blinded
+  - The Bodach haunts your Presence
+
+## Rings
+
+- **Berek's Grip** (Two-Stone Ring) — req - — slug `bereks-grip` (rings)
+  - implicit: +(12-16)% to Cold and Lightning Resistances
+  - +(10-20) to Dexterity and Intelligence
+  - +(10-20)% to Cold and Lightning Resistances
+  - Hits against you have (35-50)% reduced Critical Hit Chance while you are Chilled
+  - Wind Skills which can be boosted by Elemental Ground Surfaces count as being boosted by Shocked Ground
+- **Berek's Pass** (Two-Stone Ring) — req - — slug `bereks-pass` (rings)
+  - implicit: +(12-16)% to Fire and Cold Resistances
+  - +(10-20) to Strength and Intelligence
+  - +(10-20)% to Fire and Cold Resistances
+  - Regenerate (1-2)% of maximum Life per second while Ignited
+  - Wind Skills which can be boosted by Elemental Ground Surfaces count as being boosted by Chilled Ground
+- **Berek's Respite** (Two-Stone Ring) — req - — slug `bereks-respite` (rings)
+  - implicit: +(12-16)% to Fire and Lightning Resistances
+  - +(10-20) to Strength and Dexterity
+  - +(10-20)% to Fire and Lightning Resistances
+  - (15-25)% increased Critical Damage Bonus while Shocked
+  - Wind Skills which can be boosted by Elemental Ground Surfaces count as being boosted by Ignited Ground
+- **Blackheart** (Iron Ring) — req - — slug `blackheart` (rings)
+  - implicit: Adds 1 to 4 Physical Damage to Attacks
+  - (3-6) Life Regeneration per second
+  - Adds (4-6) to (8-10) Chaos Damage to Attacks
+  - +(10-20)% of Armour also applies to Chaos Damage
+  - 25% chance to Intimidate Enemies for 4 seconds on Hit
+- **Doedre's Damning** (Lazuli Ring) — req - — slug `doedres-damning` (rings)
+  - implicit: +(20-30) to maximum Mana
+  - +(5-15)% to all Elemental Resistances
+  - Gain (1-10) Mana per enemy killed
+  - You can apply an additional Curse
+- **Eshtera's Path** (Ring) — req - — slug `eshteras-path` (rings)
+  - You can only Socket Sapphire Jewels in this item
+  - (10-20)% increased Rarity of Items found
+  - +(10-20) to all Attributes
+  - +(5-10)% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier
+- **Glowswarm** (Lazuli Ring) — req - — slug `glowswarm` (rings)
+  - implicit: +(20-30) to maximum Mana
+  - +(40-60) to maximum Mana
+  - (20-30)% increased Flask Mana Recovery rate
+  - Mana Flasks gain (0.3-0.5) charges per Second
+  - Using a Mana Flask grants Guard equal to 100% of Flask's recovery amount for 4 seconds
+- **Grip of Kulemak** (Abyssal Signet) — req - — slug `grip-of-kulemak-3` (rings)
+  - implicit: Inflict Abyssal Wasting on Hit
+  - (20-30)% reduced Presence Area of Effect
+  - (20-30)% reduced Light Radius
+  - [Can gain 0-4 custom Desecrated Modifiers]
+- **Grip of Kulemak** (Abyssal Signet) — req - — slug `grip-of-kulemak-5` (rings)
+  - implicit: Inflict Abyssal Wasting on Hit
+  - (20-30)% reduced Presence Area of Effect
+  - (20-30)% reduced Light Radius
+  - [Can gain 0-4 custom Desecrated Modifiers]
+- **Grip of Kulemak** (Abyssal Signet) — req - — slug `grip-of-kulemak-2` (rings)
+  - implicit: Inflict Abyssal Wasting on Hit
+  - (20-30)% reduced Presence Area of Effect
+  - (20-30)% reduced Light Radius
+  - [Can gain 0-4 custom Desecrated Modifiers]
+- **Grip of Kulemak** (Abyssal Signet) — req - — slug `grip-of-kulemak` (rings)
+  - implicit: Inflict Abyssal Wasting on Hit
+  - (20-30)% reduced Presence Area of Effect
+  - (20-30)% reduced Light Radius
+  - [Can gain 0-4 custom Desecrated Modifiers]
+- **Grip of Kulemak** (Abyssal Signet) — req - — slug `grip-of-kulemak-4` (rings)
+  - implicit: Inflict Abyssal Wasting on Hit
+  - (20-30)% reduced Presence Area of Effect
+  - (20-30)% reduced Light Radius
+  - [Can gain 0-4 custom Desecrated Modifiers]
+- **Icefang Orbit** (Iron Ring) — req - — slug `icefang-orbit` (rings)
+  - implicit: Adds 1 to 4 Physical Damage to Attacks
+  - Adds (5-7) to (9-13) Physical Damage to Attacks
+  - +(20-30) to Dexterity
+  - All Damage taken from Hits while Poisoned Contributes to Magnitude of Chill on you
+  - All Damage from Hits against Poisoned targets Contributes to Chill Magnitude
+  - (25-35)% increased Magnitude of Poison you inflict
+- **Kalandra's Touch** (Ring) — req - — slug `kalandras-touch` (rings)
+  - Reflects opposite Ring
+- **Prized Pain** (Iron Ring) — req - — slug `prized-pain` (rings)
+  - implicit: Adds 1 to 4 Physical Damage to Attacks
+  - +(20-30) to Strength
+  - Skills Gain 10% of Mana Cost as Extra Life Cost
+  - (24-35) to (36-53) Physical Thorns damage
+  - (15-25)% chance to deal your Thorns Damage to Enemies you Hit with Melee Attacks
+- **Safrin's Resolve** (Ring) — req - — slug `safrins-resolve` (rings)
+  - You can only Socket Ruby Jewels in this item
+  - (10-20)% increased Rarity of Items found
+  - +(10-20) to all Attributes
+  - +(5-10)% to Cold and Lightning Resistances per Equipped Item with a Fire Resistance Modifier
+- **Seed of Cataclysm** (Lazuli Ring) — req - — slug `seed-of-cataclysm` (rings)
+  - implicit: +(20-30) to maximum Mana
+  - 5% reduced Critical Spell Damage Bonus per Critical Hit you've dealt with Spells Recently
+  - (25-40)% increased Critical Hit Chance for Spells
+  - +(13-17)% to Chaos Resistance
+  - 10% increased Mana Cost of Skills
+  - (15-30)% chance for Spell Damage with Critical Hits to be Lucky
+- **Venopuncture** (Iron Ring) — req - — slug `venopuncture` (rings)
+  - implicit: Adds 1 to 4 Physical Damage to Attacks
+  - Adds (5-7) to (9-13) Physical Damage to Attacks
+  - +(20-30) to Strength
+  - (15-25)% increased Magnitude of Bleeding you inflict
+  - All Damage taken from Hits while Bleeding Contributes to Magnitude of Chill on you
+  - All Damage from Hits against Bleeding targets Contributes to Chill Magnitude
+  - Bleeding Enemies you Kill with Hits Shatter
+- **Zaida's Longevity** (Ring) — req - — slug `zaidas-longevity` (rings)
+  - You can only Socket Emerald Jewels in this item
+  - (10-20)% increased Rarity of Items found
+  - +(10-20) to all Attributes
+  - +(5-10)% to Fire and Lightning Resistances per Equipped Item with a Cold Resistance Modifier
+- **Blistering Bond** (Ruby Ring) — req level:8 — slug `blistering-bond` (rings)
+  - implicit: +(20-30)% to Fire Resistance
+  - +(40-60) to maximum Life
+  - (-15--10)% to Cold Resistance
+  - You take Fire Damage instead of Physical Damage from Bleeding
+  - Fire Damage also Contributes to Bleeding Magnitude
+  - Bleeding you inflict deals Fire Damage instead of Physical Damage
+- **Cracklecreep** (Ruby Ring) — req level:8 — slug `cracklecreep` (rings)
+  - implicit: +(20-30)% to Fire Resistance
+  - (20-30)% increased Fire Damage
+  - (3.1-6) Life Regeneration per second
+  - (20-30)% increased Mana Regeneration Rate
+  - Ignites you inflict spread to other Enemies that
+  - stay within 1.5 metres for 0.5 seconds
+- **Dream Fragments** (Sapphire Ring) — req level:12 — slug `dream-fragments` (rings)
+  - implicit: +(20-30)% to Cold Resistance
+  - (10-15)% increased maximum Mana
+  - (30-50)% increased Mana Regeneration Rate
+  - You cannot be Chilled or Frozen
+- **Polcirkeln** (Sapphire Ring) — req level:12 — slug `polcirkeln` (rings)
+  - implicit: +(20-30)% to Cold Resistance
+  - (20-30)% increased Cold Damage
+  - +(40-60) to maximum Mana
+  - +(10-15) to Strength
+  - Enemies Chilled by your Hits can be Shattered as though Frozen
+- **Whisper of the Brotherhood** (Sapphire Ring) — req level:12 — slug `whisper-of-the-brotherhood` (rings)
+  - implicit: +(20-30)% to Cold Resistance
+  - (5-10)% increased Skill Speed
+  - 100% of Cold Damage Converted to Lightning Damage
+  - +(10-20) to Dexterity
+  - (25-35)% increased Mana Regeneration Rate
+- **Call of the Brotherhood** (Topaz Ring) — req level:16 — slug `call-of-the-brotherhood` (rings)
+  - implicit: +(20-30)% to Lightning Resistance
+  - 100% of Lightning Damage Converted to Cold Damage
+  - +(10-20) to Intelligence
+  - (25-35)% increased Mana Regeneration Rate
+  - (20-30)% increased Freeze Buildup
+- **Levinstone** (Topaz Ring) — req level:16 — slug `levinstone` (rings)
+  - implicit: +(20-30)% to Lightning Resistance
+  - +(40-60) to maximum Mana
+  - (10-20)% increased chance to Shock
+  - Lightning Skills Chain +1 times
+  - (10-20)% increased Magnitude of Shock you inflict
+- **The Burrower** (Topaz Ring) — req level:16 — slug `the-burrower` (rings)
+  - implicit: +(20-30)% to Lightning Resistance
+  - -10% to Cold Resistance
+  - (30-50)% increased Mana Regeneration Rate
+  - Lightning Damage of Enemies Hitting you is Unlucky
+- **Blackflame** (Amethyst Ring) — req level:20 — slug `blackflame` (rings)
+  - implicit: +(7-13)% to Chaos Resistance
+  - Ignite you inflict deals Chaos Damage instead of Fire Damage
+  - (15-30)% increased Mana Regeneration Rate
+  - (80-100)% increased Ignite Magnitude
+  - (60-75)% reduced Ignite Duration on Enemies
+  - Withered you inflict also increases Fire Hit Damage Taken
+  - Withered does not expire on Enemies Ignited by you
+- **Ming's Heart** (Amethyst Ring) — req level:20 — slug `mings-heart` (rings)
+  - implicit: +(7-13)% to Chaos Resistance
+  - Gain (30-40)% of Damage as Extra Chaos Damage
+  - 20% reduced maximum Life
+  - 30% reduced Global Armour, Evasion and Energy Shield
+- **Original Sin** (Amethyst Ring) — req level:20 — slug `original-sin` (rings)
+  - implicit: +(7-13)% to Chaos Resistance
+  - 100% of Elemental Damage Converted to Chaos Damage
+  - +(17-23)% to Chaos Resistance
+  - Chaos Resistance of Enemies in your Presence is 0
+- **Veilpiercer** (Amethyst Ring) — req level:20 — slug `veilpiercer` (rings)
+  - implicit: +(7-13)% to Chaos Resistance
+  - +(60-100) to maximum Mana
+  - +(15-25) to Intelligence
+  - Curses you inflict can affect Hexproof Enemies
+  - Curses you inflict spread to enemies within 3 metres when Cursed enemy dies
+  - Gain 1 Dark Whisper every second there is a Cursed Enemy in your Presence
+  - (20-40)% increased Damage with Hits against targets in your Presence
+- **Death Rush** (Emerald Ring) — req level:26 — slug `death-rush` (rings)
+  - implicit: +(120-160) to Accuracy Rating
+  - +(75-125) to Accuracy Rating
+  - +(75-125) to Evasion Rating
+  - Leech 5% of Physical Attack Damage as Life
+  - You gain Onslaught for 4 seconds on Kill
+- **Thief's Torment** (Emerald Ring) — req level:26 — slug `thiefs-torment` (rings)
+  - implicit: +(120-160) to Accuracy Rating
+  - (30-40)% increased Rarity of Items found
+  - +(10-15)% to all Elemental Resistances
+  - Gain 25 Life per Enemy Hit with Attacks
+  - Can't use other Rings
+  - Gain 15 Mana per Enemy Hit with Attacks
+  - 50% reduced Duration of Curses on you
+- **Vigilant View** (Emerald Ring) — req level:26 — slug `vigilant-view` (rings)
+  - implicit: +(120-160) to Accuracy Rating
+  - +(100-150) to Accuracy Rating
+  - +(100-150) to Evasion Rating
+  - (10-20)% increased Rarity of Items found
+  - +(20-30) to Dexterity
+  - Enemies have an Accuracy Penalty against you based on Distance
+  - Maximum Chance to Evade is 50%
+- **Evergrasping Ring** (Pearl Ring) — req level:32 — slug `evergrasping-ring` (rings)
+  - implicit: (7-10)% increased Cast Speed
+  - +(60-100) to maximum Mana
+  - Allies in your Presence Gain (15-25)% of Damage as Extra Chaos Damage
+  - Enemies in your Presence Gain (6-12)% of Damage as Extra Chaos Damage
+- **Heartbound Loop** (Pearl Ring) — req level:32 — slug `heartbound-loop` (rings)
+  - implicit: (7-10)% increased Cast Speed
+  - Minions have (10-15)% increased maximum Life
+  - (10-15) Life Regeneration per second
+  - (20-40)% increased Mana Regeneration Rate
+  - 300 Physical Damage taken on Minion Death
+  - Minions Revive (10-15)% faster
+- **Snakepit** (Pearl Ring) — req level:32 — slug `snakepit` (rings)
+  - implicit: (7-10)% increased Cast Speed
+  - (20-30)% increased Spell Damage
+  - (10-15)% increased Cast Speed
+  - Left ring slot: Projectiles from Spells cannot Chain
+  - Left ring slot: Projectiles from Spells Fork
+  - Right ring slot: Projectiles from Spells Chain +1 times
+  - Right ring slot: Projectiles from Spells cannot Fork
+  - Projectiles from Spells cannot Pierce
+- **Gifts from Above** (Prismatic Ring) — req level:35 — slug `gifts-from-above` (rings)
+  - implicit: +(7-10)% to all Elemental Resistances
+  - (20-30)% increased Critical Hit Chance
+  - (20-30)% increased Light Radius
+  - (20-30)% increased Rarity of Items Dropped by Enemies killed with a Critical Hit
+  - You have Consecrated Ground around you while stationary
+- **The Taming** (Prismatic Ring) — req level:35 — slug `the-taming` (rings)
+  - implicit: +(7-10)% to all Elemental Resistances
+  - +(10-20)% to all Elemental Resistances
+  - (10-20)% increased Damage for each type of Elemental Ailment on Enemy
+  - Wind Skills which can be boosted by Elemental Ground Surfaces can be boosted by multiple Elemental Ground Surfaces
+  - Wind Skills which can be boosted by Elemental Ground Surfaces count as being boosted by Ignited, Shocked, and Chilled Ground
+- **Andvarius** (Gold Ring) — req level:40 — slug `andvarius` (rings)
+  - implicit: (6-15)% increased Rarity of Items found
+  - (50-70)% increased Rarity of Items found
+  - +10 to Dexterity
+  - -20% to all Elemental Resistances
+- **Perandus Seal** (Gold Ring) — req level:40 — slug `perandus-seal` (rings)
+  - implicit: (6-15)% increased Rarity of Items found
+  - +(30-50) to maximum Mana
+  - +(5-10) to all Attributes
+  - (10-15)% increased Quantity of Gold Dropped by Slain Enemies
+- **Ventor's Gamble** (Gold Ring) — req level:40 — slug `ventors-gamble` (rings)
+  - implicit: (6-15)% increased Rarity of Items found
+  - +(0-80) to maximum Life
+  - +(0-20) to Spirit
+  - (-25-25)% reduced Rarity of Items found
+  - (-40-40)% to Fire Resistance
+  - (-40-40)% to Cold Resistance
+  - (-40-40)% to Lightning Resistance
+- **Bursting Decay** (Unset Ring) — req level:44 — slug `bursting-decay` (rings)
+  - implicit: Grants 1 additional Skill Slot
+  - Grants 1 additional Skill Slots
+  - (15-25)% increased Rarity of Items found
+  - +(17-23)% to Chaos Resistance
+  - Lose 5% of maximum Life per second
+  - Attacks have added Physical damage equal to 3% of maximum Life
+
+## Targes
+
+- **Arvil's Wheel** (Hardwood Targe) — req level:1 — slug `arvils-wheel` (armours)
+  - Grants Skill: Parry
+  - (60-100)% increased Armour and Evasion
+  - +(40-60) to maximum Life
+  - +(40-60) to maximum Mana
+  - Lose 1% of maximum Life on Kill
+  - Lose 1% of maximum Mana on Kill
+  - (30-50)% increased Skill Effect Duration
+- **Merit of Service** (Pelage Targe) — req level:8,str:9,dex:9 — slug `merit-of-service` (armours)
+  - Grants Skill: Raise Shield
+  - (20-25)% increased Block chance
+  - (60-80)% increased Armour and Evasion
+  - +(60-80) to Stun Threshold
+  - Allies in your Presence have Block Chance equal to yours
+- **Feathered Fortress** (Crescent Targe) — req level:26,str:22,dex:22 — slug `feathered-fortress` (armours)
+  - Grants Skill: Parry
+  - +(20-30) to Strength
+  - +(20-30) to Dexterity
+  - +(20-30)% to Fire Resistance
+  - +(20-30)% to Cold Resistance
+  - No Movement Speed Penalty from Blocking Skills
+- **Eyes of the Runefather** (Venerable Defender) — req level:62,str:64,dex:64 — slug `eyes-of-the-runefather` (armours)
+  - (300-400)% increased Armour and Evasion
+  - +(40-50)% to Cold Resistance
+  - Off-hand Hits inflict Runefather's Challenge
+  - Inflicts Runefather's Challenge on enemies 6 metres in front of you when raised, no more than once every 2 seconds
+  - Gain 1 Runefather's Boast per Power of targets affected by Runefather's Challenge you kill
+
+## Tower Shields
+
+- **Dionadair** (Splintered Tower Shield) — req level:1 — slug `dionadair` (armours)
+  - Grants Skill: Raise Shield
+  - (60-80)% increased Armour
+  - +(10-15) to Strength
+  - (3-5) Life Regeneration per second
+  - 20% reduced Stun Threshold
+  - Stun Threshold is Doubled while Blocking
+- **Wulfsbane** (Painted Tower Shield) — req level:6,str:11 — slug `wulfsbane` (armours)
+  - Grants Skill: Raise Shield
+  - +(40-60) to maximum Life
+  - +(10-15) to Strength
+  - +(60-80) to Stun Threshold
+  - Intimidate Enemies on Block for 8 seconds
+- **Doomgate** (Braced Tower Shield) — req level:12,str:19 — slug `doomgate` (armours)
+  - Grants Skill: Raise Shield
+  - (80-100)% increased Block chance
+  - (100-150)% increased Armour
+  - +(13-17)% to Chaos Resistance
+  - You take (25-40)% of damage from Blocked Hits
+  - Enemies are Culled on Block
+- **Window to Paradise** (Barricade Tower Shield) — req level:16,str:25 — slug `window-to-paradise` (armours)
+  - Grants Skill: Raise Shield
+  - (60-120)% increased Armour
+  - +(60-100) to maximum Mana
+  - +(10-15)% to all Elemental Resistances
+  - Inflict Elemental Exposure to enemies 3 metres in front of you
+  - for 4 seconds, every 0.25 seconds while Raised
+- **The Wailing Wall** (Effigial Tower Shield) — req level:21,str:32 — slug `the-wailing-wall` (armours)
+  - Grants Skill: Raise Shield
+  - 10% reduced Movement Speed
+  - (100-150)% increased Armour
+  - +(100-150) to Stun Threshold
+  - Cannot use Shield Skills
+- **Lycosidae** (Rampart Tower Shield) — req level:28,str:42 — slug `lycosidae` (armours)
+  - Grants Skill: Raise Shield
+  - (10-15)% increased Block chance
+  - (60-100)% increased Armour
+  - Accuracy Rating is Doubled
+  - Blocking Damage Poisons the Enemy as though dealing 200 Base Chaos Damage
+- **Redblade Banner** (Heraldric Tower Shield) — req level:33,str:48 — slug `redblade-banner` (armours)
+  - Grants Skill: Raise Shield
+  - (20-30)% increased Block chance
+  - (80-120)% increased Armour
+  - +(20-30) to Strength
+  - +(100-150) to Stun Threshold
+  - Enemies in your Presence have double Power
+  - Gain Redblade Ferocity for 8 seconds when your Warcry counts at least 20 Power
+- **Svalinn** (Crucible Tower Shield) — req level:45,str:64 — slug `svalinn` (armours)
+  - Grants Skill: Raise Shield
+  - Grants Skill: Level 14 Cast on Block
+  - +(50-100) to maximum Runic Ward
+  - (200-300)% increased Armour
+  - Chance to Block Damage is Lucky
+  - You take (0-20)% of damage from Blocked Hits
+- **Chernobog's Pillar** (Blacksteel Tower Shield) — req level:61,str:86 — slug `chernobogs-pillar` (armours)
+  - Grants Skill: Raise Shield
+  - (100-150)% increased Armour
+  - Gain 1% of damage as Fire damage per 1% Chance to Block
+  - +(30-40)% to Fire Resistance
+  - +(23-29)% to Chaos Resistance
+  - +(150-200) to Stun Threshold
+- **Nightfall** (Fortress Tower Shield) — req level:70,str:99 — slug `nightfall` (armours)
+  - Grants Skill: Raise Shield
+  - Grants Skill: Soaring Midnight
+  - +150 Strength Requirement
+  - 19% increased Block chance
+  - 285% increased Armour
+  - 19% of Fire damage taken as Cold damage
+  - 13% of Lightning damage taken as Cold Damage
+- **The Surrender** (Vaal Tower Shield) — req level:75,str:107 — slug `the-surrender` (armours)
+  - Grants Skill: Raise Shield
+  - (40-60)% increased Block chance
+  - (150-200)% increased Armour
+  - +(150-200) to Stun Threshold
+  - Recover 4% of maximum Life when you Block

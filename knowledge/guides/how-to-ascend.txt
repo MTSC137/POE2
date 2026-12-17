@@ -1,0 +1,188 @@
+Use your favourite features in-game with our Desktop App
+PoE 2
+How to Ascend in PoE 2 (All 8 Ascendancy Points)
+Beginner
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+Dec 11, 2026
+58 Favorites
+58
+0
+Share
+Ascendancy Class Overview
+In PoE 2, Ascendancy Classes are choices to further specialize your Class.
+On launch, Path of Exile 2 will have
+10 Classes
+, and each is planned to have three Ascendancy Classes once the game is fully complete. As it stands, each of the 10 Classes currently has at least 2, while most have 3.
+You will be able to Ascend starting in
+Act 2
+, and each Ascendancy will have a special
+Passive Tree
+that will greatly empower your character.
+Here's some quick notes on Ascendancy Classes:
+You can get up to 8 points for the Ascendancy Tree.
+You can change your Ascendancy at a later time
+You can
+Respec
+Passives on your Ascendancy in the same way you do for regular Passive Points. (Speak to The Hooded one or Doryani in town. It will cost Gold to refund)
+If you want to take a look at each Class, you can take a look at our full
+Ascendancy Class Breakdown.
+How to Find Djinn Barya and Inscribed Ultimatum
+There are currently two ways to Ascend in Path of Exile 2 with a third method being planned
+You Ascend by completing either Trial:
+Trial of the Sekhemas
+Trial of Chaos
+Trial of the Ancestors (Unreleased)
+Players will need to present a key in order to access each of the various Trials. Higher level keys grant access to higher level versions of the Trial that grant additional Ascendancy Passive Points.
+Completing each difficulty will grant your character 2 Ascendancy Passive Points if done in order. However, players can choose to forego completing earlier versions of Trials and instead jump straight into the harder versions to acquire more than 2 Points at a time.
+Trial Keys
+Djinn Barya (
+Trial of the Sekhemas
+)
+Inscribed Ultimatum (Trial of Chaos)
+Trial Keys will display whether completing that Trial difficulty  will grant additional Passive Points
+Djinn Barya
+In Act 2, you will encounter
+Balbala, the Traitor
+in
+Traitor's Passage
+. Defeating her will drop a Djinn Barya and unlock the Ascension Quest on your quest log.
+From there, Djinn Baryas will be found randomly as a monster drop. You can then use these higher level Djinn Baryas to enter the Trial of the Sekhemas with higher difficulties.
+If you fail the first Trial of the Sekhemas, you will still keep your Djinn Barya and keep retrying.
+At higher difficulty levels, you will lose the Djinn Barya upon failing, and will need to find/use another Djinn Barya to try again.
+Inscribed Ultimatum
+Inscribed Ultimatums follow the same logic as Djinn Baryas. You will find your first one in
+Act 3
+from
+Xyclucian, the Chimera
+in the
+Chimeral Wetlands.
+You are allowed to fail the first difficulty and keep trying with the same Inscribed Ultimatum, but at higher difficulties, you will lose your Inscribed Ultimatum upon failing and will need to find one again.
+Trial Locations
+Accessing the Trials
+Each of the Trials can be accessed for the first time during the Campaign
+Trial of the Sekhemas
+After defeating Balbala in Traitor's Passage and acquiring a Djinn Barya, you can head back to The Ardura Caravan (Town) and click the Desert Map. This will bring up the overworld map where players can travel to the Trial of the Sekhemas. After travelling to this area for the first time and collecting the Waypoint, players will be able to access it from Waypoints
+Players can then approach the Relic Altar into which they can place their Djinn Barya to begin the Trial
+Trial of Chaos
+The Trial of Chaos can be first accessed in The Chimeral Wetlands after defeating Xyclucian, the Chimera in the same area. Xyclucian will always drop an Inscribed Ultimatum
+After entering, players can place an Inscribed Ultimatum on the Temple Offering to access the Trial. Collecting the Waypoint at the start of the area will allow players to access this area from all other Waypoints
+How to Ascend Breakdown
+First Ascension (2 Points)
+Obtained From
+Djinn Barya
+: Dropped from Balbala, the Traitor in Traitor's Passage (Act 2),
+Twin Rare Vulture enemies in Deshar
+Second Ascension (4 Points)
+Obtained From
+Djinn Barya:
+Area Level 45-59
+(Random Monster Drop)
+Inscribed Ultimatum
+: Dropped from Xyclucian, the Chimera in Chimeral Wetlands (Act 3)
+Third Ascension (6 Points)
+Obtained From
+Djinn Barya
+: Area Level 60-74 Trials: 3
+Inscribed Ultimatum:
+Area Level 60-74 Number of Trials: 10
+During Early Access, players could acquire a guaranteed Area Level 60 Djinn Barya from a boss in the Interludes, but this was changed in Patch 1.0. There will likely be a new guaranteed drop from a boss in an area Level 60+ in Act 5 or 6
+Fourth Ascension (8 Points)
+Obtained From: Random Monster Drop
+Djinn Barya: Area Level 75+ Trials: 4, Defeat final boss
+Inscribed Ultimatum: 75-80:
+Defeat the Trialmaster
+Djinn Barya and Inscribed Ultimatums can also be acquired from random monster drops, but the fixed location of each of these Keys is listed above
+Additional Tips
+To close things off, here are some additional tips regarding the Ascension Trials.
+Balbala, the Traitor
+When fighting Balbala, she will occasionally disappear. The room will slowly fill with
+Poison
+Gas until you find her by walking around. When you find her, she will proceed to slam the ground around her, so be prepared to
+Dodge Roll
+away.
+Xyclucian, the Chimera
+When fighting Xyclucian, it will jump onto a stone pillar. Attack the stone pillar to break it. Xyclucian will fall down stunned, giving you a window of time to deal damage uninterrupted.
+Trial of the Sekhemas
+While in the Trial of the Sekhemas, you have an Honour resource that is removed when you get hit. Losing all your Honour will result in a failed run.
+To mitigate this, players can use
+Relics
+that grant Honour Resistance. This will greatly reduce the Honour damage you take from hits, letting you complete a run more easily.
+Monsters in the Trial of the Sekhemas will drop Relics which can be used to boost your power throughout the Trial and can be placed in the Relic Altar at the start of a run.
+Trial of Chaos
+The Trial of Chaos
+is a multifloor dungeon that players during which players will need to complete various areas while selecting a debuff and reward in between each challenge room. As players progress, the debuffs will begin to stack and after every few floors, they will need to defeat a boss.
+During the campaign, the Trial of Chaos will only contain a few floors, with a boss found at the end of the sequence. After defeating the boss, players will be able to Ascend.
+With the use of higher Area Level Inscribed Ultimatums found later in the campaign and within the
+Endgame
+, players will need to run 10 floors before reaching the final room where they will encounter The Trial Master where they can collect their accumulated rewards. Within the 10 Rooms, players will encounter three different boss encounters and build up Pending Rewards as well as modifiers that will increase the difficulty of the Trial.
+For a full guide on the Trial, you can click the link here:
+Trial of Chaos Guide
+Comments
+0
+Top
+Newest
+Oldest
+Newest
+Table of Contents
+1
+.
+Ascendancy Class Overview
+2
+.
+How to Find Djinn Barya and Inscribed Ultimatum
+3
+.
+Trial Locations
+Accessing the Trials
+4
+.
+How to Ascend Breakdown
+First Ascension (2 Points)
+Second Ascension (4 Points)
+Third Ascension (6 Points)
+Fourth Ascension (8 Points)
+5
+.
+Additional Tips
+6
+.
+Comments
+Back to top
+Latest Guides
+All Permanent Buffs from Campaign
+By
+Mobalytics
+∙
+Updated on
+Dec 16, 2026
+Beginner
+Beginner
+Guide: Runes, Sockets, & Soul Cores
+By
+Mobalytics
+∙
+Updated on
+Dec 16, 2026
+Crafting
+Crafting
+Infiltrator - Shadow Ascendancy Class Overview, Tree, & Passives
+By
+Mobalytics
+∙
+Updated on
+Dec 16, 2026
+Classes
+Classes
+PoE 2 Stash Tabs Guide
+By
+Lolcohol
+LIVE
+∙
+Updated on
+Dec 16, 2026
+Beginner
+Beginner

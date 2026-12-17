@@ -1,0 +1,193 @@
+Path of Exile 2
+Guides
+Warrior Guide - Overview, Skills, and Ascendancies
+PoE 2 
+Warrior Guide - Overview, Skills, and Ascendancies
+Classes
+By
+Mobalytics
+Follow
+Updated on
+Dec 11, 2026
+9
+Warrior Overview
+
+The Warrior is Path of Exile 2's brawler, crushing enemies with oversized maces, slams and warcries. He has been playable since early access launched in December 2024, remains a core class in the 1.0 full release, and is the most forgiving melee class to learn on.
+
+Warrior Attributes and Passive Tree Starting Position
+
+The Warrior is a pure Strength class, starting with 15 Strength, 7 Dexterity and 7 Intelligence. He starts in the lower left of the passive tree in the Strength zone and is the only class with that start to himself. Nearby clusters focus on armour, life, stun, melee damage, maces, shields and totems.
+
+Warrior Signature Weapons and Skills
+
+One- and two-handed maces, with shields as a strong secondary option. Signature skills include 
+Boneshatter
+, 
+Earthquake
+, 
+Rolling Slam
+, 
+Leap Slam
+, 
+Hammer of the Gods
+, 
+Seismic Cry
+, 
+Infernal Cry
+, 
+Shield Charge
+, 
+Shockwave Totem
+, 
+Ancestral Warrior Totem
+ and the new 1.0 mace skill 
+Molten Forge
+.
+
+Warrior Playstyle and Vibe
+
+Slow, heavy and deliberate. Each slam lands like a truck, warcries empower your next hits, and thick armour lets you stand in the middle of a fight. You trade speed for impact and staying power.
+
+Warrior Strengths
+Very tanky from armour, life and active blocking with shields.
+Huge single-hit damage and heavy stun, great for bosses.
+Beginner-friendly early game.
+Warrior Weaknesses
+Heavy attacks and limited movement make mapping slower than other classes, though 1.0 helped: most mace skills lost their Attack Speed Penalty and now use Added Attack Time, which scales with attack speed (two-handed maces benefit most), and skill movement now scales with movement speed.
+Melee range puts you close to boss mechanics.
+Armour alone struggles against elemental and chaos damage.
+Best Warrior Builds
+
+Popular archetypes are slam and warcry builds, totem builds, shield-and-mace builds and armour-stacking fire builds. In 1.0, the Warrior area of the passive tree gained 22 new Fissure passives and 37 new Totem passives (shared with the Druid), all Slam Aftershock chance is now Surpassing, and totem skill costs are now paid by you. On the downside, Armour Break sources were removed from the passive tree, and all skills that create Molten Fissures (such as Volcanic Fissure and Forge Hammer) now deal 70% less damage with Aftershocks.
+
+Warrior Ascendancy Classes
+
+The Warrior has three ascendancies: the Titan, who hits once and hits hard; the Warbringer, who masters warcries, totems and armour breaking; and the Smith of Kitava, who forges fiery weapons and enchanted armour. You choose one after completing your first Ascendancy Trial.
+
+Warbringer
+
+
+
+
+Go to Ascendancy Page
+
+The Warbringer has passive nodes that synergize with Totems, Warcries, Armour Break and Block. There are also passives that further empower your Shield as one of your main defensive layers. Since 1.0 removed Armour Break from the passive tree, the Warbringer is now one of the best ways to break armour.
+
+Titan
+
+
+
+
+Go to Ascendancy Page
+
+The Titan is all about big Slams and stunning enemies. If you want to do slow but powerful attacks, the Titan is for you. There are also a few utility passives such as a larger backpack, more maximum life, more Armour, and more.
+
+Smith of Kitava
+
+
+
+
+Go to Ascendancy Page
+
+The Smith of Kitava is all about transforming your Body Armour into a build-your-own, specialised piece of equipment, granting powerful defensive effects such as Max Life, Max Res, Regeneration and more.
+
+Warrior Skill Gems
+Tier 1
+Earthquake
+ 
+Boneshatter
+ 
+Rolling Slam
+ 
+Tier 3
+Shield Charge
+ 
+Armour Breaker
+ 
+Shockwave Totem
+ 
+Infernal Cry
+ 
+Tier 5
+Molten Blast
+ 
+Resonating Shield
+ 
+Perfect Strike
+ 
+Tier 7
+Shield Wall
+ 
+Leap Slam
+ 
+Earthshatter
+ 
+Volcanic Fissure
+ 
+Tier 9
+Sunder
+ 
+Fortifying Cry
+ 
+Forge Hammer
+ 
+Tier 11
+Supercharged Slam
+ 
+Seismic Cry
+ 
+Stampede
+ 
+Tier 13
+Ancestral Warrior Totem
+ 
+Hammer of the Gods
+ 
+Ancestral Cry
+ 
+
+1.0 added a new mace skill, 
+Molten Forge
+. Its gem tier has not been confirmed yet, so it is not placed in the list above.
+
+Spirit Gems
+Tier 4
+Herald of Ash
+ 
+Magma Barrier
+ 
+Scavenged Plating
+ 
+Iron Ward
+ 
+Tier 8
+Time of Need
+ 
+Overwhelming Presence
+ 
+Tier 14
+Berserk
+ 
+Dread Banner
+ 
+
+Find the Best Warrior Builds for PoE 2
+
+Check out Warrior builds from our team of partners and creators
+
+Explore our Warrior Builds!
+Table of Contents
+1. Warrior Overview
+Warrior Attributes and Passive Tree Starting Position
+Warrior Signature Weapons and Skills
+Warrior Playstyle and Vibe
+Warrior Strengths
+Warrior Weaknesses
+Best Warrior Builds
+2. Warrior Ascendancy Classes
+Warbringer
+Titan
+Smith of Kitava
+3. Warrior Skill Gems
+Spirit Gems
+Back to top

@@ -1,0 +1,204 @@
+Path of Exile 2
+Guides
+Shadow - Overview, Skills and Ascendancies
+PoE 2 
+Shadow - Overview, Skills and Ascendancies
+Beginner
+By
+Lolcohol
+Follow
+LIVE
+Updated on
+Dec 11, 2026
+4
+0
+Shadow Overview
+
+The Shadow is one of two Classes added in Path of Exile 2's 1.0 Full Release, which launched on December 11 2026. A descendant of the Perandus lineage, he lurks unseen, using Daggers, Traps and Shades to bring down his foes.
+
+This is the second hybrid Dexterity/Intelligence Class, originating at the top right of the Passive Skill Tree at the same location as the Monk.
+
+Starting Attributes
+Strength: 7
+Intelligence: 11
+Dexterity: 11
+
+The starting location on the Passive Skill Tree enables the Shadow to specialise into nodes that boost Evasion, Energy Shield, Critical Hits as well as damage with Daggers and Traps.
+
+In 1.0, 166 new Shadow-themed Passive Skills were added to the Shadow and Monk section of the Passive Skill Tree, along with the 
+Embrace the Night
+ Keystone to the north-east of the shared starting location, which replaces your Spirit with Nightguard that absorbs damage before your Life or Energy Shield.
+
+Daggers and Traps 
+
+The standard weapon of the Shadow is the Dagger, but his skillset also enables him to utilise Traps, and 1.0 added over 20 Dagger and over 20 Trap base types. Dagger and Trap Skills, combined with the new Stealth mechanic, allow for a dynamic, rapid gameplay style that rewards patience and clever combination of Skills
+
+Stealth
+
+The Shadow introduces a new mechanic called Stealth, that allows characters to slip out of sight of monsters before leaping out to perform devastating backstab attacks on unsuspecting enemies
+
+
+
+
+The Shadow can also summon Shades that will repeat attacks performed by the character as they move out of Stealth
+
+
+
+
+Many fan-favourite Skills are returning, such as 
+Ethereal Knives
+ and 
+Blade Vortex
+, which are built around Impale in 1.0: Ethereal Knives Impales enemies, and Blade Vortex Extracts Impales from nearby targets to create a whirling storm of blades around the Shadow.
+
+
+
+
+
+
+
+8 Trap Skills were added in 1.0, and these can be comboed in specific sequences to create different effects. For example, 
+Poison Trap
+ spews a cloud of poisonous gas that inflicts Necrotic Poison, and the cloud explodes when it is hit by a Detonator such as 
+Fire Trap
+.
+
+
+
+
+1.0 Shadow Skill Gems
+
+These are the Shadow's Dagger and Trap Skill Gems by Gemcutting tier:
+
+Tier 1: 
+Shroud
+, 
+Freezing Trap
+, 
+Ethereal Knives
+, 
+Viper Strike
+
+
+Tier 3: 
+Concussive Trap
+, 
+Pestilent Volley
+, 
+Blade of Night
+
+
+Tier 5: 
+Cobra Lash
+, 
+Fire Trap
+, 
+Whispers of the Damned
+, 
+Shadow Assault
+
+
+Tier 7: 
+Shadow Extraction
+, 
+Whirling Blades
+, 
+Poison Trap
+
+
+Tier 9: 
+Detonate
+, 
+Electrocution Trap
+, 
+Viper's Bite
+, 
+Duplicity
+
+
+Tier 11: 
+Null Trap
+, 
+Contingency Plan
+, 
+Blade Vortex
+
+
+Tier 13: 
+Cluster Trap
+, 
+Eclipse
+, 
+Nightmare
+, 
+Weaver's Trap
+
+
+
+Spirit Skill Gems:
+
+Tier 4: 
+Plague Bearer
+, 
+Ghost Dance
+, 
+Scrap Collector
+, 
+Jagged Edge
+
+
+Tier 8: 
+Herald of Plague
+, 
+Trail of Caltrops
+, 
+Grim Bargain
+
+
+Tier 14: 
+Cloak of Darkness
+
+
+Shadow Ascendancies
+
+The Shadow also comes with two new Ascendancies: the Infiltrator and the Assassin. 
+
+
+
+
+
+
+
+Infiltrator Ascendancy
+
+The Infiltrator is a master thief that is able to enhance his Traps, Shades and Dagger Skills.
+
+This Shadow Ascendancy is able to enhance the effect of their blind with Stolen Sight, or gain new abilities like Izaro's Prototype, that repeatedly detonates any nearby Hazards.
+
+For an overview on The Infiltrator Shadow Ascendancy, check out our guide here: Infiltrator Ascendancy Overview
+
+
+
+
+Assassin Ascendancy
+
+The Assassin thrives on death, chaining kills together to grow stronger. Stalk your prey, strike from the shadows, and let Poison, Curses and deadly ambushes do the work. The longer the killing spree goes, the deadlier you become.
+
+
+
+
+
+
+
+For a full overview of the Assassin Ascendancy, check out our guide here: PoE 2 Assassin Overview
+
+Further Reading
+
+To learn about the other Class added in 1.0, check out our Duelist guide here: Duelist Overview
+
+If you'd like to learn more about Path of Exile 2, check out some of our guides below
+
+PoE 2 Beginner Guides
+PoE 2 Build Guides
+PoE 2 Mechanics Guides
+PoE 2 Endgame Guides
