@@ -34,6 +34,9 @@ WEAP = {"sword": "ดาบ", "spear": "หอก", "dagger": "มีดสั�
 TH = {"str": "แดง", "dex": "เขียว", "int": "ฟ้า"}
 SUP_LABEL = {"str": "สีแดง (STR)", "dex": "สีเขียว (DEX)", "int": "สีฟ้า (INT)"}
 SUPMAP = [
+    ("Supports Spell Skills that Hit and you cast yourself", "Spell ที่ Hit (กดใช้เอง)"), ("Supports Spells that Hit", "Spell ที่ Hit"),
+    ("Supports Fire Spells you cast yourself", "Fire Spell (กดใช้เอง)"), ("Supports Fire Skills", "สกิล Fire ที่มีเลเวล"),
+    ("Supports Skills which have a Limit", "สกิลที่มี Limit (จำนวนจำกัด)"),
     ("Supports Melee Attacks that Hit and are made with Bladed weapons", "Melee Attack ที่ใช้อาวุธมีคม"),
     ("Supports Melee Attacks that Hit", "Melee Attack ที่ Hit"), ("Supports Melee Attacks", "Melee Attack"),
     ("Supports Attacks you use yourself that Hit", "Attack ที่ Hit (กดใช้เอง)"), ("Supports Attacks that Hit", "Attack ที่ Hit"),
@@ -49,9 +52,10 @@ SUPMAP = [
     ("Supports Skills which inflict Parried", "สกิลที่ทำให้ศัตรูติด Parried"),
     ("Supports Projectile Skills and any other Skills that Chain", "สกิล Projectile หรือสกิลที่ Chain"),
     ("Supports Chaos Skills", "สกิล Chaos ที่มีเลเวล"), ("Supports Lightning Skills", "สกิล Lightning ที่มีเลเวล"),
+    ("Supports Skills that you use yourself", "สกิลที่กดใช้เอง (ยกเว้นสกิลที่ใช้ Frenzy Charge อยู่แล้ว)"),
     ("Supports Skills which place you in Ready Stance", "สกิลที่พาเข้า Ready Stance"),
 ]
-COMMON = ["ใช้ได้กับ 1 สกิลต่อตัวละคร (ใส่ซ้ำสกิลอื่นไม่ได้)", "ทำให้สกิลที่ใส่ต้องการ attribute เพิ่ม"]
+COMMON = ["ใส่ซ้ำหลายสกิลได้ (ใช้ gem แยกสกิลละ 1 ชิ้น)", "ทำให้สกิลที่ใส่ต้องการ attribute เพิ่ม"]
 
 # Skills granted by ascendancy nodes (no gem, no colour).
 SPECIAL = {

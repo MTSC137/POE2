@@ -6,10 +6,16 @@ BUILDS holds the per-build plan. Edit and re-run:  python -I knowledge/tools/add
 Level ranges are approximate.
 """
 import html
+import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import fill_tooltips as ft  # noqa: E402
+
+TIERS = json.loads((ROOT / "knowledge/data/support-gem-tiers.json").read_text(encoding="utf-8"))
 
 # (key, label, approximate level range)
 STAGES = [
@@ -25,34 +31,169 @@ STAGES = [
 
 # Campaign checkpoints every build should not miss (Mobalytics 1.0 campaign checklist + how-to-ascend).
 COMMON = {
-    "a1": "Cowbell (Hunting Grounds) และส่ง Una's Lute = +2 แต้มต่อเควส · The Kind in the Mist (Freythorn) = +30 Spirit · Candlemass (Ogham Manor) = +20 Life",
-    "a2": "ฆ่า Balbala (Traitor's Passage) ได้ Djinn Barya → ทำ Trial of the Sekhemas = Ascendancy รอบ 1 (2 แต้ม) · Kabala (Keth) +2 แต้ม · ศาล Garukhan +10% Lightning Res",
-    "a3": "ฆ่า Xyclucian (Chimeral Wetlands) ได้ Inscribed Ultimatum → Trial of Chaos = Ascendancy รอบ 2 · Ignagduk (Azak Bog) = +30 Spirit · Venom Vial = เลือกบัฟถาวร · Flame Ritual ใน Azak Bog ฟาร์ม exp ได้ถึง ~Lv34",
-    "a4": "เลือก Kaom's หรือ Rakiata's Lesson (ถาวร) · Halls of the Dead ทำ 3 Test เลือก +5 attribute หรือ +resist · Omniphobia และ Yama = +2 แต้มต่อตัว · Volcanic Warrens ได้แหวนดีมาก",
-    "a5": "Blighted Crypt = +40 Spirit · The Cisterns = +5% Life · Grand Arena และ Den of Pleasure = +2 แต้มต่อที่",
-    "a6": "ฆ่า Oriana จบ campaign (+2 แต้ม) · เริ่มเก็บ Djinn Barya / Inscribed Ultimatum ระดับ 60–74 = Ascendancy รอบ 3",
-    "e1": "Ziggurat คุยกับ Doryani = +2 แต้ม · เปิด Waygate แล้วรีบไปหาบอสทุกแมพ · ไป Precursor Tower → Burning Monolith · Resist ต้องครบ 75% ก่อนขึ้น Tier 5+",
-    "e2": "Enigma Chambers (Tier 10) เก็บ Crisis Fragment → สู้ Arbiter of Ash · Barya / Ultimatum ระดับ 75+ = Ascendancy รอบ 4 (ครบ 8 แต้ม) · Atlas Tree เก็บ Waystone drop ก่อน",
+    "a1": [("The Kind in the Mist (Freythorn)", "+30 Spirit"), ("Cowbell (Hunting Grounds)", "+2 แต้ม"),
+           ("ส่ง Una's Lute", "+2 แต้ม"), ("Candlemass (Ogham Manor)", "+20 Life")],
+    "a2": [("Balbala (Traitor's Passage) → Trial of the Sekhemas", "Ascendancy รอบ 1"), ("Kabala (Keth)", "+2 แต้ม"),
+           ("ศาล Garukhan", "+10% Lightning Res")],
+    "a3": [("Xyclucian (Chimeral Wetlands) → Trial of Chaos", "Ascendancy รอบ 2"), ("Ignagduk (Azak Bog)", "+30 Spirit"),
+           ("Venom Vial", "เลือกบัฟถาวร"), ("Flame Ritual (Azak Bog)", "ฟาร์ม exp ถึง ~Lv34")],
+    "a4": [("Kaom's / Rakiata's Lesson", "เลือกบัฟถาวร"), ("Halls of the Dead ทำ 3 Test", "+5 attribute หรือ Resist"),
+           ("Omniphobia และ Yama", "+2 แต้มต่อตัว"), ("Volcanic Warrens", "แหวนดี")],
+    "a5": [("Blighted Crypt", "+40 Spirit"), ("The Cisterns", "+5% Life"), ("Grand Arena และ Den of Pleasure", "+2 แต้มต่อที่")],
+    "a6": [("ฆ่า Oriana จบ campaign", "+2 แต้ม"), ("เก็บ Barya / Ultimatum ระดับ 60–74", "ไว้ทำ Ascendancy รอบ 3")],
+    "e1": [("Barya / Ultimatum ระดับ 60–74", "Ascendancy รอบ 3"), ("คุยกับ Doryani (Ziggurat)", "+2 แต้ม"),
+           ("Precursor Tower → Burning Monolith", "เส้นทางหลัก"), ("Resist ธาตุ 75%", "ก่อนขึ้น Tier 5+")],
+    "e2": [("Barya / Ultimatum ระดับ 75+", "Ascendancy รอบ 4"), ("Enigma Chambers (Tier 10) เก็บ Crisis Fragment", "สู้ Arbiter of Ash"),
+           ("Atlas Tree", "เก็บ Waystone drop ก่อน")],
+}
+
+# one-line goal per stage, shown while the stage is collapsed
+KEYS = ("a1", "a2", "a3", "a4", "a5", "a6", "e1", "e2")
+# Support gems per stage. Tier of each support comes from support-gem-tiers.json (Mobalytics).
+# TIER_CAP (highest support tier expected) and SOCKETS are estimates; only Act 1 = tier 1 and
+# Act 2 = tier 2 are confirmed by the campaign checklist.
+TIER_CAP = {"a1": 1, "a2": 2, "a3": 3, "a4": 3, "a5": 4, "a6": 4, "e1": 5, "e2": 5}
+SOCKETS_MAIN = {"a1": 2, "a2": 2, "a3": 3, "a4": 3, "a5": 3, "a6": 4, "e1": 4, "e2": 5}
+SOCKETS = {"a1": 2, "a2": 2, "a3": 2, "a4": 2, "a5": 3, "a6": 3, "e1": 3, "e2": 4}
+# Mobalytics shows no tier for these, so the stage they appear in is a guess.
+GUESSED_TIER = {"bleed-i": 1, "bleed-ii": 3, "bleed-iii": 5, "bloodlust": 2, "premeditation": 1, "ferocity": 3,
+                "ruthless": 1, "pin-ii": 3, "pin-iii": 5, "armour-break": 1, "armour-break-ii": 3, "armour-break-iii": 5}
+# Prolonged Duration III adds a cooldown; Chain III and Bleed IV are outside the guides' recommendation.
+SKIP = {"Overabundance III", "Prolonged Duration III", "Chain III", "Bleed IV", "Shock Conduction II"}
+
+# Per build: (skill, first stage, last stage, main skill?, supports by priority). "+X" = filler used in the campaign only.
+LOADOUT = {
+    "thunder-breathing-master-at-arms-guide.html": [
+        ("Charged Slash", "a1", "e2", 1, "Lightning Attunement, Elemental Penetration, Amplification, Shock Conduction, Lightning Exposure, +Rapid Attacks"),
+        ("Bloodied Blade", "a1", "e2", 0, "Cleaving Stance, Defensive Stance, +Rapid Attacks"),
+        ("Rending Dash", "a2", "e2", 1, "Heavy Swing, Rapid Attacks, Cooldown Recovery, +Momentum"),
+        ("Shock and Awe", "a5", "e2", 0, "Lightning Mastery, Prolonged Duration"),
+        ("War Banner", "a1", "e2", 0, ""), ("Overwhelming Presence", "a3", "e2", 0, ""), ("Defiance Banner", "a5", "e2", 0, "")],
+    "tenno-heika-banzai-duelist-guide.html": [
+        ("Bloodied Blade", "a1", "a1", 1, "+Brutality, +Rapid Attacks"),
+        ("Blade Plunge", "a2", "a2", 1, "+Brutality, +Overchannel"),
+        ("Cyclone", "a3", "e2", 1, "Rapid Attacks, Rage, Stun, Freeze"),
+        ("Worldcutter", "a4", "e2", 1, "Heavy Swing, Concentrated Area, Brutality, Biting Frost, Overchannel"),
+        ("Engage", "a1", "e2", 0, "Stun, Ruthless, Shattering Parry"),
+        ("Intimidate", "a1", "e2", 0, "Premeditation, Enraged Warcry, Second Wind"),
+        ("Liberator's Chariot", "a2", "e2", 0, "Stun, Momentum, Ruthless, Magnified Area"),
+        ("Blood Rage", "a3", "e2", 0, ""), ("Echoing Strikes", "a4", "e2", 0, "Premeditation, Cooldown Recovery"),
+        ("Summon Squire", "a3", "e2", 0, "Freeze, Armour Break"), ("War Banner", "a2", "e2", 0, "")],
+    "kokuto-yoru-monk-chayula-guide.html": [
+        ("Cyclone", "a3", "e2", 1, "Rapid Attacks, Withering Touch, Rage, Chaos Attunement"),
+        ("Worldcutter", "a4", "e2", 1, "Heavy Swing, Concentrated Area, Supercritical, Overchannel, Chaos Attunement"),
+        ("Sand Scour", "a1", "e2", 0, "Stun, Ruthless, +Rapid Attacks"),
+        ("Blood Rage", "a3", "e2", 0, ""), ("Echoing Strikes", "a4", "e2", 0, "Premeditation, Cooldown Recovery"),
+        ("Despair", "a4", "e2", 0, "Heightened Curse, Focused Curse"),
+        ("Withering Presence", "a2", "e2", 0, "Prolonged Duration, Chaos Mastery"), ("Ghost Dance", "a3", "e2", 0, "Clarity, Vitality")],
+    "soulreaver-lich-1h-sword-guide.html": [
+        ("Slicing Winds", "a3", "e2", 1, "Rapid Attacks, Chaos Attunement, Supercritical, Withering Touch, Prolonged Duration"),
+        ("Charged Slash", "a1", "e2", 1, "Lightning Attunement, Chaos Attunement, Supercritical, Chain, Withering Touch"),
+        ("Sand Scour", "a1", "e2", 0, "Eroding Sands, Stun, Magnified Area"),
+        ("Earthrend", "a1", "e2", 0, "Rapid Attacks, Galvanising Blades, Magnified Area, Prolonged Duration"),
+        ("Perforate", "a2", "e2", 0, "Concentrated Area, Chaos Attunement, Heavy Swing, Gouge"),
+        ("Rending Dash", "a2", "e2", 0, "Momentum, Cooldown Recovery"),
+        ("Blade Conduit", "a4", "e2", 0, "Concentrated Area, Elemental Penetration, Chaos Attunement, Shock"),
+        ("Intimidate", "a1", "e2", 0, "Premeditation, Second Wind"),
+        ("Despair", "a4", "e2", 0, "Heightened Curse, Focused Curse, Cursed Ground"),
+        ("Withering Presence", "a2", "e2", 0, "Prolonged Duration, Chaos Mastery"), ("Blink", "a5", "e2", 0, "Clarity, Vitality")],
+    "amazon-crit-bleed-sword-guide.html": [
+        ("Perforate", "a2", "e2", 1, "Brutality, Deep Cuts, Heavy Swing, Gouge, Supercritical"),
+        ("Haemorrhage", "a1", "e2", 1, "Rapid Attacks, Brutality, Open Wound, Magnified Area"),
+        ("Worldcutter", "a4", "e2", 1, "Brutality, Heavy Swing, Deep Cuts, Supercritical, Concentrated Area"),
+        ("Bloodied Blade", "a1", "e2", 0, "Bleed, Brutality, Rapid Attacks, Close Combat"),
+        ("Engage", "a1", "e2", 0, "Shattering Parry, Stun, Ruthless"),
+        ("Rending Dash", "a2", "e2", 0, "Momentum, Cooldown Recovery, Brutality"),
+        ("Herald of Blood", "a2", "e2", 0, "Magnified Area, Brutality, Cannibalism"),
+        ("Wind Dancer", "a3", "e2", 0, "Precision, Vitality, Clarity")],
+    "black-swordsman-warbringer-dual-guide.html": [
+        ("Perforate", "a2", "e2", 1, "Bleed, Deep Cuts, Brutality, Open Wound, Rapid Attacks"),
+        ("Bloodied Blade", "a1", "e2", 1, "Rage, Magnified Area, Pin"),
+        ("Haemorrhage", "a1", "e2", 0, "Bloodlust, Heavy Swing, Close Combat, +Brutality, +Rapid Attacks"),
+        ("Intimidate", "a1", "e2", 0, "Premeditation"), ("Herald of Blood", "a1", "e2", 0, ""),
+        ("Combat Frenzy", "a3", "e2", 0, ""), ("Berserk", "a6", "e2", 0, ""), ("Encase in Jade", "e2", "e2", 0, "")],
+    "blood-hunter-witchhunter-spear-guide.html": [
+        ("Whirling Slash", "a1", "a1", 0, "+Brutality, +Rapid Attacks"),
+        ("Rake", "a1", "e2", 1, "Deep Cuts, Open Wound, Momentum, Magnified Area"),
+        ("Cull The Weak", "a1", "e2", 0, "Execute, Life Drain, Tear"),
+        ("Rapid Assault", "a2", "e2", 1, "Bleed, Rapid Attacks, Ferocity, Life Leech"),
+        ("Blood Hunt", "a2", "e2", 0, "Bloodlust, Heavy Swing, Brutality"),
+        ("Herald of Blood", "a1", "e2", 0, "Cannibalism"), ("Alchemist's Boon", "a3", "e2", 0, "Herbalism"),
+        ("Trail of Caltrops", "a5", "e2", 0, "")],
+    "flame-alchemist-stormweaver-guide.html": [
+        ("Spark", "a1", "a1", 0, "+Controlled Destruction"),
+        ("Flame Wall", "a1", "e2", 0, "Prolonged Duration, Ignite, Fire Exposure, Fiery Death"),
+        ("Living Bomb", "a1", "e2", 0, "Wildfire, Overabundance, Considered Casting, Magnified Area"),
+        ("Snap", "a1", "e2", 1, "Controlled Destruction, Considered Casting, Elemental Focus, Elemental Penetration, Magnified Area"),
+        ("Fireball", "a1", "a3", 0, "+Controlled Destruction, +Considered Casting, +Magnified Area"),
+        ("Firestorm", "a4", "e2", 1, "Considered Casting, Elemental Penetration, Prolonged Duration, Ancestral Inferno, Fire Mastery"),
+        ("Mana Remnants", "a1", "e2", 0, "Clarity"), ("Convalescence", "a3", "e2", 0, ""), ("Siphon Elements", "a5", "e2", 0, "")],
+}
+
+# Elements no guide shows in its skills section: (name, icon, class, description)
+EXTRA_SKILLS = {
+    "Spark": ("Spark-skill-icon-poe2-wiki-guide.png", "int", "ยิงประกายไฟฟ้าหลายลูก ใช้ยิงผ่าน Flame Wall ก่อนได้ Snap"),
+    "Fireball": ("Fireball-skill-icon-poe2-wiki-guide.png", "int", "ลูกไฟระเบิด กิน Fire Infusion แล้วยิงลูกไฟเล็กรอบวง ใช้แทน Firestorm ก่อน Lv41"),
+    "Whirling Slash": ("Whirling-slash-skill-icon-mobalytics.png", "dex", "หมุนหอกฟันรอบตัว ใช้เคลียร์มอนก่อนได้ Rake"),
+    "Blade Plunge": ("Blade-plunge-skill-icon-mobalytics.png", "str-dex", "ปักดาบลงพื้นแล้วระเบิดเป็นวงกว้าง ใช้ชั่วคราวก่อนได้ Cyclone"),
+    "Defiance Banner": ("Defiance-banner-skill-icon-mobalytics.png", "str-dex", "เต็ม Glory แล้วปักธง เพิ่ม Armour / Evasion / ความเร็วให้รอบตัว"),
+}
+
+GOALS = {
+    "flame-alchemist-stormweaver-guide.html": ("ได้คอมโบจุดไฟ → Snap", "ได้ Searing Touch", "Snap แรงขึ้น + ปุ่มฟื้น ES", "ได้ Firestorm ครบ 4 ปุ่ม", "Spirit 100 เปิดบัฟครบ", "ซ้อมคอมโบบอส", "Resist 75% + พายุไฟฟรี", "Firestorm 3 วง"),
+    "thunder-breathing-master-at-arms-guide.html": ("ฝึกกดค้าง → ปล่อย", "ได้ Rending Dash ครบ 3 ปุ่ม", "ใส่ support ให้ครบ + ออร่า", "เก็บ passive สาย Shock", "ได้ Shock and Awe ครบ 4 ปุ่ม", "ได้ชุดเกราะ Daresso's Defiance", "เปลี่ยนเป็น Sable Edge", "หาดาบ rare + gem Lv20"),
+    "tenno-heika-banzai-duelist-guide.html": ("ปั่น Arctic Cyclone เคลียร์มอน", "ได้รถศึก Liberator's Chariot", "ได้ Cyclone + Squire", "ปลดท่าไม้ตาย Worldcutter", "ซ้อมคอมโบ Worldcutter", "อัป gem + เพิ่มความอึด", "เปลี่ยนเป็น Sable Edge", "เลือกธง + ล่าบอสใหญ่"),
+    "kokuto-yoru-monk-chayula-guide.html": ("เข้า Sand Stance ด้วย Sand Scour", "ได้เปลวไฟ Chayula", "ได้ Cyclone สกิลหลัก", "ปลดท่าไม้ตาย Worldcutter", "ซ้อมคอมโบบอส", "อัป gem + เตรียมรอบ 3", "เปลี่ยนเป็น Makoto", "เปลวไฟแรงขึ้น + เพิ่ม ES"),
+    "soulreaver-lich-1h-sword-guide.html": ("หา Str/Dex ให้ถือดาบได้", "ได้ Perforate + Rending Dash", "ได้ Slicing Winds สกิลหลัก", "ได้ Despair + Accuracy", "ได้ Benevolence + Blink", "อัป gem + เตรียมรอบ 3", "ได้ Unholy Might + Cospri's Will", "ศัตรูติดคำสาปตายแล้วระเบิด"),
+    "amazon-crit-bleed-sword-guide.html": ("หา Str ให้ถือดาบได้", "ได้ Perforate ทำเลือดไหล", "คอมโบเลือดไหล + คริ", "ปลด Worldcutter (สาย 2H)", "ซ้อมคอมโบบอส", "เลือดไหลแรงขึ้น", "เปลี่ยนเป็น Sable Edge", "เลือกสายดาเมจหรือหลบ"),
+    "black-swordsman-warbringer-dual-guide.html": ("ดาบมือเดียวคู่ + เก็บ Str", "ครบ 4 ปุ่ม + คำรามไม่จำกัด", "เปิดทาง Blood Stance", "ไล่ Str ให้ถึง 99", "ถือดาบสองมือ 2 เล่ม", "ได้ Berserk + Abyssus", "ไล่ Str ให้ถึง 252", "ได้ Sable Edge + ปุ่ม 5"),
+    "blood-hunter-witchhunter-spear-guide.html": ("ได้คอมโบเฉือน → เชือด", "ครบ 4 ปุ่ม + ศพระเบิด", "ได้ชุดขวดยาฟื้นทันที", "เพิ่มเกราะ + ดูดเลือด", "หาหอก rare + Resist", "ฝึกจังหวะบอส", "หอกแรง + ดาเมจบอส", "อึดเต็มที่ด้วย Iron Reflexes"),
 }
 
 # per build: {stage: (skills, ascendancy, gear_spirit, tip)}
 BUILDS = {
+    "flame-alchemist-stormweaver-guide.html": {
+        "a1": ("Lv1 Flame Wall + Spark (ยิงผ่านกำแพงไฟ) · Lv6 Snap + Living Bomb + Fireball = ได้คอมโบแล้ว เลิกใช้ Spark",
+               "—", "Lv8 Cracklecreep (แหวน ไฟลาม) · Lv10 Mana Remnants (Spirit 30) · Lv12 Candlemaker (ถุงมือ)",
+               "รอให้มอนติดไฟก่อน แล้วค่อยกด Snap ใส่ตัวกลางฝูง"),
+        "a2": ("คอมโบ: Flame Wall → Snap → เก็บ Infusion → Fireball",
+               "รอบ 1: Storm's Recollection (Infusion โผล่ซ้ำ)", "Lv16 The Searing Touch (staff) · passive Raw Power, Practiced Signs, Pure Energy",
+               "ใส่ Wildfire ที่ Living Bomb ช่วยให้ไฟลาม ฝูงจะระเบิดพร้อมกันมากขึ้น"),
+        "a3": ("ใช้คอมโบเดิม อัป support ที่ Snap ก่อน",
+               "รอบ 2: Refracted Infusion", "Spirit 60 → Convalescence · passive Breath of Fire, Firestarter",
+               "ใส่ Elemental Focus ที่ Snap เท่านั้น ใส่สกิลอื่นจะจุดไฟไม่ติด"),
+        "a4": ("Lv41 Firestorm แทน Fireball → ครบ 4 ปุ่ม",
+               "—", "Int 74 สำหรับ Firestorm · Lv45 Ashcaller ถ้าอยากเล่น Wand + Focus · passive Empowering Infusions",
+               "มี Fire Infusion ก่อนค่อยกด Firestorm"),
+        "a5": ("ใช้ 4 ปุ่มเต็มรูปแบบ อัป gem ตามเลเวล",
+               "—", "Spirit 100 → Siphon Elements · Lv54 Leopold's Applause (ถุงมือ) · passive Everlasting Infusions, Infernal Limit",
+               "ใส่ Fire Exposure ที่ Flame Wall ให้มอนรับไฟแรงขึ้น"),
+        "a6": ("ฝึกจังหวะบอส: Living Bomb → Flame Wall → Snap → Firestorm",
+               "เตรียม Barya/Ultimatum 60–74 สำหรับรอบ 3", "เติม Resist ให้ใกล้ 75% · Energy Shield บนทุกชิ้น",
+               "Firestorm ร่าย 1.4 วินาที กดหลังบอสออกท่าใหญ่เสร็จ"),
+        "e1": ("อัป gem Lv18–20 (Int 157 ที่ Lv20)",
+               "รอบ 3: Tempest Caller", "Lv67 Silks of Veneration · Staff rare +Level Fire Spell ถ้าแรงกว่า · passive Cremation, Ruin",
+               "mana ไม่พอ ให้หา Mana Regeneration บนแหวนและสร้อยก่อนเพิ่มดาเมจ"),
+        "e2": ("วาง Firestorm ซ้อนได้ 3 วง",
+               "รอบ 4: Multiplying Squalls", "ES และ Chaos Resist · passive Volcanic Skin · +Level Fire Spell",
+               "วงซ้อนอาจไม่ได้ดาเมจเต็มทุกวงกับบอสตัวเดียว (ยังไม่ได้ทดสอบ) ถ้าตีไม่แรงขึ้น วางแยกคลุมพื้นที่แทน"),
+    },
     "thunder-breathing-master-at-arms-guide.html": {
-        "a1": ("เริ่มด้วย Bloodied Blade (กดค้างเข้า Ready Stance) + Charged Slash ตั้งแต่ Lv1 ใส่ support ที่ได้จากกล่อง/บอสลง Charged Slash ก่อน",
-               "—", "ดาบสองมือที่ดาเมจกายภาพสูงสุดที่หาได้ ถ้าเจอ Shiversting (Lv5) ใช้ได้เลย · Lv10+ ใส่ War Banner ชั่วคราวใน 30 Spirit แรก",
-               "ฝึกกดค้าง → ปล่อย ให้คล่องตั้งแต่ตอนนี้ เพราะเป็นจังหวะหลักของทั้งบิลด์"),
+        "a1": ("Lv1 Bloodied Blade + Charged Slash",
+               "—", "ดาบสองมือที่ % Phys สูงสุด · Lv5 Shiversting · Lv10 War Banner (Spirit 30)",
+               "กดค้าง → ปล่อย เป็นจังหวะหลักของทั้งบิลด์"),
         "a2": ("Lv14 ได้ Rending Dash → ครบ 3 ปุ่ม (ค้าง 1 → ปล่อย 2 → พุ่ง 3)",
                "รอบ 1: Traditions of Combat → Karui Artefacts (+200 Life)",
-               "Lv16: Wake of Destruction (รองเท้า) และ Levinstone (แหวน) ถ้าเจอ · Buried Shrines เลือกกล่อง Topaz Ring + Storm Rune",
+               "Lv16 Wake of Destruction (รองเท้า) + Levinstone (แหวน) · Buried Shrines เลือก Topaz Ring + Storm Rune",
                "Rending Dash ใช้หนีท่าบอสได้โดยไม่หลุด Ready Stance"),
-        "a3": ("ใส่ support ให้ครบ: Charged Slash = Lightning Attunement, Elemental Penetration, Amplification, Shock Conduction I, Lightning Exposure",
+        "a3": ("ใช้ 3 ปุ่มเดิม อัป support ที่ Charged Slash ก่อน",
                "รอบ 2: Defensive Styles → Bait and Switch",
-               "Lv26 Combat Frenzy แทน War Banner · Spirit 60 → เพิ่ม Overwhelming Presence · Lv27 Edge of Confluence",
+               "Spirit 60 → War Banner + Overwhelming Presence (Lv26) · Lv27 Edge of Confluence",
                "Venom Vial เลือก 25% Stun Threshold (สายประชิดโดนขัดง่าย)"),
-        "a4": ("Rending Dash ใส่ Heavy Swing, Rapid Attacks I, Cooldown Recovery · Bloodied Blade ใส่ Cleaving Stance + Defensive Stance",
+        "a4": ("ใช้ 3 ปุ่มเดิม อัปเลเวล gem",
                "—", "Passive เก็บ Flash Storm และ Lightning Rod · หา resist ให้ใกล้ 75%",
                "Kaom's Lesson (+30% Armour/Evasion) · Test เลือก +5 Str/Dex ถ้า attribute ไม่พอใส่ gem"),
-        "a5": ("Lv52 ได้ Shock and Awe → ปุ่ม 4 สำหรับบอส ใส่ Lightning Mastery",
+        "a5": ("Lv52 ได้ Shock and Awe → ปุ่ม 4 สำหรับบอส",
                "—", "Spirit 100 → เพิ่ม Defiance Banner · Fellflight (สร้อยคอ) ถ้ายังไม่มี",
                "สู้บอส Act: กด Shock and Awe ก่อนทุกครั้ง แล้วยืนฟัน Charged Slash"),
         "a6": ("ฟันแบบ 4 ปุ่มเต็มรูปแบบแล้ว อัปเลเวล gem ให้สูงที่สุดเสมอ",
@@ -179,12 +320,12 @@ BUILDS = {
                "—", "Bluetongue / ดาบมือเดียวที่ดาเมจกายภาพสูง · Lv6 Jarngreipr · Bristleboar · Lv10 Herald of Blood",
                "เก็บ node +Str ตั้งแต่ตอนนี้ จะได้เปลี่ยนไป Giant's Blood ได้ไว"),
         "a2": ("Lv14 Perforate → ครบ 4 ปุ่ม (ค้าง 1 → ปล่อย 2 → 3 → คำราม 4)",
-               "รอบ 1: Warcaller's Bellow (คำรามรัว + ศพระเบิด)", "Lv18 Dreadroar (สร้อยคอ) · Venopuncture (แหวน)",
+               "รอบ 1: Warcaller's Bellow (คำรามรัว + ศพระเบิด)", "Lv18 Dreadroar (สร้อยคอ) · Blackheart หรือแหวน rare +Str",
                "ใช้ Intimidate เปิดทุกกลุ่มมอน ศพจะระเบิดต่อกัน"),
-        "a3": ("ใส่ support ให้ครบ: Perforate = Bleed, Deep Cuts, Brutality, Open Wound, Rapid Attacks",
-               "รอบ 2: Anvil's Weight", "Spirit 60 → Lv26 Combat Frenzy (ต้องมี Dex 48) · Lv27 Elysium",
+        "a3": ("ใช้ 4 ปุ่มเดิม อัป support ที่ Perforate ก่อน",
+               "รอบ 2: Anvil's Weight", "Spirit 60 → Lv26 Combat Frenzy (ต้องมี Dex 48) + support Pin ที่ Bloodied Blade · Lv27 Elysium",
                "Venom Vial เลือก 25% Stun Threshold"),
-        "a4": ("Haemorrhage ใส่ Bloodlust, Heavy Swing, Close Combat",
+        "a4": ("ใช้ 4 ปุ่มเดิม อัปเลเวล gem",
                "—", "Meginord's Girdle (+Str) · ไล่ Str ให้ถึง 99",
                "Kaom's Lesson · Test เลือก +5 Str (และ +5 Dex ถ้า Dex ยังไม่ถึง 48)"),
         "a5": ("เอา keystone Giant's Blood → ถือ Edge of Confluence 2 เล่ม (ดาบสองมือคู่)",
@@ -200,35 +341,148 @@ BUILDS = {
                "รอบ 4: Jade Heritage → ปลดปุ่ม 5 Encase in Jade", "support II/III + Str 252+",
                "สู้บอส: กด Encase in Jade ก่อนโดนท่าแรง แล้ว Starburst Stream ต่อ"),
     },
+    "blood-hunter-witchhunter-spear-guide.html": {
+        "a1": ("เริ่มด้วย Whirling Slash (Lv1) · Lv6 Rake + Cull The Weak = ได้คอมโบเฉือนแล้วเชือด",
+               "—", "Coat of Red (ชุดเกราะ Lv1) · Lv8 Merit of Service (โล่) · Lv10 Chainsting + Herald of Blood",
+               "passive แรก: Battle-hardened, Feel no Pain, Hard to Kill, Bloodletting"),
+        "a2": ("Lv14 Rapid Assault · Lv22 Blood Hunt → ครบ 4 ปุ่ม",
+               "รอบ 1: Zealous Inquisition (ศพระเบิด)", "ใส่ Life Drain ที่ Cull The Weak · Lv18 Dreadroar (สร้อยคอ)",
+               "รอให้เลือดไหลสะสมก่อนกด Blood Hunt อย่ากดทันทีหลัง Rake"),
+        "a3": ("ใช้ 4 ปุ่มเดิม อัป support ที่ Rake ก่อน",
+               "รอบ 2: Witchbane", "Spirit 60 → Alchemist's Boon · Lv33 Belly of the Beast + Keelhaul · Lv33 Deathblow (ถุงมือ) · Lv33 Saitha's Spear (Dex 47)",
+               "Venom Vial เลือก 25% Stun Threshold"),
+        "a4": ("ใช้ 4 ปุ่มเดิม อัปเลเวล gem",
+               "—", "เก็บ passive เกราะ Saqawal's Hide, Saqawal's Talon",
+               "Kaom's Lesson (Armour +30%) · Test เลือก +5 Dex · Abandoned Prison เลือก Life Recovery from Flasks +30%"),
+        "a5": ("ใช้ 4 ปุ่มเต็มรูปแบบ อัป gem ตามเลเวล",
+               "—", "Spirit 100 → Trail of Caltrops (Dex 48) · เปลี่ยนเป็นหอก rare ถ้า % Phys สูงกว่า",
+               "เริ่มหา Resist ธาตุบนหมวก รองเท้า และแหวน"),
+        "a6": ("ฝึกจังหวะบอส: Rake → Rapid Assault → รอ → Blood Hunt",
+               "เตรียม Barya/Ultimatum 60–74 สำหรับรอบ 3", "Lv60 Reins of the Lord (สร้อยคอ) · Resist ใกล้ 75%",
+               "ขวดเลือดฟื้นทันที กดได้แม้กำลังโดนตี"),
+        "e1": ("อัป gem Lv18–20 (Dex 157 ที่ Lv20)",
+               "รอบ 3: No Mercy", "หอก rare % Phys สูง + Attack Speed · passive Knight of Izaro, Knight of Tarcus",
+               "ถ้าบอสตายช้า เช็ก % Phys บนหอกก่อนอย่างอื่น"),
+        "e2": ("Bleed III + support ระดับสูงสุด",
+               "รอบ 4: Pitiless Killer (เปลี่ยน Deathblow เป็นถุงมืออื่นได้)", "keystone Iron Reflexes · เลือดบนของทุกชิ้น · Chaos Resist",
+               "ท่าใหญ่ของบอสต้องเดินหรือกลิ้งออก ขวดช่วยไม่ทันถ้าโดนทีเดียวตาย"),
+    },
 }
 
 E = lambda s: html.escape(s, quote=True)
 
 
-def stage_html(key, label, lv, data):
+def bullets(text):
+    """Split 'a · b' into list items; a leading 'Lv14' becomes a level pill."""
+    out = []
+    for part in text.split(" · "):
+        m = re.match(r"Lv(\d+)\+?:? (?:ได้ )?(.+)", part)
+        out.append(f'<li><b class="prog-pill">Lv{m.group(1)}</b>{E(m.group(2))}</li>' if m else f"<li>{E(part)}</li>")
+    return f'<ul class="prog-ul">{"".join(out)}</ul>'
+
+
+def slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.lower().replace("'", "")).strip("-")
+
+
+def harvest():
+    """Icon, colour and description of every skill / support already used in the guides."""
+    skills, sups = {}, {}
+    for fname in LOADOUT:
+        s = (ROOT / "guides" / fname).read_text(encoding="utf-8")
+        s = re.sub(r'<section id="progress">.*?</section>', "", s, flags=re.S)
+        for m in re.finditer(r'<(?:div|span) class="(skill-pill|gem-chip)([^"]*)"([^>]*)>\s*<img[^>]*src="([^"]+)"', s):
+            at = dict(re.findall(r'data-tip-(\w+)="([^"]*)"', m.group(3)))
+            name = html.unescape(at["title"])
+            if m.group(1) == "gem-chip":
+                name = ft.base_name(name)
+            (skills if m.group(1) == "skill-pill" else sups).setdefault(name, (m.group(2).strip(), m.group(4), at))
+    for name, (icon, col, desc) in EXTRA_SKILLS.items():
+        skills.setdefault(name, (f"skill-c-{col}", f"../assets/icons/{icon}",
+                                 {"type": E("สกิล · " + ft.colour_label(col)), "desc": E(desc), "req": E("|".join(ft.skill_req(ft.SKILLS[name])))}))
+    return skills, sups
+
+
+def tier(name):
+    t = TIERS[slug(name)]
+    return t if t is not None else GUESSED_TIER[slug(name)]
+
+
+def picks(key, main, supports):
+    """Best available version of each support for this stage, limited by tier and sockets."""
+    out = []
+    for fam in filter(None, supports.split(", ")):
+        if fam.startswith("+") and key.startswith("e"):
+            continue
+        fam = fam.lstrip("+")
+        ok = [v for v in ft.support_hits(fam) if v not in SKIP and tier(v) <= TIER_CAP[key]]
+        if ok:
+            out.append(max(ok, key=lambda v: (tier(v), v)))
+    return out[:(SOCKETS_MAIN if main else SOCKETS)[key]]
+
+
+def chip_html(name, sups, new):
+    cls, src, at = sups[ft.base_name(name)]
+    known = TIERS[slug(name)]
+    req = ft.support_req(name)
+    req = [r for r in req if not r.startswith("มีหลายระดับ")]
+    req.insert(1, f"ตัดจาก Uncut Support Gem Level {known}" if known else "ไม่มีข้อมูล tier (ช่วงที่แนะนำเป็นค่าประมาณ)")
+    return (f'<span class="gem-chip {cls}{" is-new" if new else ""}" data-tip-title="{E(name)}" data-tip-req="{E("|".join(req))}" '
+            f'data-tip-type="{at["type"]}" data-tip-desc="{at["desc"]}"><img src="{src}" alt="{E(name)}" width="24" height="24"><span>{E(name)}</span></span>')
+
+
+def loadout_html(fname, key, skills, sups):
+    rows, i = [], KEYS.index(key)
+    for name, first, last, main, wanted in LOADOUT[fname]:
+        a, b = KEYS.index(first), KEYS.index(last)
+        if not a <= i <= b:
+            continue
+        cls, src, at = skills[name]
+        now = picks(key, main, wanted)
+        before = picks(KEYS[i - 1], main, wanted) if i > a else []
+        if now:
+            chips = "".join(chip_html(n, sups, n not in before) for n in now)
+        else:
+            chips = f'<span class="gem-none">{"ยังไม่มี support ที่ใส่ได้ในช่วงนี้ เว้นว่างไว้ก่อน" if wanted else "ไม่ต้องใส่ support"}</span>'
+        rows.append(f'<div class="load-row"><div class="mini-skill load-skill {cls}" data-tip-title="{E(name)}" data-tip-req="{at.get("req", "")}" '
+                    f'data-tip-type="{at["type"]}" data-tip-desc="{at["desc"]}"><img src="{src}" alt="{E(name)}" width="28" height="28"><span>{E(name)}</span></div>'
+                    f'<div class="load-gems">{chips}</div></div>')
+    return ('<div class="prog-load"><h4>💎 Support gem ที่ใส่ช่วงนี้ <span class="load-legend">กรอบสว่าง = เพิ่มหรืออัประดับจากช่วงก่อน</span></h4>'
+            + "".join(rows) + "</div>")
+
+
+def stage_html(key, label, lv, goal, data, loadout):
     skills, asc, gear, tip = data
-    rows = [("🎮 สกิล", skills), ("👑 Ascendancy", asc), ("🛡️ ของ &amp; Spirit", gear), ("📌 ห้ามพลาด", COMMON[key]), ("💡 ทริค", tip)]
-    body = "".join(
-        f'<div class="prog-line"><span class="prog-k">{k}</span><span class="prog-v">{E(v)}</span></div>'
-        for k, v in rows if v and v != "—"
-    )
+    has_asc = asc.startswith("รอบ")  # "เตรียม ..." is already covered by COMMON
+    badge = f'<span class="prog-asc">👑 {E(asc.split(":")[0])}</span>' if has_asc else ""
+    asc_html = f'<p class="prog-asc-line">👑 {E(asc)}</p>' if has_asc else ""
+    quests = "".join(f'<li><span>{E(a)}</span><b>{E(b)}</b></li>' for a, b in COMMON[key])
     cls = " prog-end" if key.startswith("e") else ""
-    return (f'<div class="prog-stage{cls}"><div class="prog-head"><span class="prog-act">{E(label)}</span>'
-            f'<span class="prog-lv">{E(lv)}</span></div>{body}</div>')
+    opened = " open" if key == "a1" else ""
+    return (
+        f'<details class="prog-stage{cls}"{opened}><summary class="prog-head"><span class="prog-act">{E(label)}</span>'
+        f'<span class="prog-goal">{E(goal)}</span>{badge}<span class="prog-lv">{E(lv)}</span></summary>'
+        f'<div class="prog-body">{asc_html}{loadout}<div class="prog-cols">'
+        f'<div><h4>🎮 สกิล</h4>{bullets(skills)}</div><div><h4>🛡️ ของ &amp; Spirit</h4>{bullets(gear)}</div>'
+        f'<div><h4>📌 เควสห้ามพลาด</h4><ul class="prog-quest">{quests}</ul></div></div>'
+        f'<div class="prog-tip">💡 {E(tip)}</div></div></details>'
+    )
 
 
-def section(num, plan):
-    stages = "".join(stage_html(k, label, lv, plan[k]) for k, label, lv in STAGES)
+def section(num, plan, goals, fname, skills, sups):
+    stages = "".join(stage_html(k, label, lv, goals[KEYS.index(k)], plan[k], loadout_html(fname, k, skills, sups)) for k, label, lv in STAGES)
     return (
         '<section id="progress">\n'
-        f'    <div class="sec-head"><div class="sec-title-wrap"><span class="sec-num">{num:02d}</span><h2>ไกด์เล่นทีละ Act → Endgame</h2></div></div>\n'
-        '    <p class="uq-intro">เลเวลในแต่ละช่วงเป็นค่าโดยประมาณ ถ้าเลเวลต่ำกว่าช่วงนั้นเยอะ ให้ฟาร์ม exp ก่อนไปต่อ</p>\n'
+        f'    <div class="sec-head"><div class="sec-title-wrap"><span class="sec-num">{num:02d}</span><h2>ไกด์เล่นทีละ Act → Endgame</h2></div>'
+        '<span class="hover-hint">👆 กดแต่ละช่วงเพื่อดูรายละเอียด</span></div>\n'
         f'    <div class="prog-list">{stages}</div>\n'
+        '    <p class="prog-note">เลเวลเป็นค่าโดยประมาณ ถ้าต่ำกว่านี้มาก ให้ฟาร์ม exp ก่อนไปต่อ · ช่วงที่ได้ support และจำนวนช่องใส่เป็นค่าประมาณ ได้ gem เร็วกว่าก็ใส่ได้เลย ช่องไม่พอให้ใส่จากซ้ายก่อน</p>\n'
         '  </section>\n  '
     )
 
 
 def main():
+    skills, sups = harvest()
     for fname, plan in BUILDS.items():
         p = ROOT / "guides" / fname
         s = p.read_text(encoding="utf-8")
@@ -236,7 +490,7 @@ def main():
         if 'href="#progress"' not in s:
             s = s.replace('<a class="nav-link" href="#play">6. วิธีเล่น</a>',
                           '<a class="nav-link" href="#play">6. วิธีเล่น</a>\n      <a class="nav-link" href="#progress">7. Act → Endgame</a>', 1)
-        s = s.replace("<footer>", section(7, plan) + "<footer>", 1)
+        s = s.replace("<footer>", section(7, plan, GOALS[fname], fname, skills, sups) + "<footer>", 1)
         assert s.count('id="progress"') == 1 and 'href="#progress"' in s, fname
         p.write_text(s, encoding="utf-8", newline="")
         print("ok", fname)

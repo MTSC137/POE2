@@ -17,12 +17,22 @@ for _f in ("mobalytics-unique-weapons.json", "mobalytics-unique-armour-accessori
     for _i in json.loads((ROOT / "knowledge/data/raw" / _f).read_text(encoding="utf-8")):
         ITEMS.setdefault(_i["slug"], _i)
 
-CLS_TH = {"Two Hand Swords": "ดาบสองมือ", "One Hand Swords": "ดาบมือเดียว", "Body Armours": "ชุดเกราะ", "Helmets": "หมวก",
+CLS_TH = {"Staves": "Staff", "Wands": "Wand", "Two Hand Swords": "ดาบสองมือ", "One Hand Swords": "ดาบมือเดียว", "Body Armours": "ชุดเกราะ", "Helmets": "หมวก",
           "Gloves": "ถุงมือ", "Boots": "รองเท้า", "Rings": "แหวน", "Amulets": "สร้อยคอ", "Belts": "เข็มขัด",
           "Bucklers": "Buckler", "Foci": "Focus", "Tower Shields": "โล่"}
 
 # guide file -> (intro, [(slug, stage, why, [key mods to show])], avoid note or None)
 PICKS = {
+    "flame-alchemist-stormweaver-guide.html": (
+        "ได้ The Searing Touch ตั้งแต่ Act 2 ก็ใช้ยาวได้ ช่วงท้ายเกมเทียบกับ Staff rare ที่มี +Level ของ Fire Spell สูงๆ",
+        [
+            ("the-searing-touch", "เก็บเลเวล → กลางเกม (Lv16+)", "Spell ไฟแรงขึ้นมากตั้งแต่ต้นเกม ไฟลามไปตัวข้างๆ ให้ Snap ระเบิดได้ทั้งฝูง และแถมสกิล Solar Orb",
+             ["(51-62)% more Spell Fire Damage", "100% increased Flammability Magnitude", "(10-20)% increased Cast Speed", "Ignites you inflict spread to other Enemies that stay within 1.5 metres for 0.5 seconds"]),
+            ("ashcaller", "กลางเกม → Endgame (Lv45+)", "ทางเลือกสาย Wand + Focus เก็บ Fire Infusion ได้เพิ่ม 1 และ Fire Spell หลังได้ Infusion จะได้ Ancestral Boost",
+             ["(49-59)% more Spell Fire Damage", "Gain 50% of Damage as Extra Fire Damage", "The next (2-3) Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted", "+1 to maximum Fire Infusions"]),
+        ],
+        None,
+    ),
     "thunder-breathing-master-at-arms-guide.html": (
         "ยังไม่มีดาบ unique สายฟ้าใน 1.0 จึงเลือกดาบที่มีดาเมจกายภาพสูง เพราะ Charged Slash เปลี่ยนกายภาพ 75% เป็นสายฟ้าให้เอง",
         [
@@ -95,11 +105,34 @@ PICKS = {
         ],
         "<strong>Hiltless</strong> (2H, Lv27) ดาเมจสูงแต่ทำให้เสียเลือด 8% ทุกครั้งที่โจมตี ถ้าใช้คู่กับ Berserk จะบางเกินไป → ใช้ Edge of Confluence แทน",
     ),
+    "blood-hunter-witchhunter-spear-guide.html": (
+        "ใช้หอกที่ดาเมจกายภาพสูงเป็นหลัก เพราะเลือดไหลคิดจากดาเมจกายภาพ ช่วงท้ายเกมหอก rare ที่ % Phys สูง + Attack Speed แรงกว่า unique",
+        [
+            ("chainsting", "เก็บเลเวล (Lv10+)", "ดาเมจกายภาพสูงสำหรับช่วงต้นเกม + ตีเร็ว + แม่นยำ",
+             ["Adds (13-17) to (22-28) Physical Damage", "10% increased Attack Speed", "+(100-150) to Accuracy Rating"]),
+            ("saithas-spear", "กลางเกม (Lv33+)", "เลือดไหลทำดาเมจเร็วขึ้น และมีโอกาส Aggravate เลือดไหลให้แรงขึ้นทุกครั้งที่ตี ใช้ได้จนเจอหอก rare ที่ดีกว่า",
+             ["(25-40)% chance to Aggravate Bleeding on Hit", "(15-25)% chance to inflict Bleeding on Hit", "Adds (14-26) to (27-32) Physical Damage"]),
+        ],
+        "<strong>Skysliver</strong> ไม่มีดาเมจกายภาพ ทำเลือดไหลไม่ได้ผล · <strong>Tyranny's Grip</strong> ดาเมจสูงแต่ตีช้าลงและดันมอนกระเด็นหนี",
+    ),
 }
 
 
 # guide file -> ([(slug, stage, why, [key mods])], avoid note or None) — armour + accessories
 GEAR_PICKS = {
+    "flame-alchemist-stormweaver-guide.html": (
+        [
+            ("cracklecreep", "เก็บเลเวล (Lv8+) · แหวน", "ไฟลามไปตัวข้างๆ เอง ทำให้ Snap มีเชื้อระเบิดทั้งฝูงตั้งแต่ Act 1",
+             ["Ignites you inflict spread to other Enemies that stay within 1.5 metres for 0.5 seconds", "(20-30)% increased Fire Damage", "(20-30)% increased Mana Regeneration Rate"]),
+            ("candlemaker", "เก็บเลเวล (Lv12+) · ถุงมือ", "ไฟแรงขึ้นและจุดไฟติดง่ายขึ้น 2 เท่า ต้องเติม Cold Resist จากชิ้นอื่น",
+             ["(30-50)% increased Fire Damage", "Flammability Magnitude is doubled", "(50-80)% increased Energy Shield", "(-20--10)% to Cold Resistance"]),
+            ("leopolds-applause", "Endgame (Lv54+) · ถุงมือ", "เจาะ Resist ธาตุและให้ ES + mana ใช้แทน Candlemaker",
+             ["Damage Penetrates 10% Elemental Resistances", "(60-100)% increased Energy Shield", "+(60-100) to maximum Mana"]),
+            ("silks-of-veneration", "Endgame (Lv67+) · ชุดเกราะ", "เก็บ Infusion ทุกธาตุได้เพิ่ม 1 + ES สูง + Spirit",
+             ["(150-200)% increased Energy Shield", "+(30-50) to Spirit", "(30-50)% increased Energy Shield Recharge Rate"]),
+        ],
+        "<strong>Blueflame Bracers</strong> (ถุงมือ) เปลี่ยน Fire Damage ทั้งหมดเป็น Cold ทำให้โบนัสไฟทั้งบิลด์ใช้ไม่ได้",
+    ),
     "thunder-breathing-master-at-arms-guide.html": (
         [
             ("daressos-defiance", "Endgame · ชุดเกราะ", "โดนตีแล้วได้ Glory ทำให้กด Shock and Awe ได้บ่อยขึ้น + Armour/Evasion และ Str/Dex ตรงกับ Duelist",
@@ -171,12 +204,29 @@ GEAR_PICKS = {
              ["+(15-20) to Maximum Rage", "Gain 5 Rage when Hit by an Enemy", "Every Rage also grants 1 Life Regeneration per second"]),
             ("abyssus", "Act 6+ (Lv58) · หมวก", "Rage ทุกแต้มเพิ่มดาเมจกายภาพระยะประชิด (แลกกับโดนดาเมจกายภาพมากขึ้น)",
              ["Every Rage also grants 1 to 3 Added Physical Damage to Melee Attacks", "Every Rage also grants 1% increased physical Damage Taken", "(30-40)% increased Critical Hit Chance"]),
-            ("venopuncture", "ทุกช่วง · แหวน", "Str +20–30 และเลือดไหลแรงขึ้น",
-             ["+(20-30) to Strength", "(15-25)% increased Magnitude of Bleeding you inflict", "Adds (5-7) to (9-13) Physical Damage to Attacks"]),
+            ("blackheart", "ทุกช่วง · แหวน", "ตีโดนมีโอกาสทำให้ศัตรูติด Intimidate + ฟื้นเลือดช่วยชดเชย Berserk และไม่ขัดกับศพระเบิด (ถ้า Str ยังไม่ถึงเกณฑ์ ใช้แหวน rare +Str แทน)",
+             ["25% chance to Intimidate Enemies for 4 seconds on Hit", "(3-6) Life Regeneration per second", "Adds (4-6) to (8-10) Chaos Damage to Attacks"]),
             ("reins-of-the-lord", "Endgame (Lv60+) · สร้อยคอ", "เลือดไหลแรงขึ้น 20–30% + เลือดเพิ่ม 175–225 ช่วยชดเชยเลือดที่หายไปจาก Giant's Blood",
              ["(20-30)% increased Magnitude of Bleeding you inflict", "+(175-225) to maximum Life"]),
         ],
-        "<strong>Death Articulated</strong> (ถุงมือ) ทำให้ Rage ไม่ลดเลย ถ้าใช้คู่กับ Berserk จะเสียเลือดตลอดเวลา และถุงมือต้องเป็น Jarngreipr อยู่แล้ว",
+        "<strong>Venopuncture</strong> (แหวน) เลือดไหลแรงขึ้นก็จริง แต่ทำให้ศัตรูเลือดไหลที่ฆ่าแตกเป็นเสี่ยง (Shatter) น่าจะไม่เหลือศพให้ Warcaller's Bellow ระเบิด · <strong>Death Articulated</strong> (ถุงมือ) ทำให้ Rage ไม่ลดเลย ถ้าใช้คู่กับ Berserk จะเสียเลือดตลอดเวลา และถุงมือต้องเป็น Jarngreipr อยู่แล้ว",
+    ),
+    "blood-hunter-witchhunter-spear-guide.html": (
+        [
+            ("belly-of-the-beast", "กลางเกม → Endgame (Lv33+) · ชุดเกราะ", "หัวใจความอึด: ขวดเลือดฟื้นทันที + เลือดเยอะ + เกราะ",
+             ["Life Recovery from Flasks is instant", "Life Recovery from Flasks can Overflow Maximum Life", "+(100-150) to maximum Life", "(100-150)% increased Armour and Evasion"]),
+            ("keelhaul", "ใช้คู่ Belly of the Beast · เข็มขัด", "ขวดเติม charge เองตลอดเวลา ข้อเสียที่ฟื้นช้าลงไม่น่ามีผลเมื่อขวดฟื้นทันทีแล้ว (ยังไม่ได้ทดสอบในเกม)",
+             ["Life Flasks gain (1-2) charges per Second", "Mana Flasks gain (1-2) charges per Second", "50% reduced Flask Life Recovery rate"]),
+            ("deathblow", "กลางเกม (Lv33+) · ถุงมือ", "ทุกท่าเชือดศัตรูเลือดน้อยได้ + ฟื้นเลือดและ mana ทุกครั้งที่ฆ่า",
+             ["Culling Strike", "Gain (20-30) Life per enemy killed", "Gain (20-30) Mana per enemy killed", "(5-10)% increased Attack Speed"]),
+            ("merit-of-service", "เก็บเลเวล (Lv8+) · โล่", "โอกาส Block สูงตั้งแต่ต้นเกม ใช้ทั้ง Str และ Dex น้อย",
+             ["(20-25)% increased Block chance", "(60-80)% increased Armour and Evasion", "+(60-80) to Stun Threshold"]),
+            ("venopuncture", "ทุกช่วง · แหวน", "เลือดไหลแรงขึ้น + ดาเมจกายภาพ (บิลด์นี้ไม่มีสกิลที่ใช้ศพ จึงไม่เสียอะไรจาก Shatter)",
+             ["(15-25)% increased Magnitude of Bleeding you inflict", "Adds (5-7) to (9-13) Physical Damage to Attacks", "+(20-30) to Strength"]),
+            ("reins-of-the-lord", "Endgame (Lv60+) · สร้อยคอ", "เลือดสูงสุดเพิ่มมาก + เลือดไหลแรงขึ้น + เกราะ",
+             ["+(175-225) to maximum Life", "(20-30)% increased Magnitude of Bleeding you inflict", "(25-50)% increased Armour"]),
+        ],
+        "<strong>Atziri's Acuity</strong> (ถุงมือ) ให้ Vaal Pact ทำให้ขวดยาฟื้นเลือดไม่ได้ · <strong>Kaom's Heart</strong> (ชุดเกราะ) เลือด +1500 แต่ไม่มี Spirit จะเสีย Herald of Blood และ Alchemist's Boon",
     ),
 }
 

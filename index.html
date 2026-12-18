@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Noto+Sans+Thai:wght@300;400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/hub.css?v=6">
+  <link rel="stylesheet" href="assets/css/hub.css?v=10">
 </head>
 <body>
 <canvas id="emberCanvas" aria-hidden="true"></canvas>
@@ -34,8 +34,8 @@
   <div class="controls">
     <input type="text" id="guideSearch" class="search-input" placeholder="🔍 ค้นหาบิลด์ อาชีพ หรือสกิล (กด / เพื่อค้นหา)...">
     <div class="filter-pills" id="filterPills">
-      <button class="pill-btn active" data-filter="all">ทั้งหมด (8)</button>
-      <button class="pill-btn" data-filter="build">⚔️ Build Guides (6)</button>
+      <button class="pill-btn active" data-filter="all">ทั้งหมด (10)</button>
+      <button class="pill-btn" data-filter="build">⚔️ Build Guides (8)</button>
       <button class="pill-btn" data-filter="system">📚 คู่มือพื้นฐาน (2)</button>
       <button class="pill-btn" data-filter="chaos">🌑 สาย Chaos</button>
       <button class="pill-btn" data-filter="bleed">🩸 สายเลือดไหล / กายภาพ</button>
@@ -45,9 +45,27 @@
   <section id="section-builds">
     <div class="group-header">
       <h2>⚔️ Build Guides (อ่านจบไว เข้าใจง่าย)</h2>
-      <span class="group-count" id="buildCount">6 Guides</span>
+      <span class="group-count" id="buildCount">8 Guides</span>
     </div>
     <div class="cards-grid">
+
+      <a class="guide-card theme-flame" href="guides/flame-alchemist-stormweaver-guide.html" data-group="build" data-tags="build sorceress stormweaver fire ignite snap firestorm flame wall living bomb staff roy mustang flame alchemist">
+        <div class="card-badges"><span class="badge b-accent">Sorceress → Stormweaver</span><span class="badge">Staff ไฟ</span><span class="badge">Snap + Firestorm · 4 ปุ่ม</span></div>
+        <h3 class="card-title">FLAME ALCHEMIST</h3>
+        <div class="card-sub">ดีดนิ้วระเบิดไฟแบบ Roy Mustang</div>
+        <p class="card-desc">จุดไฟทั้งฝูง ดีดนิ้ว Snap ให้ระเบิดลามต่อกัน แล้วเก็บ Fire Infusion ไปเรียก Firestorm ถล่มบอส</p>
+        <div class="card-icons"><span class="mini-skill skill-c-int" data-tip-title="Flame Wall" data-tip-req="Gem Tier 1 · ตัวละคร Lv1+ (gem Lv20 ต้องตัวละคร Lv90)|Int 4–157|Mana 10–111 ต่อครั้ง · Cast Time 1 วิ" data-tip-type="ปุ่ม 1 · จุดไฟ · สีฟ้า (INT)" data-tip-desc="กำแพงไฟ จุดไฟทุกตัวในแนว"><img src="assets/icons/Flame-wall-skill-icon-poe2-wiki-guide.png" alt="Flame Wall" width="26" height="26">Flame Wall</span><span class="mini-skill skill-c-int" data-tip-title="Living Bomb" data-tip-req="Gem Tier 3 · ตัวละคร Lv6+ (gem Lv20 ต้องตัวละคร Lv90)|Int 14–157|Mana 11–85 ต่อครั้ง · Cast Time 0.6 วิ" data-tip-type="ปุ่ม 2 · ระเบิด + เติม Infusion · สีฟ้า (INT)" data-tip-desc="ฝังระเบิดในตัวมอน ได้ Fire Infusion"><img src="assets/icons/Living-bomb-skill-icon-mobalytics.png" alt="Living Bomb" width="26" height="26">Living Bomb</span><span class="mini-skill skill-c-int" data-tip-title="Snap" data-tip-req="Gem Tier 3 · ตัวละคร Lv6+ (gem Lv20 ต้องตัวละคร Lv90)|Int 14–157|Mana 12–89 ต่อครั้ง · Cast Time 0.75 วิ" data-tip-type="ปุ่ม 3 · ดีดนิ้วระเบิดไฟ · สีฟ้า (INT)" data-tip-desc="ระเบิดมอนที่ติดไฟ แล้วลามไปตัวข้างๆ"><img src="assets/icons/Cold-snap-skill-icon-poe2-wiki-guide.png" alt="Snap" width="26" height="26">Snap</span><span class="mini-skill skill-c-int" data-tip-title="Firestorm" data-tip-req="Gem Tier 11 · ตัวละคร Lv41+ (gem Lv20 ต้องตัวละคร Lv90)|Int 74–157|Mana 57–147 ต่อครั้ง · Cast Time 1.4 วิ" data-tip-type="ปุ่ม 4 · ดาเมจหลักตีบอส · สีฟ้า (INT)" data-tip-desc="ฝนไฟ แรงขึ้น 100% เมื่อมี Fire Infusion"><img src="assets/icons/Firestorm-skill-icon-poe2-wiki-guide.png" alt="Firestorm" width="26" height="26">Firestorm</span></div>
+        <div class="card-footer"><span class="card-meta">ระดับความยาก: ปานกลาง</span><span class="card-cta">เปิดอ่าน →</span></div>
+      </a>
+
+      <a class="guide-card theme-hunter" href="guides/blood-hunter-witchhunter-spear-guide.html" data-group="build" data-tags="build mercenary witchhunter witch hunter spear shield bleed tank armour flask rake blood hunt cull the weak rapid assault">
+        <div class="card-badges"><span class="badge b-accent">Mercenary → Witchhunter</span><span class="badge">หอก + โล่</span><span class="badge">เลือดไหล · 4 ปุ่ม</span></div>
+        <h3 class="card-title">BLOOD HUNTER</h3>
+        <div class="card-sub">นักล่าหอกเลือดไหล สายอึด</div>
+        <p class="card-desc">พุ่งเฉือนทั้งฝูงให้เลือดไหล แล้วพุ่งเชือดต่อกันจนศพระเบิดเป็นทอด ยืนสู้ได้นานด้วยเกราะและขวดยาที่ฟื้นทันที</p>
+        <div class="card-icons"><span class="mini-skill skill-c-dex" data-tip-title="Rake" data-tip-req="Gem Tier 3 · ตัวละคร Lv6+ (gem Lv20 ต้องตัวละคร Lv90)|Dex 14–157|อาวุธ: หอก|Mana 7–40 ต่อครั้ง" data-tip-type="ปุ่ม 1 · ทำเลือดไหล · สีเขียว (DEX)" data-tip-desc="พุ่งเฉือน ทำเลือดไหลทุกตัวที่โดน"><img src="assets/icons/Rake-skill-icon-mobalytics.png" alt="Rake" width="26" height="26">Rake</span><span class="mini-skill skill-c-dex" data-tip-title="Cull The Weak" data-tip-req="Gem Tier 3 · ตัวละคร Lv6+ (gem Lv20 ต้องตัวละคร Lv90)|Dex 14–157|อาวุธ: หอก|Mana 8–42 ต่อครั้ง" data-tip-type="ปุ่ม 2 · Culling Strike · สีเขียว (DEX)" data-tip-desc="พุ่งเชือดศัตรูเลือดน้อยต่อกันหลายตัว"><img src="assets/icons/Cull-the-weak-skill-icon-mobalytics.png" alt="Cull The Weak" width="26" height="26">Cull The Weak</span><span class="mini-skill skill-c-dex" data-tip-title="Blood Hunt" data-tip-req="Gem Tier 7 · ตัวละคร Lv22+ (gem Lv20 ต้องตัวละคร Lv90)|Dex 41–157|อาวุธ: หอก|Mana 11–36 ต่อครั้ง" data-tip-type="ปุ่ม 4 · ระเบิดเลือด · สีเขียว (DEX)" data-tip-desc="แทงศัตรูที่มี Blood Loss ให้เลือดระเบิด"><img src="assets/icons/Blood-hunt-skill-icon-mobalytics.png" alt="Blood Hunt" width="26" height="26">Blood Hunt</span></div>
+        <div class="card-footer"><span class="card-meta">ระดับความยาก: ง่าย–ปานกลาง</span><span class="card-cta">เปิดอ่าน →</span></div>
+      </a>
 
       <a class="guide-card theme-kirito" href="guides/black-swordsman-warbringer-dual-guide.html" data-group="build" data-tags="build warrior warbringer dual wield sword bleed kirito giant's blood berserk perforate haemorrhage intimidate">
         <div class="card-badges"><span class="badge b-accent">Warrior → Warbringer</span><span class="badge">Dual 2H Sword</span><span class="badge">เลือดไหล · 5 ปุ่ม</span></div>
@@ -145,7 +163,7 @@
   <footer>WRAECLAST CODEX · Path of Exile 2 (Version 1.0.0) · PNG Icons via Fextralife Wiki</footer>
 </main>
 
-<script src="assets/js/tooltip.js?v=6"></script>
+<script src="assets/js/tooltip.js?v=10"></script>
 <script src="assets/js/hub.js"></script>
 </body>
 </html>

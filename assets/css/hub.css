@@ -87,6 +87,8 @@ body {
 .theme-gold    { --card-accent: #d4a853; }
 .theme-thunder { --card-accent: #f2c230; }
 .theme-kirito  { --card-accent: #3b9cff; }
+.theme-hunter  { --card-accent: #d4213d; }
+.theme-flame   { --card-accent: #f97316; }
 .theme-amber   { --card-accent: #f59e0b; }
 
 .card-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }

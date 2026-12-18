@@ -36,7 +36,7 @@
 - Skill Gem ไม่ได้อยู่ในช่องไอเทม: ใส่ใน Skill Panel (G) ได้สูงสุด ~9 สกิล; ทุกคลาสใช้ gem ไหนก็ได้ แต่หลายสกิล **ต้องใช้อาวุธเฉพาะ** (ดู category)
 - ได้ gem จาก **Uncut Gem** → Gemcutting; ระดับ Uncut กำหนด tier ที่ตัดได้ (Tier 1…13+)
 - Support socket เริ่ม 2 ช่อง → เพิ่มเป็น 3/4/5 ด้วย Lesser/Greater/Perfect **Jeweller's Orb** — ใส่ให้สกิลหลักก่อน
-- **Support แต่ละตัวใช้ได้กับสกิลเดียวต่อตัวละคร** (ใส่ Brutality ซ้ำ 2 สกิลไม่ได้) และ support หลายตัวมีเลข I/II/III (tier สูงกว่าแรงกว่า)
+- **Support ตัวเดียวกันใส่ซ้ำหลายสกิลได้** (ใช้ gem แยกสกิลละ 1 ชิ้น; ยืนยันจาก planner ของ build 1.0 หลายตัวบน Mobalytics) และ support หลายตัวมีเลข I/II/III (tier สูงกว่าแรงกว่า)
 - แต่ละ support เพิ่ม attribute requirement ของสกิลนั้น (+5); ไกด์ 1.0 แสดง **Support Gem Capacity** ตาม Str/Dex/Int ด้วย → build ต้องมี attribute พอ
 - Support มีสี (แดง Str / เขียว Dex / ฟ้า Int); notable **Gem Enthusiast** (ฝั่ง Duelist/Mercenary) ให้บัฟถ้ามี support สีเดียวกันครบ 10 ตัว
 - Support ใช้กับสกิลได้เมื่อ **tag ตรงกัน** (เช่น AoE support กับสกิล AoE)
