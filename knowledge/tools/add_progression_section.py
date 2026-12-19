@@ -55,13 +55,14 @@ KEYS = ("a1", "a2", "a3", "a4", "a5", "a6", "e1", "e2")
 TIER_CAP = {"a1": 1, "a2": 2, "a3": 3, "a4": 3, "a5": 4, "a6": 4, "e1": 5, "e2": 5}
 SOCKETS_MAIN = {"a1": 2, "a2": 2, "a3": 3, "a4": 3, "a5": 3, "a6": 4, "e1": 4, "e2": 5}
 SOCKETS = {"a1": 2, "a2": 2, "a3": 2, "a4": 2, "a5": 3, "a6": 3, "e1": 3, "e2": 4}
-# Mobalytics shows no tier for these, so the stage they appear in is a guess.
-GUESSED_TIER = {"bleed-i": 1, "bleed-ii": 3, "bleed-iii": 5, "bloodlust": 2, "premeditation": 1, "ferocity": 3,
-                "ruthless": 1, "pin-ii": 3, "pin-iii": 5, "armour-break": 1, "armour-break-ii": 3, "armour-break-iii": 5}
-# Prolonged Duration III adds a cooldown; Chain III and Bleed IV are outside the guides' recommendation.
-SKIP = {"Overabundance III", "Prolonged Duration III", "Chain III", "Bleed IV", "Shock Conduction II"}
+# Prolonged Duration III adds a cooldown; Chain III is outside the guides' recommendation; Pin II and III cannot be obtained since 1.0.
+SKIP = {"Overabundance III", "Prolonged Duration III", "Chain III", "Shock Conduction II", "Pin II", "Pin III"}
 
-# Per build: (skill, first stage, last stage, main skill?, supports by priority). "+X" = filler used in the campaign only.
+# Guides whose own gem descriptions win over the first guide that uses the same gem.
+OWN_TIPS = {"blood-hunter-witchhunter-spear-guide.html"}
+
+# Per build: (skill, first stage, last stage, main skill?, supports by priority). "+X" = filler used in the campaign only;
+# "X I" = keep that exact version.
 LOADOUT = {
     "thunder-breathing-master-at-arms-guide.html": [
         ("Charged Slash", "a1", "e2", 1, "Lightning Attunement, Elemental Penetration, Amplification, Shock Conduction, Lightning Exposure, +Rapid Attacks"),
@@ -74,18 +75,18 @@ LOADOUT = {
         ("Blade Plunge", "a2", "a2", 1, "+Brutality, +Overchannel"),
         ("Cyclone", "a3", "e2", 1, "Rapid Attacks, Rage, Stun, Freeze"),
         ("Worldcutter", "a4", "e2", 1, "Heavy Swing, Concentrated Area, Brutality, Biting Frost, Overchannel"),
-        ("Engage", "a1", "e2", 0, "Stun, Ruthless, Shattering Parry"),
-        ("Intimidate", "a1", "e2", 0, "Premeditation, Enraged Warcry, Second Wind"),
-        ("Liberator's Chariot", "a2", "e2", 0, "Stun, Momentum, Ruthless, Magnified Area"),
-        ("Blood Rage", "a3", "e2", 0, ""), ("Echoing Strikes", "a4", "e2", 0, "Premeditation, Cooldown Recovery"),
-        ("Summon Squire", "a3", "e2", 0, "Freeze, Armour Break"), ("War Banner", "a2", "e2", 0, "")],
+        ("Engage", "a1", "e2", 0, "Stun, Close Combat, +Rapid Attacks"),
+        ("Intimidate", "a1", "e2", 0, "Enraged Warcry, Second Wind"),
+        ("Liberator's Chariot", "a2", "e2", 0, "Stun, Momentum, Magnified Area"),
+        ("Blood Rage", "a3", "e2", 0, ""), ("Echoing Strikes", "a4", "e2", 0, "Cooldown Recovery, Second Wind"),
+        ("Summon Squire", "a3", "e2", 0, "Meat Shield, Last Gasp"), ("War Banner", "a2", "e2", 0, "")],
     "kokuto-yoru-monk-chayula-guide.html": [
         ("Cyclone", "a3", "e2", 1, "Rapid Attacks, Withering Touch, Rage, Chaos Attunement"),
         ("Worldcutter", "a4", "e2", 1, "Heavy Swing, Concentrated Area, Supercritical, Overchannel, Chaos Attunement"),
-        ("Sand Scour", "a1", "e2", 0, "Stun, Ruthless, +Rapid Attacks"),
-        ("Blood Rage", "a3", "e2", 0, ""), ("Echoing Strikes", "a4", "e2", 0, "Premeditation, Cooldown Recovery"),
+        ("Sand Scour", "a1", "e2", 0, "Stun, Magnified Area, +Rapid Attacks"),
+        ("Blood Rage", "a3", "e2", 0, ""), ("Echoing Strikes", "a4", "e2", 0, "Cooldown Recovery, Second Wind"),
         ("Despair", "a4", "e2", 0, "Heightened Curse, Focused Curse"),
-        ("Withering Presence", "a2", "e2", 0, "Prolonged Duration, Chaos Mastery"), ("Ghost Dance", "a3", "e2", 0, "Clarity, Vitality")],
+        ("Withering Presence", "a2", "e2", 0, "Prolonged Duration, Chaos Mastery"), ("Ghost Dance", "a3", "a4", 0, ""), ("Ghost Dance", "a5", "e2", 0, "Vitality I, Clarity I")],
     "soulreaver-lich-1h-sword-guide.html": [
         ("Slicing Winds", "a3", "e2", 1, "Rapid Attacks, Chaos Attunement, Supercritical, Withering Touch, Prolonged Duration"),
         ("Charged Slash", "a1", "e2", 1, "Lightning Attunement, Chaos Attunement, Supercritical, Chain, Withering Touch"),
@@ -94,32 +95,35 @@ LOADOUT = {
         ("Perforate", "a2", "e2", 0, "Concentrated Area, Chaos Attunement, Heavy Swing, Gouge"),
         ("Rending Dash", "a2", "e2", 0, "Momentum, Cooldown Recovery"),
         ("Blade Conduit", "a4", "e2", 0, "Concentrated Area, Elemental Penetration, Chaos Attunement, Shock"),
-        ("Intimidate", "a1", "e2", 0, "Premeditation, Second Wind"),
+        ("Intimidate", "a1", "e2", 0, "Second Wind, Cooldown Recovery"),
         ("Despair", "a4", "e2", 0, "Heightened Curse, Focused Curse, Cursed Ground"),
-        ("Withering Presence", "a2", "e2", 0, "Prolonged Duration, Chaos Mastery"), ("Blink", "a5", "e2", 0, "Clarity, Vitality")],
+        ("Withering Presence", "a2", "e2", 0, "Prolonged Duration, Chaos Mastery"), ("Blink", "a5", "e2", 0, "Clarity I")],
     "amazon-crit-bleed-sword-guide.html": [
         ("Perforate", "a2", "e2", 1, "Brutality, Deep Cuts, Heavy Swing, Gouge, Supercritical"),
-        ("Haemorrhage", "a1", "e2", 1, "Rapid Attacks, Brutality, Open Wound, Magnified Area"),
-        ("Worldcutter", "a4", "e2", 1, "Brutality, Heavy Swing, Deep Cuts, Supercritical, Concentrated Area"),
-        ("Bloodied Blade", "a1", "e2", 0, "Bleed, Brutality, Rapid Attacks, Close Combat"),
-        ("Engage", "a1", "e2", 0, "Shattering Parry, Stun, Ruthless"),
+        ("Haemorrhage", "a1", "e2", 1, "Rapid Attacks, Brutality, Close Combat, Magnified Area"),
+        ("Worldcutter", "a4", "e2", 1, "Brutality, Heavy Swing, Supercritical, Concentrated Area, Overchannel"),
+        ("Bloodied Blade", "a1", "e2", 0, "Deep Cuts, Brutality, Rapid Attacks, Close Combat"),
+        ("Engage", "a1", "e2", 0, "Stun, Close Combat, +Rapid Attacks"),
         ("Rending Dash", "a2", "e2", 0, "Momentum, Cooldown Recovery, Brutality"),
-        ("Herald of Blood", "a2", "e2", 0, "Magnified Area, Brutality, Cannibalism"),
-        ("Wind Dancer", "a3", "e2", 0, "Precision, Vitality, Clarity")],
+        ("Herald of Blood", "a2", "a4", 0, "Magnified Area, Brutality"), ("Herald of Blood", "a5", "e2", 0, "Magnified Area, Brutality, Cannibalism I"),
+        ("Wind Dancer", "a3", "a4", 0, ""), ("Wind Dancer", "a5", "e2", 0, "Precision I, Clarity I")],
     "black-swordsman-warbringer-dual-guide.html": [
-        ("Perforate", "a2", "e2", 1, "Bleed, Deep Cuts, Brutality, Open Wound, Rapid Attacks"),
+        ("Perforate", "a2", "e2", 1, "Deep Cuts, Brutality, Open Wound, Rapid Attacks, Heavy Swing"),
         ("Bloodied Blade", "a1", "e2", 1, "Rage, Magnified Area, Pin"),
-        ("Haemorrhage", "a1", "e2", 0, "Bloodlust, Heavy Swing, Close Combat, +Brutality, +Rapid Attacks"),
-        ("Intimidate", "a1", "e2", 0, "Premeditation"), ("Herald of Blood", "a1", "e2", 0, ""),
+        ("Haemorrhage", "a1", "e2", 0, "Heavy Swing, Close Combat, Brutality, +Rapid Attacks"),
+        ("Intimidate", "a1", "e2", 0, "Brutality"), ("Herald of Blood", "a1", "e2", 0, ""),
         ("Combat Frenzy", "a3", "e2", 0, ""), ("Berserk", "a6", "e2", 0, ""), ("Encase in Jade", "e2", "e2", 0, "")],
     "blood-hunter-witchhunter-spear-guide.html": [
         ("Whirling Slash", "a1", "a1", 0, "+Brutality, +Rapid Attacks"),
-        ("Rake", "a1", "e2", 1, "Deep Cuts, Open Wound, Momentum, Magnified Area"),
+        ("Rake", "a1", "e2", 1, "Brutality, Momentum, Gouge, Magnified Area, Deep Cuts"),
         ("Cull The Weak", "a1", "e2", 0, "Execute, Life Drain, Tear"),
-        ("Rapid Assault", "a2", "e2", 1, "Bleed, Rapid Attacks, Ferocity, Life Leech"),
-        ("Blood Hunt", "a2", "e2", 0, "Bloodlust, Heavy Swing, Brutality"),
-        ("Herald of Blood", "a1", "e2", 0, "Cannibalism"), ("Alchemist's Boon", "a3", "e2", 0, "Herbalism"),
-        ("Trail of Caltrops", "a5", "e2", 0, "")],
+        ("Rapid Assault", "a2", "e2", 1, "Rapid Attacks, Haemocrystals, Brutality, Life Leech, Close Combat"),
+        ("Blood Hunt", "a2", "e2", 0, "Heavy Swing, Close Combat, Brutality, +Rapid Attacks"),
+        ("Parry", "a3", "e2", 0, "Prolonged Duration, Stun"),
+        ("Disengage", "a3", "e2", 0, "Ancestral Advantage, Lunar Bombardment, Rapid Attacks, Magnified Area, Close Combat"),
+        # Cannibalism / Herbalism reserve +15 (I) or +30 (II) Spirit, so they wait for the 100 Spirit of Act 5 and stay at I.
+        ("Herald of Blood", "a1", "a4", 0, ""), ("Herald of Blood", "a5", "e2", 0, "Cannibalism I"),
+        ("War Banner", "a3", "a4", 0, "Prolonged Duration"), ("War Banner", "a5", "e2", 0, "Prolonged Duration, Herbalism I")],
     "flame-alchemist-stormweaver-guide.html": [
         ("Spark", "a1", "a1", 0, "+Controlled Destruction"),
         ("Flame Wall", "a1", "e2", 0, "Prolonged Duration, Ignite, Fire Exposure, Fiery Death"),
@@ -127,7 +131,7 @@ LOADOUT = {
         ("Snap", "a1", "e2", 1, "Controlled Destruction, Considered Casting, Elemental Focus, Elemental Penetration, Magnified Area"),
         ("Fireball", "a1", "a3", 0, "+Controlled Destruction, +Considered Casting, +Magnified Area"),
         ("Firestorm", "a4", "e2", 1, "Considered Casting, Elemental Penetration, Prolonged Duration, Ancestral Inferno, Fire Mastery"),
-        ("Mana Remnants", "a1", "e2", 0, "Clarity"), ("Convalescence", "a3", "e2", 0, ""), ("Siphon Elements", "a5", "e2", 0, "")],
+        ("Mana Remnants", "a1", "a4", 0, ""), ("Mana Remnants", "a5", "e2", 0, "Clarity I"), ("Convalescence", "a3", "e2", 0, ""), ("Siphon Elements", "a5", "e2", 0, "")],
 }
 
 # Elements no guide shows in its skills section: (name, icon, class, description)
@@ -147,7 +151,7 @@ GOALS = {
     "soulreaver-lich-1h-sword-guide.html": ("หา Str/Dex ให้ถือดาบได้", "ได้ Perforate + Rending Dash", "ได้ Slicing Winds สกิลหลัก", "ได้ Despair + Accuracy", "ได้ Benevolence + Blink", "อัป gem + เตรียมรอบ 3", "ได้ Unholy Might + Cospri's Will", "ศัตรูติดคำสาปตายแล้วระเบิด"),
     "amazon-crit-bleed-sword-guide.html": ("หา Str ให้ถือดาบได้", "ได้ Perforate ทำเลือดไหล", "คอมโบเลือดไหล + คริ", "ปลด Worldcutter (สาย 2H)", "ซ้อมคอมโบบอส", "เลือดไหลแรงขึ้น", "เปลี่ยนเป็น Sable Edge", "เลือกสายดาเมจหรือหลบ"),
     "black-swordsman-warbringer-dual-guide.html": ("ดาบมือเดียวคู่ + เก็บ Str", "ครบ 4 ปุ่ม + คำรามไม่จำกัด", "เปิดทาง Blood Stance", "ไล่ Str ให้ถึง 99", "ถือดาบสองมือ 2 เล่ม", "ได้ Berserk + Abyssus", "ไล่ Str ให้ถึง 252", "ได้ Sable Edge + ปุ่ม 5"),
-    "blood-hunter-witchhunter-spear-guide.html": ("ได้คอมโบเฉือน → เชือด", "ครบ 4 ปุ่ม + ศพระเบิด", "ได้ชุดขวดยาฟื้นทันที", "เพิ่มเกราะ + ดูดเลือด", "หาหอก rare + Resist", "ฝึกจังหวะบอส", "หอกแรง + ดาเมจบอส", "อึดเต็มที่ด้วย Iron Reflexes"),
+    "blood-hunter-witchhunter-spear-guide.html": ("ได้คอมโบเฉือน → เชือด", "ครบ 4 ปุ่มหลัก + ศพระเบิด", "ขวดยาฟื้นทันที + ฝึก Parry", "เพิ่มเกราะ + ดูดเลือด", "หาหอก rare + Resist", "ฝึกจังหวะบอส", "หอกแรง + ดาเมจบอส", "อึดเต็มที่ด้วย Iron Reflexes"),
 }
 
 # per build: {stage: (skills, ascendancy, gear_spirit, tip)}
@@ -166,7 +170,7 @@ BUILDS = {
                "—", "Int 74 สำหรับ Firestorm · Lv45 Ashcaller ถ้าอยากเล่น Wand + Focus · passive Empowering Infusions",
                "มี Fire Infusion ก่อนค่อยกด Firestorm"),
         "a5": ("ใช้ 4 ปุ่มเต็มรูปแบบ อัป gem ตามเลเวล",
-               "—", "Spirit 100 → Siphon Elements · Lv54 Leopold's Applause (ถุงมือ) · passive Everlasting Infusions, Infernal Limit",
+               "—", "Spirit 100 → Siphon Elements + Clarity I (เต็ม 100) · Lv54 Leopold's Applause (ถุงมือ) · passive Everlasting Infusions, Infernal Limit",
                "ใส่ Fire Exposure ที่ Flame Wall ให้มอนรับไฟแรงขึ้น"),
         "a6": ("ฝึกจังหวะบอส: Living Bomb → Flame Wall → Snap → Firestorm",
                "เตรียม Barya/Ultimatum 60–74 สำหรับรอบ 3", "เติม Resist ให้ใกล้ 75% · Energy Shield บนทุกชิ้น",
@@ -194,7 +198,7 @@ BUILDS = {
                "—", "Passive เก็บ Flash Storm และ Lightning Rod · หา resist ให้ใกล้ 75%",
                "Kaom's Lesson (+30% Armour/Evasion) · Test เลือก +5 Str/Dex ถ้า attribute ไม่พอใส่ gem"),
         "a5": ("Lv52 ได้ Shock and Awe → ปุ่ม 4 สำหรับบอส",
-               "—", "Spirit 100 → เพิ่ม Defiance Banner · Fellflight (สร้อยคอ) ถ้ายังไม่มี",
+               "—", "Spirit 100 → เพิ่ม Defiance Banner · Lv42 Fellflight (สร้อยคอ)",
                "สู้บอส Act: กด Shock and Awe ก่อนทุกครั้ง แล้วยืนฟัน Charged Slash"),
         "a6": ("ฟันแบบ 4 ปุ่มเต็มรูปแบบแล้ว อัปเลเวล gem ให้สูงที่สุดเสมอ",
                "เตรียม Barya/Ultimatum 60–74 สำหรับรอบ 3",
@@ -215,14 +219,14 @@ BUILDS = {
                "Engage ใช้หลัง Parry สำเร็จ = ระเบิด + ได้ Frenzy"),
         "a2": ("Lv14 ได้ Blade Plunge เป็นสกิลหลักชั่วคราว",
                "รอบ 1: Glorious Entrance (ได้ Liberator's Chariot)",
-               "Lv9 Agnar / Lv11 Grip of Winter ช่วยแช่แข็ง · Lv18 Dreadroar (สร้อยคอ) · Spirit 30 → War Banner",
+               "Lv9 Agnar / Lv11 Grip of Winter ช่วยแช่แข็ง · Spirit 30 → War Banner",
                "เก็บ Glory ให้เต็มก่อนสู้บอส Act แล้วเปิดด้วยรถศึก"),
         "a3": ("Lv22 Cyclone + Blood Rage → ปั่นเคลียร์แมป เก็บ Rage",
                "รอบ 2: Esteemed Mentor (ได้ Squire) ใส่สกิลให้ Squire 3 ประเภท",
                "Spirit 60 · ใส่ชุดเกราะเลือดเยอะให้ Squire ด้วย",
                "Venom Vial เลือก 25% Stun Threshold (กันโดนขัดตอนชาร์จ)"),
         "a4": ("Lv31 Echoing Strikes · Lv41 ปลดท่าไม้ตาย Worldcutter",
-               "—", "Lv33 Deidbell (หมวก) ทำให้ Intimidate ไวขึ้น",
+               "—", "Lv33 Deidbell (หมวก) ทำให้ Intimidate ไวขึ้น · Lv42 Dreadroar (สร้อยคอ)",
                "Kaom's Lesson · คอมโบบอส: Chariot → Blood Rage → Intimidate → Echoing Strikes → Worldcutter"),
         "a5": ("ซ้อมคอมโบ Worldcutter ให้คล่อง",
                "—", "Lv54 Caged Mammoth (ถุงมือ) ได้ Glory เร็วขึ้น · Spirit 100",
@@ -251,13 +255,13 @@ BUILDS = {
                "—", "ต้องมี Mana Leech อย่างน้อย 1 ชิ้น (แหวน/ถุงมือ)",
                "Rakiata's Lesson (ES ฟื้นเร็วขึ้น) · Test เลือก +5 Str ถ้ายังถือดาบไม่ได้"),
         "a5": ("คอมโบบอส: Despair → Blood Rage → Echoing Strikes → Worldcutter",
-               "—", "Spirit 100 · หา Chaos Resistance บนของ",
-               "ห้ามใส่ Brutality เพราะจะปิดดาเมจ Chaos"),
+               "—", "Spirit 100 → ใส่ Vitality I + Clarity I (ใช้ 90) · หา Chaos Resistance บนของ",
+               "ห้ามใส่ Brutality เพราะไม่ช่วยดาเมจ Chaos"),
         "a6": ("อัปเลเวล gem ทุกตัว",
-               "เตรียม Barya/Ultimatum 60–74 สำหรับรอบ 3", "Lv61 Horror's Flight (ถุงมือ) ถ้าหาได้",
+               "เตรียม Barya/Ultimatum 60–74 สำหรับรอบ 3", "หา Resist ให้ใกล้ 75%",
                "ES + HP: ถ้าโดนตีแรงให้ถอยรอ ES ฟื้นก่อน"),
         "e1": ("Cyclone เคลียร์แมป · Worldcutter ปิดบอส",
-               "รอบ 3: Consuming Questions", "Lv65 Makoto (แปลงเป็น Chaos) หรือ Sable Edge ถ้ายังจับจังหวะ Perfect Timing ไม่ได้",
+               "รอบ 3: Consuming Questions", "Lv65 Makoto (แปลงเป็น Chaos) หรือ Sable Edge ถ้ายังจับจังหวะ Perfect Timing ไม่ได้ · Lv65 Horror's Flight (ถุงมือ) ถ้าหาได้",
                "Makoto: ต้องกดสกิล Perfect Timing เป็นระยะ ไม่งั้นโดนดาเมจ Chaos สะสม"),
         "e2": ("gem Lv20/21 + support II/III",
                "รอบ 4: Lucid Dreaming (เปลวไฟแรงและนาน x2)", "เติม Chaos Res และ ES ให้สูงขึ้น",
@@ -277,7 +281,7 @@ BUILDS = {
                "—", "หา +Accuracy บนดาบและแหวน ให้ตีโดน 95–100%",
                "Rakiata's Lesson (ES ฟื้นเร็วขึ้น) · Test เลือก +5 Str/Dex ถ้า attribute ไม่พอ"),
         "a5": ("คอมโบ: Despair → Slicing Winds / Earthrend + Charged Slash",
-               "—", "Spirit 100 → เพิ่ม Blink (ใช้ 60 Spirit) · Lv54 Benevolence",
+               "—", "Spirit 100 → เพิ่ม Blink (ใช้ 60 Spirit) + Clarity I = เต็ม 100 · Lv54 Benevolence",
                "ES ลดเมื่อไหร่ Blink ถอยรอให้ฟื้น"),
         "a6": ("อัปเลเวล gem ทุกตัว",
                "เตรียม Barya/Ultimatum 60–74 สำหรับรอบ 3", "Lv63 Requiem เป็นทางเลือก",
@@ -287,7 +291,7 @@ BUILDS = {
                "รีบไปหาบอสทุกแมพ"),
         "e2": ("gem Lv20/21 + support II/III",
                "รอบ 4: Rupture the Soul (ศัตรูติดคำสาปตายแล้วระเบิด)", "หมวก Atziri's Disdain เพิ่ม ES",
-               "ห้ามใส่ Brutality เพราะตัดดาเมจ Chaos/สายฟ้า"),
+               "ห้ามใส่ Brutality เพราะลดดาเมจสายฟ้า 50% และไม่ช่วย Chaos"),
     },
     "amazon-crit-bleed-sword-guide.html": {
         "a1": ("Bloodied Blade + Engage (Lv1) · Lv6 Haemorrhage",
@@ -295,19 +299,19 @@ BUILDS = {
                "Huntress เป็นสาย Dex → เก็บ +Str บน passive เพื่อให้ถือดาบได้"),
         "a2": ("Lv14 Perforate + Rending Dash",
                "รอบ 1: Predatory Instinct (จุดอ่อนบอส)", "Lv9 Agnar ถ้าเล่นสาย 2H · Lv10 Herald of Blood ใน 30 Spirit แรก",
-               "ทำโอกาสเลือดไหลให้ถึง 100% ก่อน"),
+               "แทง Perforate ให้ครบท่าสุดท้าย เลือดจะไหลเอง"),
         "a3": ("Perforate แปะเลือดไหล + Haemorrhage เร่ง",
-               "รอบ 2: Critical Strike (Accuracy ส่วนเกินเป็นคริ)", "Spirit 60 → เพิ่ม Wind Dancer · Lv26 The Smiling Knight · Venopuncture (แหวน)",
+               "รอบ 2: Critical Strike (Accuracy ส่วนเกินเป็นคริ)", "Spirit 60 → เพิ่ม Wind Dancer · Lv26 The Smiling Knight · Lv36 Venopuncture (แหวน)",
                "Venom Vial เลือก 25% Stun Threshold"),
         "a4": ("Lv41 ปลด Worldcutter (สาย 2H)",
                "—", "Lv45 Maligaro's Virtuosity (คริแรงคงที่ 250%)",
                "Kaom's Lesson · Test เลือก +5 Str ถ้ายังถือดาบไม่ได้"),
-        "a5": ("คอมโบบอส: Engage → Bloodied Blade → Worldcutter/Perforate → Haemorrhage",
-               "—", "Spirit 100 · ต้องมี Mana Leech 1 ชิ้น",
-               "ห้ามหาม็อดธาตุ เพราะ Brutality ทำให้ใช้ได้แค่กายภาพ"),
+        "a5": ("คอมโบบอส: Engage → Bloodied Blade → Perforate → Worldcutter (สาย 2H) → Haemorrhage",
+               "—", "Spirit 100 → ใส่ Cannibalism I + Precision I + Clarity I (ใช้ 95) · ต้องมี Mana Leech 1 ชิ้น",
+               "ห้ามหาม็อดธาตุ เพราะ Brutality ลดดาเมจธาตุ 50%"),
         "a6": ("อัปเลเวล gem ทุกตัว",
                "เตรียม Barya/Ultimatum 60–74 สำหรับรอบ 3", "Lv60 Reins of the Lord (เลือดไหลแรงขึ้น)",
-               "Passive เก็บ Aggravated Bleeding + Crit Damage"),
+               "Passive เก็บ Perfectly Placed Knife + Crit Damage"),
         "e1": ("ใช้คอมโบเต็ม · Herald of Blood เคลียร์แมป",
                "รอบ 3: Mystic Harvest (ดูดเลือดแรงขึ้น)", "Lv65 Sable Edge (เลือดไหลเร็วขึ้น 100%)",
                "รีบไปหาบอสทุกแมพ"),
@@ -320,13 +324,13 @@ BUILDS = {
                "—", "Bluetongue / ดาบมือเดียวที่ดาเมจกายภาพสูง · Lv6 Jarngreipr · Bristleboar · Lv10 Herald of Blood",
                "เก็บ node +Str ตั้งแต่ตอนนี้ จะได้เปลี่ยนไป Giant's Blood ได้ไว"),
         "a2": ("Lv14 Perforate → ครบ 4 ปุ่ม (ค้าง 1 → ปล่อย 2 → 3 → คำราม 4)",
-               "รอบ 1: Warcaller's Bellow (คำรามรัว + ศพระเบิด)", "Lv18 Dreadroar (สร้อยคอ) · Blackheart หรือแหวน rare +Str",
+               "รอบ 1: Warcaller's Bellow (คำรามรัว + ศพระเบิด)", "Blackheart หรือแหวน rare +Str",
                "ใช้ Intimidate เปิดทุกกลุ่มมอน ศพจะระเบิดต่อกัน"),
         "a3": ("ใช้ 4 ปุ่มเดิม อัป support ที่ Perforate ก่อน",
                "รอบ 2: Anvil's Weight", "Spirit 60 → Lv26 Combat Frenzy (ต้องมี Dex 48) + support Pin ที่ Bloodied Blade · Lv27 Elysium",
                "Venom Vial เลือก 25% Stun Threshold"),
         "a4": ("ใช้ 4 ปุ่มเดิม อัปเลเวล gem",
-               "—", "Meginord's Girdle (+Str) · ไล่ Str ให้ถึง 99",
+               "—", "Lv40 Meginord's Girdle (+Str) · Lv42 Dreadroar (สร้อยคอ) · ไล่ Str ให้ถึง 99",
                "Kaom's Lesson · Test เลือก +5 Str (และ +5 Dex ถ้า Dex ยังไม่ถึง 48)"),
         "a5": ("เอา keystone Giant's Blood → ถือ Edge of Confluence 2 เล่ม (ดาบสองมือคู่)",
                "—", "Spirit 100 · ห้ามถอด Jarngreipr",
@@ -335,7 +339,7 @@ BUILDS = {
                "เตรียม Barya/Ultimatum 60–74 สำหรับรอบ 3", "Lv58 Berserk (Str 103+) + Abyssus (หมวก)",
                "Berserk กินเลือดถ้า Rage ไม่ลด → ตีต่อเนื่องเสมอ"),
         "e1": ("อัป gem Lv18–20 · ไล่ Str ให้ถึง 252",
-               "รอบ 3: Imploding Impacts", "Reins of the Lord (สร้อยคอ) · หาเลือดเพิ่มบนของ",
+               "รอบ 3: Imploding Impacts", "Reins of the Lord (สร้อยคอ ลองก่อนใช้คู่ Berserk) · หาเลือดเพิ่มบนของ",
                "รีบไปหาบอสทุกแมพ ใช้คำรามเคลียร์ทาง"),
         "e2": ("Sable Edge (Elucidator) + ดาบสองมือ rare (Dark Repulser) · gem 20/21",
                "รอบ 4: Jade Heritage → ปลดปุ่ม 5 Encase in Jade", "support II/III + Str 252+",
@@ -343,28 +347,28 @@ BUILDS = {
     },
     "blood-hunter-witchhunter-spear-guide.html": {
         "a1": ("เริ่มด้วย Whirling Slash (Lv1) · Lv6 Rake + Cull The Weak = ได้คอมโบเฉือนแล้วเชือด",
-               "—", "Coat of Red (ชุดเกราะ Lv1) · Lv8 Merit of Service (โล่) · Lv10 Chainsting + Herald of Blood",
+               "—", "Coat of Red (ชุดเกราะ Lv1) · โล่ Targe ที่มี Armour + Life · Lv10 Chainsting + Herald of Blood",
                "passive แรก: Battle-hardened, Feel no Pain, Hard to Kill, Bloodletting"),
-        "a2": ("Lv14 Rapid Assault · Lv22 Blood Hunt → ครบ 4 ปุ่ม",
-               "รอบ 1: Zealous Inquisition (ศพระเบิด)", "ใส่ Life Drain ที่ Cull The Weak · Lv18 Dreadroar (สร้อยคอ)",
+        "a2": ("Lv14 Rapid Assault · Lv22 Blood Hunt → ครบ 4 ปุ่มหลัก",
+               "รอบ 1: Zealous Inquisition (ศพระเบิด)", "ใส่ Life Drain ที่ Cull The Weak · สร้อยคอที่มี Life",
                "รอให้เลือดไหลสะสมก่อนกด Blood Hunt อย่ากดทันทีหลัง Rake"),
-        "a3": ("ใช้ 4 ปุ่มเดิม อัป support ที่ Rake ก่อน",
-               "รอบ 2: Witchbane", "Spirit 60 → Alchemist's Boon · Lv33 Belly of the Beast + Keelhaul · Lv33 Deathblow (ถุงมือ) · Lv33 Saitha's Spear (Dex 47)",
+        "a3": ("เพิ่ม Disengage (ใส่ Ancestral Advantage + Lunar Bombardment) ไว้สู้บอส: Parry → Disengage → Rake · อัป support ที่ Rake ก่อน",
+               "รอบ 2: Witchbane", "Spirit 60 → War Banner (ยังไม่มี Keelhaul ใช้ Alchemist's Boon ไปก่อน) · Lv33 Belly of the Beast + Keelhaul · Lv33 Deathblow (ถุงมือ) · Lv33 Saitha's Spear (Dex 47)",
                "Venom Vial เลือก 25% Stun Threshold"),
-        "a4": ("ใช้ 4 ปุ่มเดิม อัปเลเวล gem",
-               "—", "เก็บ passive เกราะ Saqawal's Hide, Saqawal's Talon",
+        "a4": ("ใช้ 6 ปุ่มเดิม อัปเลเวล gem",
+               "—", "เก็บ passive เกราะ Saqawal's Hide, Saqawal's Talon, Locked On · Lv36 Venopuncture (แหวน) · Lv42 Dreadroar (สร้อยคอ)",
                "Kaom's Lesson (Armour +30%) · Test เลือก +5 Dex · Abandoned Prison เลือก Life Recovery from Flasks +30%"),
-        "a5": ("ใช้ 4 ปุ่มเต็มรูปแบบ อัป gem ตามเลเวล",
-               "—", "Spirit 100 → Trail of Caltrops (Dex 48) · เปลี่ยนเป็นหอก rare ถ้า % Phys สูงกว่า",
+        "a5": ("ใช้ 6 ปุ่มเต็มรูปแบบ อัป gem ตามเลเวล",
+               "—", "Spirit 100 → ใส่ Cannibalism I + Herbalism I (ใช้ 90) · เปลี่ยนเป็นหอก rare ถ้า % Phys สูงกว่า",
                "เริ่มหา Resist ธาตุบนหมวก รองเท้า และแหวน"),
-        "a6": ("ฝึกจังหวะบอส: Rake → Rapid Assault → รอ → Blood Hunt",
+        "a6": ("ฝึกจังหวะบอส: Parry → Disengage → Rake → Rapid Assault → ปัก War Banner → Blood Hunt",
                "เตรียม Barya/Ultimatum 60–74 สำหรับรอบ 3", "Lv60 Reins of the Lord (สร้อยคอ) · Resist ใกล้ 75%",
                "ขวดเลือดฟื้นทันที กดได้แม้กำลังโดนตี"),
         "e1": ("อัป gem Lv18–20 (Dex 157 ที่ Lv20)",
-               "รอบ 3: No Mercy", "หอก rare % Phys สูง + Attack Speed · passive Knight of Izaro, Knight of Tarcus",
+               "รอบ 3: No Mercy", "หอก rare % Phys สูง + Attack Speed · passive Knight of Izaro (ธงแรงขึ้น 15%), Knight of Tarcus (Glory เร็วขึ้น 15%)",
                "ถ้าบอสตายช้า เช็ก % Phys บนหอกก่อนอย่างอื่น"),
-        "e2": ("Bleed III + support ระดับสูงสุด",
-               "รอบ 4: Pitiless Killer (เปลี่ยน Deathblow เป็นถุงมืออื่นได้)", "keystone Iron Reflexes · เลือดบนของทุกชิ้น · Chaos Resist",
+        "e2": ("Deep Cuts II + support ระดับสูงสุด (ยกเว้น Cannibalism และ Herbalism ใช้ระดับ I)",
+               "รอบ 4: Pitiless Killer (เปลี่ยน Deathblow เป็นถุงมืออื่นได้)", "keystone Iron Reflexes · passive เลือดไหลและหอก: Strike True, Strike Fast, Roll and Strike, Precise Point · เลือดบนของทุกชิ้น · Chaos Resist",
                "ท่าใหญ่ของบอสต้องเดินหรือกลิ้งออก ขวดช่วยไม่ทันถ้าโดนทีเดียวตาย"),
     },
 }
@@ -385,10 +389,10 @@ def slug(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower().replace("'", "")).strip("-")
 
 
-def harvest():
+def harvest(files=None):
     """Icon, colour and description of every skill / support already used in the guides."""
     skills, sups = {}, {}
-    for fname in LOADOUT:
+    for fname in files or LOADOUT:
         s = (ROOT / "guides" / fname).read_text(encoding="utf-8")
         s = re.sub(r'<section id="progress">.*?</section>', "", s, flags=re.S)
         for m in re.finditer(r'<(?:div|span) class="(skill-pill|gem-chip)([^"]*)"([^>]*)>\s*<img[^>]*src="([^"]+)"', s):
@@ -405,7 +409,8 @@ def harvest():
 
 def tier(name):
     t = TIERS[slug(name)]
-    return t if t is not None else GUESSED_TIER[slug(name)]
+    assert t is not None, f"{name}: no tier, so it is probably not obtainable (check poe2db and the patch notes)"
+    return t
 
 
 def picks(key, main, supports):
@@ -415,7 +420,8 @@ def picks(key, main, supports):
         if fam.startswith("+") and key.startswith("e"):
             continue
         fam = fam.lstrip("+")
-        ok = [v for v in ft.support_hits(fam) if v not in SKIP and tier(v) <= TIER_CAP[key]]
+        exact = ft.base_name(fam) != fam
+        ok = [v for v in ft.support_hits(fam) if v not in SKIP and tier(v) <= TIER_CAP[key] and (not exact or v == fam)]
         if ok:
             out.append(max(ok, key=lambda v: (tier(v), v)))
     return out[:(SOCKETS_MAIN if main else SOCKETS)[key]]
@@ -482,8 +488,15 @@ def section(num, plan, goals, fname, skills, sups):
 
 
 def main():
-    skills, sups = harvest()
+    shared = harvest()
+    only = sys.argv[1:]  # optional guide file names; default: all
     for fname, plan in BUILDS.items():
+        if only and fname not in only:
+            continue
+        skills, sups = shared
+        if fname in OWN_TIPS:
+            own = harvest([fname])
+            skills, sups = {**skills, **own[0]}, {**sups, **own[1]}
         p = ROOT / "guides" / fname
         s = p.read_text(encoding="utf-8")
         s = re.sub(r'<section id="progress">.*?</section>\n  ', "", s, flags=re.S)

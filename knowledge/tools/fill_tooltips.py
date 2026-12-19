@@ -45,6 +45,8 @@ SUPMAP = [
     ("Supports Persistent Buff Skills", "สกิลบัฟถาวร (Persistent Buff)"), ("Supports any Skill with an area of effect", "สกิลที่มี AoE"),
     ("Supports any Skill with a duration", "สกิลที่มีระยะเวลา (Duration)"),
     ("Supports non-instant Skills you use yourself which have a Cooldown", "สกิลที่มีคูลดาวน์ (ไม่ใช่ instant, กดใช้เอง)"),
+    ("Supports Skills which can Consume Parried", "สกิลที่กินสถานะ Parried"),
+    ("Supports Skills which generate Charges", "สกิลที่สร้าง Charge ได้"),
     ("Supports Skills with Cooldowns", "สกิลที่มีคูลดาวน์"), ("Supports Curse Skills", "สกิลคำสาป (Curse)"), ("Supports Warcries", "Warcry"),
     ("Supports Skills which create Sand Disks", "สกิลที่สร้าง Sand Disk"), ("Supports Buried Blade skills", "สกิลที่ปัก Buried Blade"),
     ("Supports Channelling Skills", "สกิล Channelling (กดค้าง)"),
@@ -53,6 +55,7 @@ SUPMAP = [
     ("Supports Projectile Skills and any other Skills that Chain", "สกิล Projectile หรือสกิลที่ Chain"),
     ("Supports Chaos Skills", "สกิล Chaos ที่มีเลเวล"), ("Supports Lightning Skills", "สกิล Lightning ที่มีเลเวล"),
     ("Supports Skills that you use yourself", "สกิลที่กดใช้เอง (ยกเว้นสกิลที่ใช้ Frenzy Charge อยู่แล้ว)"),
+    ("Supports Skills which create damageable Minions", "สกิลที่เรียก Minion"), ("Supports Skills that create Reviving Minions", "สกิลที่เรียก Minion ที่ฟื้นได้"),
     ("Supports Skills which place you in Ready Stance", "สกิลที่พาเข้า Ready Stance"),
 ]
 COMMON = ["ใส่ซ้ำหลายสกิลได้ (ใช้ gem แยกสกิลละ 1 ชิ้น)", "ทำให้สกิลที่ใส่ต้องการ attribute เพิ่ม"]
@@ -123,9 +126,9 @@ def support_req(title):
     return out + COMMON
 
 
-def colour_label(c):
+def colour_label(c, title=""):
     if c == "none":
-        return "ไม่มีสี (สกิลจาก Ascendancy)"
+        return "ไม่มีสี (สกิลจากโล่)" if title == "Parry" else "ไม่มีสี (สกิลจาก Ascendancy)"
     p = c.split("-")
     return "สี" + "+".join(TH[x] for x in p) + " (" + "/".join(x.upper() for x in p) + ")"
 
@@ -136,7 +139,7 @@ def fix_tag(tag, kind, title, missing):
         if c:
             tag = re.sub(r" skill-c-[\w-]+", "", tag).replace(f'class="{kind}', f'class="{kind} skill-c-{c}', 1)
             tag = re.sub(r'data-tip-type="([^"]*)"',
-                         lambda m: 'data-tip-type="' + re.sub(r" · (สี[^\"]*\)|ไม่มีสี[^\"]*\))$", "", m.group(1)) + " · " + colour_label(c) + '"',
+                         lambda m: 'data-tip-type="' + re.sub(r" · (สี[^\"]*\)|ไม่มีสี[^\"]*\))$", "", m.group(1)) + " · " + colour_label(c, title) + '"',
                          tag, count=1)
         else:
             missing.add(f"colour:{title}")

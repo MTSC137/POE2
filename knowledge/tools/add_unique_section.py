@@ -9,6 +9,7 @@ import html
 import json
 import re
 import struct
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -110,8 +111,8 @@ PICKS = {
         [
             ("chainsting", "เก็บเลเวล (Lv10+)", "ดาเมจกายภาพสูงสำหรับช่วงต้นเกม + ตีเร็ว + แม่นยำ",
              ["Adds (13-17) to (22-28) Physical Damage", "10% increased Attack Speed", "+(100-150) to Accuracy Rating"]),
-            ("saithas-spear", "กลางเกม (Lv33+)", "เลือดไหลทำดาเมจเร็วขึ้น และมีโอกาส Aggravate เลือดไหลให้แรงขึ้นทุกครั้งที่ตี ใช้ได้จนเจอหอก rare ที่ดีกว่า",
-             ["(25-40)% chance to Aggravate Bleeding on Hit", "(15-25)% chance to inflict Bleeding on Hit", "Adds (14-26) to (27-32) Physical Damage"]),
+            ("saithas-spear", "กลางเกม (Lv33+)", "เลือดไหลทำดาเมจเร็วขึ้น และมีโอกาส Aggravate เลือดไหลให้แรงขึ้นทุกครั้งที่ตี ดาเมจไฟบนหอกไม่ช่วยเลือดไหล จึงเปลี่ยนเมื่อเจอหอก rare ที่กายภาพสูงกว่า",
+             ["(25-40)% chance to Aggravate Bleeding on Hit", "(15-25)% chance to inflict Bleeding on Hit", "Adds (14-26) to (27-32) Physical Damage", "Adds (33-41) to (47-53) Fire Damage"]),
         ],
         "<strong>Skysliver</strong> ไม่มีดาเมจกายภาพ ทำเลือดไหลไม่ได้ผล · <strong>Tyranny's Grip</strong> ดาเมจสูงแต่ตีช้าลงและดันมอนกระเด็นหนี",
     ),
@@ -139,8 +140,8 @@ GEAR_PICKS = {
              ["Generate 1 Glory when Hit by an Enemy", "(120-160)% increased Armour and Evasion", "+(10-20) to Strength and Dexterity"]),
             ("levinstone", "ทุกช่วง (Lv16+) · แหวน", "Shock ติดง่ายและแรงขึ้น + สายฟ้าที่ Charged Slash ยิงออกไปเด้งเพิ่ม 1 ครั้ง",
              ["(10-20)% increased chance to Shock", "Lightning Skills Chain +1 times", "(10-20)% increased Magnitude of Shock you inflict"]),
-            ("fellflight", "กลางเกม (Lv24+) · สร้อยคอ", "เพิ่มดาเมจสายฟ้าให้ทุก Attack + โอกาส Shock และได้ค่า attribute ทุกตัว",
-             ["Adds 1 to (17-21) Lightning damage to Attacks", "(20-30)% increased chance to Shock", "+(5-7) to all Attributes"]),
+            ("fellflight", "กลางเกม (Lv42+) · สร้อยคอ", "เพิ่มดาเมจสายฟ้าให้ทุก Attack + โอกาส Shock และได้ค่า attribute ทุกตัว",
+             ["Adds 1 to (17-21) Lightning damage to Attacks", "(20-30)% increased chance to Shock", "+(5-7) to all Attributes"], 42),
             ("wake-of-destruction", "เก็บเลเวล (Lv16+) · รองเท้า", "เดินแล้วทิ้งพื้น Shocked Ground (ศัตรูที่ยืนบนพื้นนี้ติด Shock) + ดาเมจสายฟ้าเพิ่มให้ Attack",
              ["Adds 1 to (30-50) Lightning damage to Attacks", "Drop Shocked Ground while moving, lasting 8 seconds", "10% increased Movement Speed"]),
         ],
@@ -152,8 +153,8 @@ GEAR_PICKS = {
              ["(20-30)% increased Glory generation", "Adds 10 to 15 Physical Damage to Attacks", "(80-110)% increased Armour"]),
             ("deidbell", "กลางเกม (Lv33+) · หมวก", "Intimidate ร้องเร็วขึ้นและวงกว้างขึ้น + ระเบิดศพรอบตัว",
              ["(20-30)% increased Warcry Speed", "Warcry Skills have (20-30)% increased Area of Effect", "Warcries Explode Corpses dealing 10% of their Life as Physical Damage"]),
-            ("dreadroar", "เก็บเลเวล (Lv18+) · สร้อยคอ", "สตันง่ายขึ้น + ดาเมจกายภาพและเลือดเพิ่ม เข้ากับคอมโบคำราม + Rage",
-             ["(30-40)% increased Stun Buildup", "Adds (8-13) to (17-22) Physical Damage to Attacks", "+(60-80) to maximum Life"]),
+            ("dreadroar", "กลางเกม (Lv42+) · สร้อยคอ", "สตันง่ายขึ้น + ดาเมจกายภาพและเลือดเพิ่ม เข้ากับคอมโบคำราม + Rage",
+             ["(30-40)% increased Stun Buildup", "Adds (8-13) to (17-22) Physical Damage to Attacks", "+(60-80) to maximum Life"], 42),
             ("grip-of-winter", "เก็บเลเวล (Lv11+) · ถุงมือ", "แช่แข็งไวขึ้น 40–50% ช่วยล็อกบอสช่วงต้นเกม",
              ["(40-50)% increased Freeze Buildup", "Adds (3-5) to (6-8) Cold damage to Attacks"]),
         ],
@@ -163,8 +164,8 @@ GEAR_PICKS = {
         [
             ("ghostwrithe", "ทุกช่วง (Lv1+) · ชุดเกราะ", "แปลงเลือด 35% เป็น Energy Shield + กัน Chaos สูง ตรงกับสาย ES + HP",
              ["35% of Maximum Life Converted to Energy Shield", "+100 to maximum Energy Shield", "+(29-37)% to Chaos Resistance"]),
-            ("horrors-flight", "Endgame · ถุงมือ", "เพิ่มดาเมจ Chaos ให้ทุก Attack + ตีเร็วขึ้น 14%",
-             ["Adds 19 to 34 Chaos Damage to Attacks", "14% increased Attack Speed", "213% increased Evasion Rating"]),
+            ("horrors-flight", "Endgame (Lv65+) · ถุงมือ", "เพิ่มดาเมจ Chaos ให้ทุก Attack + ตีเร็วขึ้น 7–17%",
+             ["Adds (19-23) to (31-37) Chaos Damage to Attacks", "(7-17)% increased Attack Speed", "(200-300)% increased Evasion Rating"], 65),
             ("blackheart", "เก็บเลเวล · แหวน", "แหวนราคาถูก เพิ่มดาเมจ Chaos ให้ Attack + ฟื้นเลือด",
              ["Adds (4-6) to (8-10) Chaos Damage to Attacks", "(3-6) Life Regeneration per second"]),
         ],
@@ -185,12 +186,12 @@ GEAR_PICKS = {
         [
             ("the-smiling-knight", "กลางเกม (Lv26+) · หมวก", "คริใส่ศัตรูแล้วทำให้เลือดไหล Aggravate (เลือดไหลแรงเต็มที่แม้ศัตรูไม่ขยับ) + คริง่ายขึ้น ตรงกับบิลด์ที่สุด",
              ["Aggravate Bleeding on targets you Critically Hit with Attacks", "(15-25)% increased Critical Hit Chance", "(150-200)% increased Armour and Evasion"]),
-            ("maligaros-virtuosity", "Endgame · ถุงมือ", "คริแรงคงที่ 250% + คริง่ายขึ้นและตีเร็วขึ้น",
+            ("maligaros-virtuosity", "Endgame · ถุงมือ", "คริแรงคงที่ 250% + คริง่ายขึ้นและตีเร็วขึ้น ใส่แล้วให้ถอด support Supercritical เพราะโบนัสคริถูกล็อกไว้ที่ 250%",
              ["Your Critical Damage Bonus is 250%", "(20-30)% increased Critical Hit Chance", "5% increased Attack Speed"]),
-            ("reins-of-the-lord", "Endgame (Lv60+) · สร้อยคอ", "เลือดไหลแรงขึ้น 20–30% + เลือดเพิ่ม 175–225",
-             ["(20-30)% increased Magnitude of Bleeding you inflict", "+(175-225) to maximum Life"]),
-            ("venopuncture", "ทุกช่วง · แหวน", "เลือดไหลแรงขึ้น + ดาเมจกายภาพและ Str เพิ่ม",
-             ["(15-25)% increased Magnitude of Bleeding you inflict", "Adds (5-7) to (9-13) Physical Damage to Attacks", "+(20-30) to Strength"]),
+            ("reins-of-the-lord", "Endgame (Lv60+) · สร้อยคอ", "เลือดไหลแรงขึ้น 20–30% + เลือดเพิ่ม 175–225 ⚠️ ทุกครั้งที่เสียเลือดจะติด Corrupted Blood (เสียเลือดต่อเนื่อง) ลองกับมอนง่ายก่อน",
+             ["(20-30)% increased Magnitude of Bleeding you inflict", "+(175-225) to maximum Life", "Losing Life causes you to gain that much Corrupted Blood"]),
+            ("venopuncture", "กลางเกม → Endgame (Lv36+) · แหวน", "เลือดไหลแรงขึ้น + ดาเมจกายภาพและ Str เพิ่ม",
+             ["(15-25)% increased Magnitude of Bleeding you inflict", "Adds (5-7) to (9-13) Physical Damage to Attacks", "+(20-30) to Strength"], 36),
         ],
         None,
     ),
@@ -198,16 +199,16 @@ GEAR_PICKS = {
         [
             ("jarngreipr", "บังคับตลอดเกม (Lv6+) · ถุงมือ", "Str ใช้แทน attribute อื่นของอาวุธและสกิลระยะประชิดได้ → ใช้คู่กับ Giant's Blood ด้วย Str ตัวเดียว",
              ["Strength can satisfy other Attribute Requirements of Melee Weapons and Melee Skills", "Adds (2-3) to (5-6) Physical Damage to Attacks", "(4-8)% increased Attack Speed", "+(30-50) to maximum Life"]),
-            ("meginords-girdle", "ทุกช่วง · เข็มขัด", "Str +40–50 ช่วยไล่ Str ให้ถึงเกณฑ์ Giant's Blood และ Berserk",
-             ["+(40-50) to Strength", "Gain (5-30) Rage when any Life Flask effect ends if you have at least 200 Strength"]),
+            ("meginords-girdle", "กลางเกม → Endgame (Lv40+) · เข็มขัด", "Str +40–50 ช่วยไล่ Str ให้ถึงเกณฑ์ Giant's Blood และ Berserk",
+             ["+(40-50) to Strength", "Gain (5-30) Rage when any Life Flask effect ends if you have at least 200 Strength"], 40),
             ("bristleboar", "เก็บเลเวล (Lv1+) · ชุดเกราะ", "Rage สูงสุดเพิ่ม + ได้ Rage เมื่อโดนตี + ฟื้นเลือดตาม Rage เข้ากับ Berserk",
              ["+(15-20) to Maximum Rage", "Gain 5 Rage when Hit by an Enemy", "Every Rage also grants 1 Life Regeneration per second"]),
             ("abyssus", "Act 6+ (Lv58) · หมวก", "Rage ทุกแต้มเพิ่มดาเมจกายภาพระยะประชิด (แลกกับโดนดาเมจกายภาพมากขึ้น)",
              ["Every Rage also grants 1 to 3 Added Physical Damage to Melee Attacks", "Every Rage also grants 1% increased physical Damage Taken", "(30-40)% increased Critical Hit Chance"]),
             ("blackheart", "ทุกช่วง · แหวน", "ตีโดนมีโอกาสทำให้ศัตรูติด Intimidate + ฟื้นเลือดช่วยชดเชย Berserk และไม่ขัดกับศพระเบิด (ถ้า Str ยังไม่ถึงเกณฑ์ ใช้แหวน rare +Str แทน)",
              ["25% chance to Intimidate Enemies for 4 seconds on Hit", "(3-6) Life Regeneration per second", "Adds (4-6) to (8-10) Chaos Damage to Attacks"]),
-            ("reins-of-the-lord", "Endgame (Lv60+) · สร้อยคอ", "เลือดไหลแรงขึ้น 20–30% + เลือดเพิ่ม 175–225 ช่วยชดเชยเลือดที่หายไปจาก Giant's Blood",
-             ["(20-30)% increased Magnitude of Bleeding you inflict", "+(175-225) to maximum Life"]),
+            ("reins-of-the-lord", "Endgame (Lv60+) · สร้อยคอ", "เลือดไหลแรงขึ้น 20–30% + เลือดเพิ่ม 175–225 ช่วยชดเชยเลือดที่หายไปจาก Giant's Blood ⚠️ ทุกครั้งที่เสียเลือดจะติด Corrupted Blood (เสียเลือดต่อเนื่อง) เสี่ยงมากถ้าเปิดคู่ Berserk ที่กินเลือดอยู่แล้ว",
+             ["(20-30)% increased Magnitude of Bleeding you inflict", "+(175-225) to maximum Life", "Losing Life causes you to gain that much Corrupted Blood"]),
         ],
         "<strong>Venopuncture</strong> (แหวน) เลือดไหลแรงขึ้นก็จริง แต่ทำให้ศัตรูเลือดไหลที่ฆ่าแตกเป็นเสี่ยง (Shatter) น่าจะไม่เหลือศพให้ Warcaller's Bellow ระเบิด · <strong>Death Articulated</strong> (ถุงมือ) ทำให้ Rage ไม่ลดเลย ถ้าใช้คู่กับ Berserk จะเสียเลือดตลอดเวลา และถุงมือต้องเป็น Jarngreipr อยู่แล้ว",
     ),
@@ -215,18 +216,16 @@ GEAR_PICKS = {
         [
             ("belly-of-the-beast", "กลางเกม → Endgame (Lv33+) · ชุดเกราะ", "หัวใจความอึด: ขวดเลือดฟื้นทันที + เลือดเยอะ + เกราะ",
              ["Life Recovery from Flasks is instant", "Life Recovery from Flasks can Overflow Maximum Life", "+(100-150) to maximum Life", "(100-150)% increased Armour and Evasion"]),
-            ("keelhaul", "ใช้คู่ Belly of the Beast · เข็มขัด", "ขวดเติม charge เองตลอดเวลา ข้อเสียที่ฟื้นช้าลงไม่น่ามีผลเมื่อขวดฟื้นทันทีแล้ว (ยังไม่ได้ทดสอบในเกม)",
-             ["Life Flasks gain (1-2) charges per Second", "Mana Flasks gain (1-2) charges per Second", "50% reduced Flask Life Recovery rate"]),
-            ("deathblow", "กลางเกม (Lv33+) · ถุงมือ", "ทุกท่าเชือดศัตรูเลือดน้อยได้ + ฟื้นเลือดและ mana ทุกครั้งที่ฆ่า",
-             ["Culling Strike", "Gain (20-30) Life per enemy killed", "Gain (20-30) Mana per enemy killed", "(5-10)% increased Attack Speed"]),
-            ("merit-of-service", "เก็บเลเวล (Lv8+) · โล่", "โอกาส Block สูงตั้งแต่ต้นเกม ใช้ทั้ง Str และ Dex น้อย",
-             ["(20-25)% increased Block chance", "(60-80)% increased Armour and Evasion", "+(60-80) to Stun Threshold"]),
-            ("venopuncture", "ทุกช่วง · แหวน", "เลือดไหลแรงขึ้น + ดาเมจกายภาพ (บิลด์นี้ไม่มีสกิลที่ใช้ศพ จึงไม่เสียอะไรจาก Shatter)",
-             ["(15-25)% increased Magnitude of Bleeding you inflict", "Adds (5-7) to (9-13) Physical Damage to Attacks", "+(20-30) to Strength"]),
-            ("reins-of-the-lord", "Endgame (Lv60+) · สร้อยคอ", "เลือดสูงสุดเพิ่มมาก + เลือดไหลแรงขึ้น + เกราะ",
-             ["+(175-225) to maximum Life", "(20-30)% increased Magnitude of Bleeding you inflict", "(25-50)% increased Armour"]),
+            ("keelhaul", "ใช้คู่ Belly of the Beast · เข็มขัด", "ขวดเติม charge เองตลอดเวลา ขวดเลือดที่ฟื้นช้าลงไม่น่ามีผลเมื่อใช้คู่ Belly (ยังไม่ได้ทดสอบในเกม) แต่ขวด mana จะฟื้นช้าลงครึ่งหนึ่ง",
+             ["Life Flasks gain (1-2) charges per Second", "Mana Flasks gain (1-2) charges per Second", "50% reduced Flask Life Recovery rate", "50% reduced Flask Mana Recovery rate", "Trigger Geyser Skill when you use a Flask"]),
+            ("deathblow", "กลางเกม (Lv33+) · ถุงมือ", "ทุกท่าเชือดศัตรูเลือดน้อยได้ + ฟื้นเลือดและ mana ทุกครั้งที่ฆ่า ใน 1.0 ฆ่า Rare/Unique แล้วสะสม Reaper's Touch ไว้เชือดมอนธรรมดาและ Magic ได้ทันทีไม่ว่าเลือดเหลือเท่าไร",
+             ["Culling Strike", "Gain 1 Reaper's Touch per Power of slain Rare or Unique Enemies", "Gain (20-30) Life per enemy killed", "Gain (20-30) Mana per enemy killed", "(5-10)% increased Attack Speed"]),
+            ("venopuncture", "กลางเกม → Endgame (Lv36+) · แหวน", "เลือดไหลแรงขึ้น + ดาเมจกายภาพ (บิลด์นี้ไม่มีสกิลที่ใช้ศพ จึงไม่เสียอะไรจาก Shatter)",
+             ["(15-25)% increased Magnitude of Bleeding you inflict", "Adds (5-7) to (9-13) Physical Damage to Attacks", "+(20-30) to Strength"], 36),  # level from poe2db; the Mobalytics dump is missing or lower for some items
+            ("reins-of-the-lord", "Endgame (Lv60+) · สร้อยคอ", "เลือดสูงสุดเพิ่มมาก + เลือดไหลแรงขึ้น + เกราะ ⚠️ ทุกครั้งที่เสียเลือดจะติด Corrupted Blood (เสียเลือดต่อเนื่อง) ลองกับมอนง่ายก่อน ถ้าเลือดไหลไม่หยุดให้ใช้สร้อย rare แทน",
+             ["+(175-225) to maximum Life", "(20-30)% increased Magnitude of Bleeding you inflict", "(25-50)% increased Armour", "Losing Life causes you to gain that much Corrupted Blood", "When Corrupted Blood reaches half your maximum Life, remove it to gain Petrified Blood"]),
         ],
-        "<strong>Atziri's Acuity</strong> (ถุงมือ) ให้ Vaal Pact ทำให้ขวดยาฟื้นเลือดไม่ได้ · <strong>Kaom's Heart</strong> (ชุดเกราะ) เลือด +1500 แต่ไม่มี Spirit จะเสีย Herald of Blood และ Alchemist's Boon",
+        "<strong>Atziri's Acuity</strong> (ถุงมือ) ให้ Vaal Pact ทำให้ขวดยาฟื้นเลือดไม่ได้ · <strong>Kaom's Heart</strong> (ชุดเกราะ) เลือด +1500 แต่ไม่มี Spirit จะเสีย Herald of Blood และ War Banner",
     ),
 }
 
@@ -249,10 +248,11 @@ def icon_size(item):
     return round(w * scale), round(h * scale)
 
 
-def card(slug, stage, why, mods):
+def card(slug, stage, why, mods, min_level=None):
     it = ITEMS[slug]
     iw, ih = icon_size(it)
     lv, attrs = req_parts(it)
+    lv = min_level or lv
     e = lambda s: html.escape(s, quote=True)
     cls_th = CLS_TH.get(it["cls"], it["cls"])
     req = [f"ตัวละคร Lv{lv}+"] + ([attrs] if attrs else []) + [f"ฐาน: {it['base']} ({it['cls']})", f"ช่วงที่ใช้: {stage}", "หาได้จากการดรอป หรือซื้อในตลาด (Trade)"]
@@ -289,7 +289,10 @@ def section(num, intro, picks, avoid, gear, gear_avoid):
 
 
 def main():
+    only = sys.argv[1:]  # optional guide file names; default: all
     for fname, (intro, picks, avoid) in PICKS.items():
+        if only and fname not in only:
+            continue
         p = ROOT / "guides" / fname
         s = p.read_text(encoding="utf-8")
         s = re.sub(r'<section id="uniques">.*?</section>\n  ', "", s, flags=re.S)
